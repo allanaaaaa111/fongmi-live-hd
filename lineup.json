@@ -263,6 +263,7 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
    "https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8",
    "http://112.123.243.37:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0"
   ]
@@ -290,6 +291,7 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "http://120.76.248.139/live/bfgd/4200000092.m3u8",
    "http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://45.192.97.170:8880/play/265886.m3u8"
   ]
@@ -299,8 +301,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://45.192.97.170:8880/play/265907.m3u8",
-   "http://120.76.248.139/live/bfgd/4200000100.m3u8"
+   "http://120.76.248.139/live/bfgd/4200000100.m3u8",
+   "http://45.192.97.170:8880/play/265907.m3u8"
   ]
  },
  {
@@ -308,6 +310,7 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "http://120.76.248.139/live/bfgd/4200000083.m3u8",
    "http://45.192.97.170:8880/play/265884.m3u8",
    "http://111.61.236.247:9081/hls/28/index.m3u8"
   ]
@@ -326,6 +329,7 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "http://120.76.248.139/live/bfgd/4200000099.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0131_1.m3u8",
    "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0"
   ]
@@ -335,6 +339,7 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "http://120.76.248.139/live/bfgd/4200000102.m3u8",
    "https://iptv.catvod.com/catvod.php?id=hubws",
    "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=08811e1919f3ac33da0ca49ffe7ddf77&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261220165057&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=8.142.213.0&SecurityKey=20261220165057&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2514da5b3e1cbf7d20e6d8bd0edf01b8&ddCalcu=82b5v11a04yfdadae50bd3be81dc6bef072d&sv=10004&ct=android"
   ]
@@ -416,6 +421,7 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "http://120.40.39.246:352/newlive/live/hls/38/live.m3u8",
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8",
    "http://112.123.243.37:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0"
   ]
@@ -470,8 +476,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
-   "http://120.76.248.139/live/bfgd/4200000119.m3u8"
+   "http://120.76.248.139/live/bfgd/4200000119.m3u8",
+   "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8"
   ]
  },
  {
@@ -479,8 +485,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8",
-   "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8"
   ]
  },
  {
@@ -551,6 +557,7 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "https://iptv.catvod.com/catvod.php?id=ssws",
    "http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8",
    "http://183.11.239.36:808/hls/76/index.m3u8"
   ]

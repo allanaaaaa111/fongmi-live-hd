@@ -134,8 +134,8 @@ def score(item, is4k):
         tier = 1 if h >= 2160 else (0.5 if h >= 1080 else 0)
         hb = h
     else:
-        tier = 1 if h >= 1080 else 0
-        hb = 1080 if h >= 1080 else h
+        tier = 2 if h >= 2160 else (1 if h >= 1080 else 0)
+        hb = h
     ub = 2 if any(x in item["url"] for x in OFFICIAL) else (1 if ("tsfile/live" in item["url"] or ":8085/hls/" in item["url"]) else 0)
     return (tier, hb, -SRC_PRIO.get(item["src"], 50), ub, -item["dt"])
 
@@ -200,11 +200,28 @@ def update(ffprobe, max_probe=10, workers=24, limit=0, max_bytes=79000):
         for u in c.get("urls", []):
             if u not in seen:
                 seen.add(u); cands.append(dict(url=u, ua=c.get("ua", ""), src="old"))
-        # 预排序：正式源优先 + 官方/tsfile 提示优先，取前 max_probe 条探测
+        # 按来源轮询取候选（每个源内官方/tsfile 优先），避免单一来源占满探测名额
         def pre(x):
-            return (SRC_PRIO.get(x["src"], 50), 0 if any(k in x["url"] for k in OFFICIAL + ["tsfile", ":8085"]) else 1)
-        cands.sort(key=pre)
-        cands = cands[:max_probe]
+            return 0 if any(k in x["url"] for k in OFFICIAL + ["tsfile", ":8085"]) else 1
+        buckets = {}
+        for x in cands:
+            buckets.setdefault(x["src"], []).append(x)
+        for arr in buckets.values():
+            arr.sort(key=pre)
+        order = ["old", "bestfan", "guovin", "ccsh", "fengymi", "iptvorg"]
+        order += [k for k in buckets if k not in order]
+        picked = []
+        while len(picked) < max_probe:
+            added = False
+            for k in order:
+                arr = buckets.get(k)
+                if arr:
+                    picked.append(arr.pop(0)); added = True
+                    if len(picked) >= max_probe:
+                        break
+            if not added:
+                break
+        cands = picked
         for x in cands:
             jobs.append((c["name"], x["url"], x["ua"] or c.get("ua", "")))
         plan.append((c, cands, is4k))

@@ -19,7 +19,7 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
       - name: Build HD playlist
-        run: python3 update_playlist.py --out live_hd.m3u --max-probe 10 --workers 24 --max-bytes 0
+        run: python3 update_playlist.py --out live_hd.m3u --max-probe 16 --workers 24 --max-bytes 0
 
       - name: Commit if changed
         run: |
