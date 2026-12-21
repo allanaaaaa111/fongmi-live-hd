@@ -23,6 +23,24 @@ SRC_PRIO = {n: i for i, n in enumerate(["bestfan", "guovin", "ccsh", "fengymi", 
 OFFICIAL = ["shangyan-livod-cdn", "hebtv.com", "bestv.cn", "cztv.com", "cgtn.com", "nmtv.cn",
             "zohi.tv", "kan0512.com", "mgtv.com", "hntv", "gzstv.com", "cmvideo.cn", "51zmt"]
 BAD_HOSTS = ["epg.pw", "test_channels", "163189.xyz"]
+# 地方频道只保留四川本地台，分组名改为“四川”
+SICHUAN_GROUP = "四川"
+SICHUAN_CHANNELS = {
+    "乐至综合", "井研综合", "名山综合", "夹江新闻综合", "广安公共", "旺苍新闻综合",
+    "汶川新闻综合", "沐川综合", "泸县新闻综合", "甘孜综合", "荥经综合", "营山电视台",
+    "金川新闻综合", "雅安新闻综合", "青川综合", "广元综合", "广元公共",
+}
+
+
+def apply_sichuan_filter(lineup):
+    out = []
+    for c in lineup:
+        if c.get("group") == "地方频道":
+            c["group"] = SICHUAN_GROUP
+        if c.get("group") == SICHUAN_GROUP and c.get("name") not in SICHUAN_CHANNELS:
+            continue
+        out.append(c)
+    return out
 
 
 def log(*a):
@@ -134,6 +152,7 @@ def update(ffprobe, max_probe=10, workers=24, limit=0, max_bytes=79000):
                 i += 1
         json.dump(lineup, open(lineup_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         log("[lineup] 已从线上列表生成 %d 个频道阵容 lineup.json" % len(lineup))
+    lineup = apply_sichuan_filter(lineup)
     if limit:
         lineup = lineup[:limit]
     pool = {}
@@ -201,6 +220,11 @@ def update(ffprobe, max_probe=10, workers=24, limit=0, max_bytes=79000):
                 continue
             ok.append(dict(url=x["url"], src=x["src"], h=h, w=w, codec=codec, dt=0.0))
         if not ok:
+            # 四川地方台多为国内 CDN，GitHub 海外节点探测可能误判；失败时保留原线路
+            if c.get("group") == SICHUAN_GROUP and c.get("urls"):
+                selected.append((c, c["urls"][:2]))
+                stats["ok"] += 1
+                continue
             stats["dropped"].append(c["name"])
             continue
         ok.sort(key=lambda z: score(z, is4k), reverse=True)
