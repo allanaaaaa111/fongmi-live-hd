@@ -254,14 +254,22 @@ def update(ffprobe, max_probe=10, workers=24, limit=0, max_bytes=79000):
                 continue
             stats["dropped"].append(c["name"])
             continue
-        ok.sort(key=lambda z: score(z, is4k), reverse=True)
-        best = ok[0]
-        # 主线路取最高清；备用线优先 720p 及以下中最高档（网络差时降码率），其次其他线路
-        rest = [z for z in ok if z["url"] != best["url"]]
-        low = sorted([z for z in rest if z["h"] <= 720], key=lambda z: z["h"], reverse=True)
-        high = sorted([z for z in rest if z["h"] > 720], key=lambda z: score(z, is4k), reverse=True)
-        ordered = [best] + low + high
-        cap = 3 if best["h"] >= 2160 or len(c.get("urls", [])) >= 3 else 2
+        byurl = {z["url"]: z for z in ok}
+        # 已有线路只要还能播，就保留原来的顺序（本地按家庭网络测速排好的主线路不被海外节点覆盖）
+        old_ok = [u for u in c.get("urls", []) if u in byurl]
+        if old_ok:
+            best = byurl[old_ok[0]]
+            pinned = [byurl[u] for u in old_ok]
+            news = sorted([z for z in ok if z["url"] not in old_ok], key=lambda z: score(z, is4k), reverse=True)
+            ordered = pinned + news
+        else:
+            ok.sort(key=lambda z: score(z, is4k), reverse=True)
+            best = ok[0]
+            rest = [z for z in ok if z["url"] != best["url"]]
+            low = sorted([z for z in rest if z["h"] <= 720], key=lambda z: z["h"], reverse=True)
+            high = sorted([z for z in rest if z["h"] > 720], key=lambda z: score(z, is4k), reverse=True)
+            ordered = [best] + low + high
+        cap = 3
         # 同 UA 才能混用 headers，这里统一用频道原 UA
         urls, seenu = [], set()
         for z in ordered:
