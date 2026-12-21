@@ -354,24 +354,3 @@ https://lunbo.ottiptv.cc/yy/1382735626
 https://live.metshop.top/yy/1382735626
 #EXTINF:-1 tvg-name="福州少儿" tvg-logo="" group-title="儿童频道" http-user-agent="",福州少儿
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-#EXTINF:-1 tvg-name="之江纪录" tvg-logo="" group-title="纪录频道" http-user-agent="",之江纪录
-http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
-https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
-#EXTINF:-1 tvg-name="玛纳斯" tvg-logo="" group-title="纪录频道" http-user-agent="",玛纳斯
-http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
-#EXTINF:-1 tvg-name="春晚2024" tvg-logo="" group-title="历年春晚" http-user-agent="",春晚2024
-https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
-#EXTINF:-1 tvg-name="春晚2025" tvg-logo="" group-title="历年春晚" http-user-agent="",春晚2025
-https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8
-#EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="" group-title="睛彩频道" http-user-agent="",睛彩竞技
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=jcjj
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=jcjj
-#EXTINF:-1 tvg-name="AMC音乐" tvg-logo="" group-title="音乐频道" http-user-agent="",AMC音乐
-https://AMChls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="四川科教" tvg-logo="" group-title="数字频道" http-user-agent="",四川科教
-http://8.138.7.223/【公众号：榴芒电视】/四川科教.m3u8
-http://173.208.212.130:8181/1080p/sctv8.m3u8
-#EXTINF:-1 tvg-name="笑看风云" tvg-logo="" group-title="其他" http-user-agent="",笑看风云
-https://live.metshop.top/huya/29465858
-#EXTINF:-1 tvg-name="谈判专家" tvg-logo="" group-title="其他" http-user-agent="",谈判专家
-https://live.metshop.top/yy/1382735560

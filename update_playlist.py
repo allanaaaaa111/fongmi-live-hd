@@ -43,6 +43,16 @@ def apply_sichuan_filter(lineup):
     return out
 
 
+# 用户指定彻底删除的分组与频道（每日更新时同样过滤，避免重新出现）
+REMOVED_GROUPS = {"其他", "纪录频道", "历年春晚", "睛彩频道", "音乐频道", "数字频道"}
+REMOVED_NAMES = {"四川科教", "四川科技", "移动四川"}
+
+
+def apply_user_filter(lineup):
+    lineup = apply_user_filter(lineup)
+    return [c for c in lineup if c.get("group") not in REMOVED_GROUPS and c.get("name") not in REMOVED_NAMES]
+
+
 def log(*a):
     print(*a, flush=True)
 

@@ -1247,76 +1247,6 @@
   ]
  },
  {
-  "name": "之江纪录",
-  "group": "纪录频道",
-  "ua": "",
-  "urls": [
-   "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
-   "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"
-  ]
- },
- {
-  "name": "玛纳斯",
-  "group": "纪录频道",
-  "ua": "",
-  "urls": [
-   "http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd"
-  ]
- },
- {
-  "name": "春晚2024",
-  "group": "历年春晚",
-  "ua": "",
-  "urls": [
-   "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8"
-  ]
- },
- {
-  "name": "春晚2025",
-  "group": "历年春晚",
-  "ua": "",
-  "urls": [
-   "https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8",
-   "https://svip.high24-playback.com/20250129/17159_7bca93c4/2000k/hls/mixed.m3u8"
-  ]
- },
- {
-  "name": "睛彩广场舞",
-  "group": "睛彩频道",
-  "ua": "",
-  "urls": [
-   "http://gslbserv.itv.cmvideo.cn:80/3000000020000011523/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=YanG-1989",
-   "http://gslbserv.itv.cmvideo.cn:80/3000000020000011523/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=BingCha"
-  ]
- },
- {
-  "name": "睛彩竞技",
-  "group": "睛彩频道",
-  "ua": "",
-  "urls": [
-   "http://gslbserv.itv.cmvideo.cn:80/3000000020000011528/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=BingCha",
-   "http://gslbserv.itv.cmvideo.cn:80/3000000020000011528/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=YanG-1989"
-  ]
- },
- {
-  "name": "睛彩篮球",
-  "group": "睛彩频道",
-  "ua": "",
-  "urls": [
-   "http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=BingCha",
-   "http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989"
-  ]
- },
- {
-  "name": "睛彩青少",
-  "group": "睛彩频道",
-  "ua": "",
-  "urls": [
-   "http://gslbserv.itv.cmvideo.cn:80/3000000020000011525/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=YanG-1989",
-   "http://gslbserv.itv.cmvideo.cn:80/3000000020000011525/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=BingCha"
-  ]
- },
- {
   "name": "咪视界1",
   "group": "咪视界",
   "ua": "",
@@ -1611,39 +1541,6 @@
   "urls": [
    "http://gslbserv.itv.cmvideo.cn:80/3000000001000028638/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000028638&livemode=1&stbId=BingCha",
    "http://gslbserv.itv.cmvideo.cn:80/3000000001000028638/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000028638&livemode=1&stbId=YanG-1989"
-  ]
- },
- {
-  "name": "AMC音乐",
-  "group": "音乐频道",
-  "ua": "",
-  "urls": [
-   "https://AMChls.wns.live/hls/stream.m3u8"
-  ]
- },
- {
-  "name": "四川科教",
-  "group": "数字频道",
-  "ua": "",
-  "urls": [
-   "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8",
-   "http://8.138.7.223/【公众号：榴芒电视】/四川科教.m3u8"
-  ]
- },
- {
-  "name": "笑看风云",
-  "group": "其他",
-  "ua": "",
-  "urls": [
-   "https://live.metshop.top/huya/29465858"
-  ]
- },
- {
-  "name": "谈判专家",
-  "group": "其他",
-  "ua": "",
-  "urls": [
-   "https://live.metshop.top/yy/1382735560"
   ]
  }
 ]
