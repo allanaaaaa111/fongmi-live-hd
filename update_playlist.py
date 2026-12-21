@@ -243,25 +243,31 @@ def update(ffprobe, max_probe=10, workers=24, limit=0, max_bytes=79000):
             if not r:
                 continue
             h, w, codec = r
-            if h < 720:
+            if h < 480:
                 continue
             ok.append(dict(url=x["url"], src=x["src"], h=h, w=w, codec=codec, dt=0.0))
         if not ok:
             # 四川地方台多为国内 CDN，GitHub 海外节点探测可能误判；失败时保留原线路
             if c.get("group") == SICHUAN_GROUP and c.get("urls"):
-                selected.append((c, c["urls"][:2]))
+                selected.append((c, c["urls"][:3]))
                 stats["ok"] += 1
                 continue
             stats["dropped"].append(c["name"])
             continue
         ok.sort(key=lambda z: score(z, is4k), reverse=True)
         best = ok[0]
+        # 主线路取最高清；备用线优先 720p 及以下中最高档（网络差时降码率），其次其他线路
+        rest = [z for z in ok if z["url"] != best["url"]]
+        low = sorted([z for z in rest if z["h"] <= 720], key=lambda z: z["h"], reverse=True)
+        high = sorted([z for z in rest if z["h"] > 720], key=lambda z: score(z, is4k), reverse=True)
+        ordered = [best] + low + high
+        cap = 3 if best["h"] >= 2160 or len(c.get("urls", [])) >= 3 else 2
         # 同 UA 才能混用 headers，这里统一用频道原 UA
         urls, seenu = [], set()
-        for z in ok:
+        for z in ordered:
             if z["url"] not in seenu:
                 seenu.add(z["url"]); urls.append(z["url"])
-            if len(urls) >= 2:
+            if len(urls) >= cap:
                 break
         old_best = max([results[(c["name"], u)][1] for u in c.get("urls", []) if results.get((c["name"], u))] or [0])
         if best["h"] > old_best:
@@ -282,7 +288,7 @@ def update(ffprobe, max_probe=10, workers=24, limit=0, max_bytes=79000):
                      % (c["name"], c["group"], c.get("ua", ""), c["name"]))
             L.extend(urls)
         return "\n".join(L) + "\n"
-    p = 2
+    p = 3
     text = build(selected)
     while max_bytes and len(text.encode("utf-8")) > max_bytes and p > 1:
         p -= 1
