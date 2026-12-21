@@ -1,0 +1,30 @@
+name: daily-update-live-hd
+
+on:
+  schedule:
+    # 04:40 UTC+8 = 20:40 UTC (前一天)
+    - cron: '40 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg (provides ffprobe)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Build HD playlist
+        run: python3 update_playlist.py --out live_hd.m3u --max-probe 10 --workers 24 --max-bytes 0
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add live_hd.m3u lineup.json
+          git diff --cached --quiet || git commit -m "auto update live_hd.m3u $(date -u +%F)"
+          git push
