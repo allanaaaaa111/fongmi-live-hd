@@ -22,7 +22,7 @@ SOURCES = [
 SRC_PRIO = {n: i for i, n in enumerate(["bestfan", "guovin", "ccsh", "fengymi", "iptvorg", "old"])}
 OFFICIAL = ["shangyan-livod-cdn", "hebtv.com", "bestv.cn", "cztv.com", "cgtn.com", "nmtv.cn",
             "zohi.tv", "kan0512.com", "mgtv.com", "hntv", "gzstv.com", "cmvideo.cn", "51zmt"]
-BAD_HOSTS = ["epg.pw", "test_channels", "163189.xyz"]
+BAD_HOSTS = ["epg.pw", "test_channels", "163189.xyz", "p2.bdstatic.com/rtmp.liveshow"]
 # 地方频道只保留四川本地台，分组名改为“四川”
 SICHUAN_GROUP = "四川"
 SICHUAN_CHANNELS = {
