@@ -4,8 +4,9 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
-   "http://cdn5.163189.xyz/163189/cctv1"
+   "http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://122.136.195.178:8085/hls/1/index.m3u8",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8"
   ]
  },
  {
@@ -13,6 +14,8 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
+   "http://218.13.170.98:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8",
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8"
   ]
  },
@@ -22,6 +25,7 @@
   "ua": "",
   "urls": [
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
+   "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
    "http://45.192.97.170:8880/play/265869.m3u8"
   ]
  },
@@ -31,7 +35,8 @@
   "ua": "",
   "urls": [
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
-   "http://45.192.97.170:8880/play/265870.m3u8"
+   "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
+   "http://124.90.45.52:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -39,8 +44,9 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
-   "http://124.90.45.52:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://222.223.41.27:8888/hls/5/index.m3u8",
+   "http://124.90.45.52:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -48,8 +54,8 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8",
-   "http://104.152.209.49:8181/720p/cctv5p.m3u8"
+   "http://120.238.94.82:9901/tsfile/live/1030_1.m3u8",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8"
   ]
  },
  {
@@ -57,9 +63,8 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
-   "http://45.192.97.170:8880/play/265872.m3u8",
-   "http://104.152.209.49:8181/720p/cctv6.m3u8",
-   "http://8.138.7.223/so/tool/live/20261201111447_00005.m3u8"
+   "http://114.241.110.52:85/tsfile/live/6/1006_1.m3u8?key=txiptv",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8"
   ]
  },
  {
@@ -67,8 +72,8 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8",
-   "http://36.136.38.87:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://114.241.110.52:85/tsfile/live/7/1007_1.m3u8?key=txiptv",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8"
   ]
  },
  {
@@ -77,7 +82,8 @@
   "ua": "",
   "urls": [
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
-   "http://104.152.209.49:8181/720p/cctv8.m3u8"
+   "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
+   "http://45.192.97.170:8880/play/265874.m3u8"
   ]
  },
  {
@@ -86,6 +92,7 @@
   "ua": "",
   "urls": [
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8",
+   "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8",
    "http://36.136.38.87:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
@@ -94,6 +101,8 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
+   "http://221.7.175.154:8445/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://114.241.110.52:85/tsfile/live/10/1010_1.m3u8?key=txiptv",
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8"
   ]
  },
@@ -102,7 +111,9 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8"
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
+   "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
+   "http://45.192.97.170:8880/play/265877.m3u8"
   ]
  },
  {
@@ -110,9 +121,8 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
-   "http://36.136.38.87:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://60.13.52.236:65500/newlive/live/hls/12/live.m3u8",
-   "http://104.152.209.49:8181/720p/cctv12.m3u8"
+   "http://122.136.195.178:8085/hls/12/index.m3u8",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8"
   ]
  },
  {
@@ -121,7 +131,8 @@
   "ua": "",
   "urls": [
    "https://event.pull.hebtv.com/jishi/cp1.m3u8",
-   "https://epg.pw/stream/5d3d047c64e44d0a24dc33e5700e579457201d2960036b43819bd930a0bb76a7.m3u8"
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
+   "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8"
   ]
  },
  {
@@ -129,7 +140,8 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
+   "http://122.136.195.178:8085/hls/14/index.m3u8",
+   "http://114.241.110.52:85/tsfile/live/14/1014_1.m3u8?key=txiptv",
    "https://event.pull.hebtv.com/jishi/cp2.m3u8"
   ]
  },
@@ -139,7 +151,8 @@
   "ua": "",
   "urls": [
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
-   "http://116.77.33.98:44330/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0"
+   "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
+   "http://45.192.97.170:8880/play/265881.m3u8"
   ]
  },
  {
@@ -148,8 +161,8 @@
   "ua": "",
   "urls": [
    "https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8",
-   "http://cdn5.163189.xyz/163189/cctv16",
-   "http://173.208.234.146/live/cctv16.m3u8"
+   "http://173.208.212.130:8181/720p/cctv16.m3u8",
+   "http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub"
   ]
  },
  {
@@ -157,8 +170,8 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8",
-   "http://112.27.5.218:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://122.136.195.178:8085/hls/17/index.m3u8",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8"
   ]
  },
  {
@@ -166,7 +179,8 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
-   "https://0472.org/hls/cgtn.m3u8"
+   "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
+   "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8"
   ]
  },
  {
@@ -175,7 +189,7 @@
   "ua": "",
   "urls": [
    "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
-   "https://0472.org/hls/cgtn.m3u8"
+   "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8"
   ]
  },
  {
@@ -216,9 +230,8 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
-   "http://110.40.170.5:8890/diai/live_iptv.php?id=52&token=sfjfd78tfk",
    "http://206.187.210.30/sf/yt.php?l=0&type=play&id=chchd",
-   "http://hzzzz530.com:4022/udp/239.69.1.241:11088"
+   "http://192.151.150.154/live/chchd.m3u8"
   ]
  },
  {
@@ -227,7 +240,6 @@
   "ua": "",
   "urls": [
    "http://120.198.86.186:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://110.40.170.5:8890/diai/live_iptv.php?id=50&token=sfjfd78tfk",
    "http://120.238.94.82:9901/tsfile/live/1052_1.m3u8"
   ]
  },
@@ -236,9 +248,9 @@
   "group": "央视频道",
   "ua": "",
   "urls": [
-   "http://8.138.7.223/tv/migu3.php?id=chcjtdy",
-   "http://110.40.170.5:8890/diai/live_iptv.php?id=51&token=sfjfd78tfk",
-   "http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub"
+   "http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8",
+   "http://45.192.97.170:8880/play/1882.m3u8",
+   "http://107.150.60.122/live/chcjt.m3u8"
   ]
  },
  {
@@ -246,7 +258,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8"
+   "http://124.228.160.215:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://107.150.60.122/live/hnwshd.m3u8"
   ]
  },
  {
@@ -254,8 +267,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8",
    "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-   "http://45.192.97.170:8880/play/265902.m3u8"
+   "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8"
   ]
  },
  {
@@ -263,8 +277,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8",
-   "http://45.192.97.170:8880/play/265894.m3u8"
+   "http://114.241.110.52:85/tsfile/live/32/1032_1.m3u8?key=txiptv",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8"
   ]
  },
  {
@@ -272,7 +286,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://45.192.97.170:8880/play/265903.m3u8",
+   "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+   "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8"
   ]
  },
@@ -281,7 +296,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://45.192.97.170:8880/play/265886.m3u8"
+   "http://120.76.248.139/live/bfgd/4200000092.m3u8",
+   "http://45.192.97.170:8880/play/265886.m3u8",
+   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd"
   ]
  },
  {
@@ -289,6 +306,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "http://173.208.212.130:8181/1080p/szwshd.m3u8",
+   "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8",
    "http://36.136.38.87:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
@@ -297,7 +316,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://45.192.97.170:8880/play/265884.m3u8"
+   "http://120.76.248.139/live/bfgd/4200000083.m3u8",
+   "http://45.192.97.170:8880/play/265884.m3u8",
+   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd"
   ]
  },
  {
@@ -305,8 +326,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://36.136.38.87:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://114.241.110.52:85/tsfile/live/29/1029_1.m3u8?key=txiptv"
+   "http://114.241.110.52:85/tsfile/live/29/1029_1.m3u8?key=txiptv",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8"
   ]
  },
  {
@@ -314,7 +335,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://36.136.38.87:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://61.136.172.236:9901/tsfile/live/0131_1.m3u8",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8"
   ]
  },
  {
@@ -322,7 +345,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://60.13.52.236:65500/newlive/live/hls/26/live.m3u8"
+   "http://120.76.248.139/live/bfgd/4200000102.m3u8",
+   "http://173.208.212.130:8181/1080p/hbwshd.m3u8",
+   "http://192.151.150.154/live/hbwshd.m3u8"
   ]
  },
  {
@@ -330,8 +355,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481",
-   "http://36.136.38.87:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://221.7.175.154:8445/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8"
   ]
  },
  {
@@ -339,7 +364,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://36.136.38.87:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "https://event.pull.hebtv.com/live/live101.m3u8",
+   "http://221.7.175.154:8445/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -347,7 +373,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8"
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8",
+   "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+   "http://45.192.97.170:8880/play/265899.m3u8"
   ]
  },
  {
@@ -355,8 +383,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8",
-   "http://36.136.38.87:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://218.13.139.26:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8"
   ]
  },
  {
@@ -364,8 +392,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8",
-   "http://36.136.38.87:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://221.7.175.154:8445/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://222.223.41.27:8888/hls/43/index.m3u8",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8"
   ]
  },
  {
@@ -373,8 +402,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://36.136.38.87:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
+   "http://114.241.110.52:85/tsfile/live/43/1043_1.m3u8?key=txiptv",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_FUJIAN-HQ/G_FUJIAN-HQ.m3u8"
   ]
  },
  {
@@ -382,8 +411,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8",
-   "http://60.13.52.236:65500/newlive/live/hls/48/live.m3u8"
+   "http://114.241.110.52:85/tsfile/live/37/1037_1.m3u8?key=txiptv",
+   "http://219.147.245.238:25480/newlive/live/hls/89/live.m3u8",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8"
   ]
  },
  {
@@ -391,6 +421,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8",
+   "http://45.192.97.170:8880/play/265896.m3u8",
    "http://36.136.38.87:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
@@ -399,7 +431,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://36.136.38.87:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://221.226.51.220:50081/newlive/live/hls/31/live.m3u8",
+   "http://36.110.54.118:866/hls/25/index.m3u8",
+   "http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8"
   ]
  },
  {
@@ -408,6 +442,7 @@
   "ua": "",
   "urls": [
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8",
+   "http://45.192.97.170:8880/play/1595.m3u8",
    "http://60.13.52.236:65500/newlive/live/hls/38/live.m3u8"
   ]
  },
@@ -416,7 +451,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://36.136.38.87:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8",
+   "http://36.136.38.87:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://120.198.95.220:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&down=1"
   ]
  },
  {
@@ -425,7 +462,8 @@
   "ua": "",
   "urls": [
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8",
-   "http://36.136.38.87:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://36.136.38.87:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://60.13.52.236:65500/newlive/live/hls/42/live.m3u8"
   ]
  },
  {
@@ -433,8 +471,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8",
-   "http://36.136.38.87:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8",
+   "http://218.104.239.114:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8"
   ]
  },
  {
@@ -442,7 +481,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8"
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8",
+   "http://45.192.97.170:8880/play/265901.m3u8"
   ]
  },
  {
@@ -450,6 +490,7 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
    "https://live.gstv.com.cn/live/oxfhvoy.m3u8"
   ]
  },
@@ -458,7 +499,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://36.136.38.87:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://114.241.110.52:85/tsfile/live/47/1047_1.m3u8?key=txiptv"
   ]
  },
  {
@@ -466,8 +508,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8",
-   "http://61.138.99.166:10080/hls/99/index.m3u8"
+   "http://183.11.239.36:808/hls/124/index.m3u8",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8"
   ]
  },
  {
@@ -475,8 +517,7 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
-   "http://8.138.7.223/so/tool/live/20261201111421_00011.m3u8"
+   "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
   ]
  },
  {
@@ -484,8 +525,7 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://112.99.193.34:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -493,7 +533,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8"
+   "http://120.198.86.186:9901/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://60.13.52.236:65500/newlive/live/hls/44/live.m3u8",
+   "http://124.90.45.52:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -501,8 +543,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0"
+   "http://118.193.115.2:9901/tsfile/live/0110_1.m3u8?key=txiptv",
+   "http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -510,7 +552,7 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8",
+   "http://221.7.175.154:8445/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://120.198.86.186:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
@@ -519,6 +561,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "http://183.11.239.36:808/hls/132/index.m3u8",
+   "http://gmxw.7766.org:808/hls/132/index.m3u8",
    "http://167.88.62.43:64011/0.ts"
   ]
  },
@@ -527,8 +571,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8",
-   "https://iptv.catvod.com/catvod.php?id=ssws"
+   "http://183.11.239.36:808/hls/76/index.m3u8",
+   "http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8",
+   "https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8"
   ]
  },
  {
@@ -536,7 +581,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "https://cdn15.163189.xyz/163189/wxty"
+   "http://198.204.228.26/live/wxtyhd.m3u8",
+   "http://38.75.136.137:98/gslb/dsdqpub/wxtyhd.m3u8?auth=testpub",
+   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wxtyhd"
   ]
  },
  {
@@ -544,7 +591,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u"
+   "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u",
+   "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8"
   ]
  },
  {
@@ -552,8 +600,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv",
-   "http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://31.43.191.125:8080/restream/restream/34629"
   ]
  },
  {
@@ -561,8 +609,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv",
-   "http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://31.43.191.125:8080/restream/restream/34641"
   ]
  },
  {
@@ -570,9 +618,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8",
+   "http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx",
    "https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8",
-   "http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx"
+   "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8"
   ]
  },
  {
@@ -580,9 +628,8 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
-   "http://8.138.7.223/so/tool/live/20261201111421_00019.m3u8",
-   "http://38.75.136.137:98/gslb/dsdqpub/xmws.m3u8?auth=testpub",
-   "https://iptv.catvod.com/catvod.php?id=xmws"
+   "http://221.226.51.220:50081/newlive/live/hls/28/live.m3u8",
+   "http://8.138.7.223/so/tool/live/20261201111421_00019.m3u8"
   ]
  },
  {
@@ -590,8 +637,9 @@
   "group": "卫视频道",
   "ua": "",
   "urls": [
+   "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
    "http://srs.iyb983.cn/video/CYS/index.m3u8",
-   "http://gmxw.7766.org:808/hls/15/index.m3u8"
+   "https://srs.iyb983.cn/video/CYS/index.m3u8"
   ]
  },
  {
@@ -607,9 +655,8 @@
   "group": "四川",
   "ua": "",
   "urls": [
-   "http://175.155.106.72:89/live1/live1.m3u8?zsicd;http://rmlive.lzxrmtzx.com/live1/live1.m3u8?zsicd",
    "http://175.155.106.72:89/live1/live1.m3u8?zsicd",
-   "http://175.155.106.72:89/live1/live1.m3u8"
+   "http://rmlive.lzxrmtzx.com/live1/live1.m3u8?zsicd"
   ]
  },
  {
@@ -634,9 +681,7 @@
   "group": "四川",
   "ua": "",
   "urls": [
-   "http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8",
-   "http://tvfile.swrmt.cn/nmip-media/channellive/channel100064/playlist.m3u8",
-   "http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd"
+   "http://tvfile.swrmt.cn/nmip-media/channellive/channel100064/playlist.m3u8"
   ]
  },
  {
@@ -644,9 +689,9 @@
   "group": "四川",
   "ua": "",
   "urls": [
+   "http://live1.gatv.com.cn:85/live/GGPD.m3u8",
    "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8",
-   "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd",
-   "http://live1.gatv.com.cn:85/live/GGPD.m3u8"
+   "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd"
   ]
  },
  {
@@ -654,8 +699,6 @@
   "group": "四川",
   "ua": "",
   "urls": [
-   "http://channel.wcrmt.cn/nmip-media/channellive/channel105268/playlist.m3u8",
-   "http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8",
    "http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
   ]
  },
@@ -672,9 +715,8 @@
   "group": "四川",
   "ua": "",
   "urls": [
-   "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8",
-   "https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8",
-   "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd"
+   "https://m3u8channel-sm.yunxya.com/nmip-media/channellive/channel100420/playlist.m3u8",
+   "https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8"
   ]
  },
  {
@@ -690,8 +732,9 @@
   "group": "四川",
   "ua": "",
   "urls": [
-   "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8",
-   "http://file.ysxtv.cn/nmip-media/channellive/channel101492/playlist.m3u8"
+   "http://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8",
+   "http://file.ysxtv.cn/nmip-media/channellive/channel101492/playlist.m3u8",
+   "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8"
   ]
  },
  {
@@ -699,7 +742,9 @@
   "group": "四川",
   "ua": "",
   "urls": [
-   "http://tv.drs.ysxtv.cn:8100/channellive/ystv-bak.flv"
+   "http://tv.drs.ysxtv.cn:8100/channellive/ystv-bak.flv",
+   "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8",
+   "https://file.ysxtv.cn/nmip-media/channellive/channel101492/playlist.m3u8"
   ]
  },
  {
@@ -708,7 +753,8 @@
   "ua": "",
   "urls": [
    "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd",
-   "http://139.203.180.9:90/live/zhxw.m3u8"
+   "http://139.203.180.9:90/live/zhxw.m3u8",
+   "http://live.jinchuanrmt.com:90/live/zhxw.m3u8"
   ]
  },
  {
@@ -717,6 +763,7 @@
   "ua": "",
   "urls": [
    "https://play.yunxya.com/channellive/xinwen.m3u8",
+   "http://play.yunxya.com/channellive/xinwen.m3u8",
    "http://110.40.170.5:8890/diai/live_iptv.php?id=53&token=sfjfd78tfk"
   ]
  },
@@ -797,7 +844,6 @@
   "group": "电影频道",
   "ua": "",
   "urls": [
-   "http://tv.zimtv.cn/tv/player/api/huya.php?id=23865161",
    "https://live.metshop.top/huya/23865161",
    "https://lbds.us.ci/23865161"
   ]
@@ -808,7 +854,8 @@
   "ua": "",
   "urls": [
    "https://godmusic.bs2dl.yy.com/dHZlZmVhMWUxMDYzYjQ0ZmJkYjU4MmE4NDlkYjRmNmMxMy0xMTY2Mzk0Njky?Cf=cf.mp4",
-   "https://txmov2.a.kwimgs.com/upic/2021/02/26/11/BMjAyMTAyMjYxMTAwNTBfNDAzMDAxOTlfNDUwNDcyNzM5MTRfMF8z_b_B75ed716649c36f65fc2354f75dba47a5.mp4"
+   "https://txmov2.a.kwimgs.com/upic/2021/02/26/11/BMjAyMTAyMjYxMTAwNTBfNDAzMDAxOTlfNDUwNDcyNzM5MTRfMF8z_b_B75ed716649c36f65fc2354f75dba47a5.mp4",
+   "https://live.ottiptv.cc/yy/1351814644"
   ]
  },
  {
@@ -824,9 +871,9 @@
   "group": "电影频道",
   "ua": "",
   "urls": [
-   "http://tv.zimtv.cn/tv/player/api/huya.php?id=23864973",
-   "http://tv.zimtv.cn/tv/player/api/huya.php?id=29465848",
-   "https://live.metshop.top/huya/30080146"
+   "https://live.metshop.top/huya/30080146",
+   "http://live.ottiptv.cc/huya/30080146",
+   "https://lbds.us.ci/29465848"
   ]
  },
  {
@@ -834,9 +881,9 @@
   "group": "电影频道",
   "ua": "",
   "urls": [
-   "http://tv.zimtv.cn/tv/player/api/huya.php?id=29465849",
    "https://live.metshop.top/huya/29465849",
-   "https://lbds.us.ci/29465849"
+   "https://lbds.us.ci/29465849",
+   "https://live.ottiptv.cc/huya/29465849"
   ]
  },
  {
@@ -908,6 +955,7 @@
   "group": "电影频道",
   "ua": "",
   "urls": [
+   "http://ali-xwl.cztv.com/live/channel041080Plxw.m3u8",
    "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8",
    "http://ali-xwl.cztv.com/live/channel04720Plxw.m3u8"
   ]
@@ -939,7 +987,7 @@
  {
   "name": "电影周星星",
   "group": "电影频道",
-  "ua": "iPhone",
+  "ua": "",
   "urls": [
    "http://live.metshop.top/huya/11336587?cdn=alicdn"
   ]
@@ -1045,9 +1093,8 @@
   "group": "电影频道",
   "ua": "",
   "urls": [
-   "http://tv.zimtv.cn/tv/player/api/huya.php?id=23860039",
-   "http://tv.zimtv.cn/tv/player/api/huya.php?id=29465857",
-   "https://live.metshop.top/huya/29465857"
+   "https://live.metshop.top/huya/29465857",
+   "https://lbds.us.ci/29465857"
   ]
  },
  {
@@ -1055,7 +1102,8 @@
   "group": "电影频道",
   "ua": "",
   "urls": [
-   "http://tv.zimtv.cn/tv/player/api/huya.php?id=23865080"
+   "https://live.ottiptv.cc/yy/28265277",
+   "http://live.ottiptv.cc/huya/23650774"
   ]
  },
  {
@@ -1079,8 +1127,9 @@
   "group": "儿童频道",
   "ua": "",
   "urls": [
-   "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-   "https://ali-xwl.cztv.com/live/channel08720Pnew.m3u8"
+   "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?",
+   "https://ali-xwl.cztv.com/live/channel08720Pnew.m3u8",
+   "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8"
   ]
  },
  {
