@@ -49,7 +49,6 @@ REMOVED_NAMES = {"四川科教", "四川科技", "移动四川"}
 
 
 def apply_user_filter(lineup):
-    lineup = apply_user_filter(lineup)
     return [c for c in lineup if c.get("group") not in REMOVED_GROUPS and c.get("name") not in REMOVED_NAMES]
 
 
@@ -163,6 +162,7 @@ def update(ffprobe, max_probe=10, workers=24, limit=0, max_bytes=79000):
         json.dump(lineup, open(lineup_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         log("[lineup] 已从线上列表生成 %d 个频道阵容 lineup.json" % len(lineup))
     lineup = apply_sichuan_filter(lineup)
+    lineup = apply_user_filter(lineup)
     if limit:
         lineup = lineup[:limit]
     pool = {}
@@ -258,10 +258,20 @@ def update(ffprobe, max_probe=10, workers=24, limit=0, max_bytes=79000):
         # 已有线路只要还能播，就保留原来的顺序（本地按家庭网络测速排好的主线路不被海外节点覆盖）
         old_ok = [u for u in c.get("urls", []) if u in byurl]
         if old_ok:
-            best = byurl[old_ok[0]]
-            pinned = [byurl[u] for u in old_ok]
-            news = sorted([z for z in ok if z["url"] not in old_ok], key=lambda z: score(z, is4k), reverse=True)
-            ordered = pinned + news
+            # 既有线路保持人工排好的顺序；但如果仅剩低分辨率旧线路、而探测到更高分辨率的新线路，强制升级优先
+            best_old = byurl[old_ok[0]]
+            higher = [z for z in ok if z["h"] > best_old["h"]]
+            if higher:
+                ok.sort(key=lambda z: score(z, is4k), reverse=True)
+                best = ok[0]
+                low = sorted([z for z in ok if z["url"] != best["url"] and z["h"] <= 720], key=lambda z: z["h"], reverse=True)
+                high = sorted([z for z in ok if z["url"] != best["url"] and z["h"] > 720], key=lambda z: score(z, is4k), reverse=True)
+                ordered = [best] + low + high
+            else:
+                best = best_old
+                pinned = [byurl[u] for u in old_ok]
+                news = sorted([z for z in ok if z["url"] not in old_ok], key=lambda z: score(z, is4k), reverse=True)
+                ordered = pinned + news
         else:
             ok.sort(key=lambda z: score(z, is4k), reverse=True)
             best = ok[0]
