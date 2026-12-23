@@ -6,6 +6,18 @@
 https://raw.githubusercontent.com/allanaaaaa111/fongmi-live-hd/main/live_hd.m3u
 ```
 
+## FongMi 点播配置
+
+```
+https://raw.githubusercontent.com/allanaaaaa111/fongmi-live-hd/main/vod.json
+```
+
+- 已移除 KTV 点歌站点和 `ktv.js`
+- 只保留精选影视源、官方源、短剧、动漫、本地播放
+- 已清理实测失效的直连源，以及网盘/磁力/体育/听书/教育等非观影杂项
+- `spider` 使用 qist 最新 jar，md5 已写入配置
+- `lives` 只保留乘风TV直播源
+
 ## 更新方式
 
 - GitHub Actions 每周日北京时间 **04:40** 自动运行
