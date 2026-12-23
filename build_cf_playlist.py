@@ -14,6 +14,29 @@ CFTV_ZIP_PASSWORD = 'DDs@libkajkDJ#xktv'
 
 AD_NAMES = re.compile(r'^(休闲推荐|日用百货|随心看|热门推荐|今日热销|乐享好物|猜你喜欢|新品特惠|跟我学养生|精品推荐)\d*$')
 AD_URL_PARTS = ('/ad.m3u8', '/ad.', '?id=ad', '&id=ad', 'live.enai1.cn/playlist/818.m3u8')
+CCTV_NAME_RE = re.compile(r'^CCTV[- ]?(\d{1,2})(\+)?', re.I)
+
+
+def cctv_key(name):
+    """把 CCTV-1HD / CCTV-1综合 / CCTV-13新闻 统一成 CCTV-1 / CCTV-13。"""
+    m = CCTV_NAME_RE.match(name.strip())
+    if not m:
+        return None
+    num = int(m.group(1))
+    if not 1 <= num <= 17:
+        return None
+    return 'CCTV-5+' if num == 5 and m.group(2) else f'CCTV-{num}'
+
+
+def load_cctv_quality(path):
+    if not path or not os.path.exists(path):
+        return {}
+    raw = json.load(open(path, encoding='utf-8'))
+    out = {}
+    for key, val in raw.items():
+        urls = val.get('urls', []) if isinstance(val, dict) else val
+        out[key] = [clean_url(u) for u in urls if u]
+    return out
 
 KID_KW = ['儿童','少儿','动画','动漫','卡通','儿歌','宝宝','亲子','早教','益智','童年','海绵宝宝',
           '灌篮','樱木花道','奥特曼','哆啦','蜡笔小新','猫和老鼠','熊出没','小猪佩奇','汪汪队',
@@ -126,17 +149,43 @@ def parse_source(path):
                 lst.append(cu)
     return cats, urls, removed_ads, skipped_other
 
-def regroup(cats, urls):
+def regroup(cats, urls, cctv_quality=None):
     """返回新的 groups: group -> [(channel_name, [urls])]"""
     groups = collections.OrderedDict()
+    cctv_quality = cctv_quality or {}
+
     def add(group, name, us):
         if us:
             groups.setdefault(group, []).append((name, us))
 
     # 1) 央视 + 卫视 -> 省级频道
+    # 央视按台号合并（CCTV-1HD / CCTV-1综合 -> CCTV-1），再用实测最高清晰度线路替换。
+    cctv_order = []
+    cctv_urls = collections.OrderedDict()
+    other_top = []
     for cat in ('央视', '卫视'):
         for name in cats.get(cat, []):
-            add('省级频道', name, urls.get((cat, name), []))
+            us = urls.get((cat, name), [])
+            if not us:
+                continue
+            key = cctv_key(name)
+            if not key:
+                other_top.append((name, us))
+                continue
+            if key not in cctv_urls:
+                cctv_order.append(key)
+                cctv_urls[key] = []
+            for u in us:
+                if u not in cctv_urls[key]:
+                    cctv_urls[key].append(u)
+
+    for key in cctv_order:
+        merged = cctv_urls[key]
+        preferred = cctv_quality.get(key)
+        selected = [u for u in preferred if u in merged] if preferred else []
+        add('省级频道', key, selected or merged)
+    for name, us in other_top:
+        add('省级频道', name, us)
 
     # 2) 地方频道：四川最先，其余省份按原顺序
     province_cats = [c for c in cats if c not in ('央视', '卫视', '斗鱼')]
@@ -188,13 +237,14 @@ def main():
     ap.add_argument('--out', default='乘风TV节目表_预览.m3u')
     ap.add_argument('--list-out', default='乘风TV频道清单_预览.txt')
     ap.add_argument('--quality', default=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'local_quality.json'))
+    ap.add_argument('--cctv-quality', default=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cctv_quality.json'))
     args = ap.parse_args()
     input_path = args.input
     if args.download:
         input_path, nbytes = download_source()
         print('已下载乘风TV源:', input_path, nbytes, 'bytes')
     cats, urls, removed_ads, skipped = parse_source(input_path)
-    groups = regroup(cats, urls)
+    groups = regroup(cats, urls, load_cctv_quality(args.cctv_quality))
     if os.path.exists(args.quality):
         q = json.load(open(args.quality, encoding='utf-8'))
         kept, dropped = [], 0

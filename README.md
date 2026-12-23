@@ -22,7 +22,8 @@ https://raw.githubusercontent.com/allanaaaaa111/fongmi-live-hd/main/vod.json
 
 - GitHub Actions 每周日北京时间 **04:40** 自动运行
 - 自动下载并解密乘风TV频道表 zip → 删除广告频道/广告线路 → 只保留 HTTP/HTTPS 线路
-- 分组：央视+卫视→「省级频道」，其余省份→「地方频道」（四川在最前），斗鱼→「电视频道 / 电影频道 / 儿童频道」（已清理主播、生活、游戏直播间）
+- 分组：央视+卫视→「省级频道」，其余省份→「地方频道」（四川在前），斗鱼→「电视频道 / 电影频道 / 儿童频道」（已清理主播、生活、游戏直播间）
+- 央视按台号合并去重（如 `CCTV-1HD` / `CCTV-1综合` → `CCTV-1`），只保留实测清晰度最高的线路（见 `cctv_quality.json`，17 个台为 1080p，CCTV-15 为当前源最高 800x600）
 - 地方频道应用 `local_quality.json` 质量名单（已实测可用的线路）
 - 更新后自动 commit 回仓库，电视上的 FongMi 使用固定 raw 地址，打开/刷新即可拿到最新内容
 
@@ -41,6 +42,7 @@ python3 build_cf_playlist.py --download --out live_hd.m3u --list-out 乘风TV频
 | `live_hd.m3u` | 电视使用的当前节目表 |
 | `build_cf_playlist.py` | 下载乘风TV源、去广告、分组、应用质量名单 |
 | `local_quality.json` | 地方频道实测保留的频道与对应可用线路 |
+| `cctv_quality.json` | 央视频道实测最高清晰度线路（按台号去重） |
 | `乘风TV频道清单.txt` | 可读频道清单 |
 | `.github/workflows/daily-update.yml` | 每周日自动更新并提交 |
 | `sc_mobile_proxy_test.py` | 四川移动代理/组播实测脚本（`SC_MOBILE_PROXY=http://ip:port` 可指定代理） |

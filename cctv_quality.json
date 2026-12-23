@@ -1,0 +1,116 @@
+{
+  "CCTV-1": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226736/1.m3u8",
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226737/1.m3u8",
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226635/1.m3u8"
+    ]
+  },
+  "CCTV-2": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226739/1.m3u8"
+    ]
+  },
+  "CCTV-3": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226720/1.m3u8"
+    ]
+  },
+  "CCTV-4": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226725/1.m3u8"
+    ]
+  },
+  "CCTV-5": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226731/1.m3u8"
+    ]
+  },
+  "CCTV-6": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226699/1.m3u8"
+    ]
+  },
+  "CCTV-7": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226721/1.m3u8"
+    ]
+  },
+  "CCTV-8": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226715/1.m3u8"
+    ]
+  },
+  "CCTV-9": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226651/1.m3u8",
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226657/1.m3u8"
+    ]
+  },
+  "CCTV-10": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226708/1.m3u8"
+    ]
+  },
+  "CCTV-11": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226714/1.m3u8"
+    ]
+  },
+  "CCTV-12": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226723/1.m3u8",
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226748/1.m3u8"
+    ]
+  },
+  "CCTV-13": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226717/1.m3u8"
+    ]
+  },
+  "CCTV-14": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226645/1.m3u8",
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226663/1.m3u8"
+    ]
+  },
+  "CCTV-15": {
+    "resolution": "800x600",
+    "urls": [
+      "http://play.kankanlive.com/live/1698423607826914.m3u8"
+    ]
+  },
+  "CCTV-16": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226825/1.m3u8"
+    ]
+  },
+  "CCTV-17": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226727/1.m3u8",
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226660/1.m3u8"
+    ]
+  },
+  "CCTV-5+": {
+    "resolution": "1920x1080",
+    "urls": [
+      "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226711/1.m3u8"
+    ]
+  }
+}
