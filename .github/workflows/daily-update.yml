@@ -2,12 +2,16 @@ name: daily-update-live-hd
 
 on:
   schedule:
-    # 04:40 UTC+8 = 20:40 UTC (前一天)
+    # 每天北京时间 04:40 更新
     - cron: '40 20 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: daily-update-live-hd
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -15,16 +19,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install ffmpeg (provides ffprobe)
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
 
-      - name: Build HD playlist
-        run: python3 update_playlist.py --out live_hd.m3u --max-probe 16 --workers 24 --max-bytes 0
+      - name: Build playlist from 乘风TV source
+        env:
+          CFTV_ZIP_URL: http://205.185.127.175:88/api/zip/zipzztv/202609301135/zztv_all_gdyd_62af6dc25d9c841aa039976b1e638938.zip
+        run: python3 build_cf_playlist.py --download --out live_hd.m3u --list-out 乘风TV频道清单.txt
 
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add live_hd.m3u lineup.json
-          git diff --cached --quiet || git commit -m "auto update live_hd.m3u $(date -u +%F)"
+          git add live_hd.m3u 乘风TV频道清单.txt
+          git diff --cached --quiet || git commit -m "auto update from 乘风TV $(date -u +%F)"
           git push

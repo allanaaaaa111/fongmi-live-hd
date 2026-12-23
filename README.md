@@ -1,4 +1,4 @@
-# FongMi 高清直播源 · 每日自动更新
+# FongMi 高清直播源 · 每日自动更新（乘风TV源）
 
 **电视 FongMi TV 直播源固定地址（永远不变）：**
 
@@ -6,34 +6,31 @@
 https://raw.githubusercontent.com/allanaaaaa111/fongmi-live-hd/main/live_hd.m3u
 ```
 
-## 工作原理
+## 更新方式
 
-- GitHub Actions 每天北京时间 **04:40** 自动运行 `update_playlist.py`
-- 抓取多个每日更新的公开直播源 → 用 ffprobe 实测每条线路分辨率 → 只保留 ≥720p（4K 频道优先 2160p）→ 按 `lineup.json` 的 319 个频道阵容重建 `live_hd.m3u`（每频道最多 2 条线路，保持原分组和排序）
-- 更新后自动 commit 回仓库，raw 地址内容随之变化
-- 家里电视上的 FongMi TV 只要打开（冷启动）或直播页菜单点「刷新」，就会从上面的固定地址拉到当天最新列表，不用再改地址
+- GitHub Actions 每天北京时间 **04:40** 自动运行
+- 自动下载并解密乘风TV频道表 zip → 删除广告频道/广告线路 → 只保留 HTTP/HTTPS 线路
+- 分组：央视+卫视→「省级频道」，其余省份→「地方频道」（四川在最前），斗鱼→「电视频道 / 电影频道 / 儿童频道」（已清理主播、生活、游戏直播间）
+- 地方频道应用 `local_quality.json` 质量名单（已实测可用的线路）
+- 更新后自动 commit 回仓库，电视上的 FongMi 使用固定 raw 地址，打开/刷新即可拿到最新内容
 
-## 文件说明
+## 手动更新
+
+仓库 **Actions** → `daily-update-live-hd` → **Run workflow**；或本地：
+
+```bash
+python3 build_cf_playlist.py --download --out live_hd.m3u --list-out 乘风TV频道清单.txt
+```
+
+## 文件
 
 | 文件 | 作用 |
 |---|---|
-| `live_hd.m3u` | 当前可用的 319 频道全高清直播列表（每日自动覆盖更新） |
-| `update_playlist.py` | 主程序：抓源、测分辨率、重建 M3U |
-| `lineup.json` | 频道阵容表（319 频道；可手动增删频道名/分组/保留线路/UA） |
-| `.github/workflows/daily-update.yml` | 定时任务：每天 04:40（北京时间）自动运行并提交 |
+| `live_hd.m3u` | 电视使用的当前节目表 |
+| `build_cf_playlist.py` | 下载乘风TV源、去广告、分组、应用质量名单 |
+| `local_quality.json` | 地方频道实测保留的频道与对应可用线路 |
+| `乘风TV频道清单.txt` | 可读频道清单 |
+| `.github/workflows/daily-update.yml` | 每天自动更新并提交 |
+| `sc_mobile_proxy_test.py` | 四川移动代理/组播实测脚本（`SC_MOBILE_PROXY=http://ip:port` 可指定代理） |
 
-## 手动触发 / 手动更新
-
-- 网页：仓库 **Actions** → `daily-update-live-hd` → **Run workflow**
-- 本地（需要 ffprobe）：
-
-```bash
-python3 update_playlist.py --out live_hd.m3u --max-probe 10 --workers 24 --max-bytes 0
-```
-
-## 规则
-
-- 分辨率 ≥720p 才算高清；4K 频道组优先 2160p
-- 每个频道保留最多 2 条最优线路（不同线路可切换）
-- 内置抓取源：best-fan、Guovin/iptv-api、CCSH/IPTV、fengymi、iptv-org
-- 想固定某个频道/增加频道：编辑 `lineup.json`（name/group/ua/urls），提交后下次运行按新阵容生成
+旧版 `update_playlist.py`、`lineup.json` 保留归档，不再由 Actions 调用。

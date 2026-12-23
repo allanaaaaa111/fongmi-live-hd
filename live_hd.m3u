@@ -1,409 +1,1644 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-#EXTINF:-1 tvg-name="CCTV1" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV1
-http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-http://122.136.195.178:8085/hls/1/index.m3u8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV2" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV2
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
-http://204.12.221.218:8181/3m1080p/cctv2.m3u8
-http://198.204.228.26/live/cctv2hd.m3u8
-#EXTINF:-1 tvg-name="CCTV3" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV3
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
-http://45.192.97.170:8880/play/265869.m3u8
-#EXTINF:-1 tvg-name="CCTV4" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV4
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
-http://124.90.45.52:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV5" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV5
-http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-http://222.223.41.27:8888/hls/5/index.m3u8
-http://124.90.45.52:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV5+
-http://120.238.94.82:9901/tsfile/live/1030_1.m3u8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
-http://45.192.97.170:8880/play/1837.m3u8
-#EXTINF:-1 tvg-name="CCTV6" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV6
-http://114.241.110.52:85/tsfile/live/6/1006_1.m3u8?key=txiptv
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
-http://74.91.26.218:82/live/cctv6hd.m3u8
-#EXTINF:-1 tvg-name="CCTV7" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV7
-http://114.241.110.52:85/tsfile/live/7/1007_1.m3u8?key=txiptv
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
-http://120.198.95.220:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="CCTV8" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
-http://45.192.97.170:8880/play/265874.m3u8
-#EXTINF:-1 tvg-name="CCTV9" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV9
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
-http://36.136.38.87:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV10" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV10
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
-http://120.198.95.220:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="CCTV11" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV11
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
-http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV12" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV12
-http://122.136.195.178:8085/hls/12/index.m3u8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV13" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV13
-https://event.pull.hebtv.com/jishi/cp1.m3u8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
-http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-#EXTINF:-1 tvg-name="CCTV14" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV14
-http://122.136.195.178:8085/hls/14/index.m3u8
-http://114.241.110.52:85/tsfile/live/14/1014_1.m3u8?key=txiptv
-https://event.pull.hebtv.com/jishi/cp2.m3u8
-#EXTINF:-1 tvg-name="CCTV15" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV15
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-http://45.192.97.170:8880/play/265881.m3u8
-#EXTINF:-1 tvg-name="CCTV16" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV16
-http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
-http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
-https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8
-#EXTINF:-1 tvg-name="CCTV17" tvg-logo="" group-title="央视频道" http-user-agent="",CCTV17
-http://122.136.195.178:8085/hls/17/index.m3u8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
-#EXTINF:-1 tvg-name="CGTN" tvg-logo="" group-title="央视频道" http-user-agent="",CGTN
+#EXTINF:-1 tvg-name="CCTV-1HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-1HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226736/1.m3u8
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226737/1.m3u8
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226823/1.m3u8
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226635/1.m3u8
+http://play.kankanlive.com/live/1720408280309109.m3u8
+http://gbds.chiznews.com:8037/live/wjsh.m3u8
+http://gbds.chiznews.com:8037/live/wjsh.flv
+#EXTINF:-1 tvg-name="CCTV-2HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-2HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226739/1.m3u8
+https://livealiop-finance.cctv.cn/hls/CCTV28bee868714f04ea2af79947bb9b46fc3H/playlist.m3u8
+#EXTINF:-1 tvg-name="CCTV-3HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-3HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226720/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-4HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-4HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226725/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-5HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-5HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226731/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-6HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-6HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226699/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-7HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-7HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226721/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-8HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-8HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226715/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-9HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-9HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226651/1.m3u8
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226657/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-10HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-10HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226708/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-11HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-11HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226714/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-12HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-12HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226723/1.m3u8
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226748/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-13HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-13HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226717/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-14HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-14HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226645/1.m3u8
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226663/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-15HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-15HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226648/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-16HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-16HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226825/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-17HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-17HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226727/1.m3u8
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226660/1.m3u8
+#EXTINF:-1 tvg-name="CCTV-5+HD" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-5+HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226711/1.m3u8
+http://media.hndyjyfw.gov.cn/live/jz-cctv-5-plus/live.m3u8
+#EXTINF:-1 tvg-name="重温经典" tvg-logo="" group-title="省级频道" http-user-agent="",重温经典
+http://hebcx.chinashadt.com:2036/live/10002.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="CCTV-1综合" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-1综合
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226703/1.m3u8
+http://fjwysdb.chinashadt.com:2036/live/3.stream/playlist.m3u8
+http://media.hndyjyfw.gov.cn/live/jz-cctv-1/live.m3u8
+http://play.kankanlive.com/live/1698234869325962.m3u8
+http://hebcx.chinashadt.com:2036/live/10003.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="CCTV-2财经" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-2财经
+http://play.kankanlive.com/live/1698234898628961.m3u8
+#EXTINF:-1 tvg-name="CCTV-3综艺" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-3综艺
+http://media.hndyjyfw.gov.cn/live/jz-cctv-3/live.m3u8
+#EXTINF:-1 tvg-name="CCTV-4中文国际" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-4中文国际
+http://play.kankanlive.com/live/1698234936258960.m3u8
+#EXTINF:-1 tvg-name="CCTV-5体育" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-5体育
+http://media.hndyjyfw.gov.cn/live/jz-cctv-5/live.m3u8
+http://hebcx.chinashadt.com:2036/live/10007.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="CCTV-6电影" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-6电影
+http://media.hndyjyfw.gov.cn/live/jz-cctv-6/live.m3u8
+#EXTINF:-1 tvg-name="CCTV-7国防军事" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-7国防军事
+http://media.hndyjyfw.gov.cn/live/jz-cctv-7/live.m3u8
+#EXTINF:-1 tvg-name="CCTV-9纪录" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-9纪录
+http://media.hndyjyfw.gov.cn/live/jz-cctv-9/live.m3u8
+http://play.kankanlive.com/live/1698423397390920.m3u8
+#EXTINF:-1 tvg-name="CCTV-10科教" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-10科教
+http://media.hndyjyfw.gov.cn/live/jz-cctv-10/live.m3u8
+http://play.kankanlive.com/live/1698423445959919.m3u8
+#EXTINF:-1 tvg-name="CCTV-11戏曲" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-11戏曲
+http://media.hndyjyfw.gov.cn/live/jz-cctv-11/live.m3u8
+http://play.kankanlive.com/live/1698423476198918.m3u8
+#EXTINF:-1 tvg-name="CCTV-12社会与法" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-12社会与法
+http://media.hndyjyfw.gov.cn/live/jz-cctv-12/live.m3u8
+http://play.kankanlive.com/live/1698423511884917.m3u8
+#EXTINF:-1 tvg-name="CCTV-13新闻" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-13新闻
+https://221.2.36.14/video/s10001-cctv/index.m3u8
+https://60.211.179.171/video/s10001-cctv/index.m3u8
+https://111.17.177.164/video/s10001-cctv/index.m3u8
+https://tvfile.hscmw.cn/live/hsyouxian.m3u8
+http://fjnhdb.chinashadt.com:2036/live/stream:fjds.stream/playlist.m3u8
+https://lives.jnnews.tv/video/s10001-cctv/index.m3u8
+http://media.hndyjyfw.gov.cn/live/jz-cctv-13/live.m3u8
+http://play.kankanlive.com/live/1698423543275916.m3u8
+#EXTINF:-1 tvg-name="CCTV-14少儿" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-14少儿
+http://media.hndyjyfw.gov.cn/live/jz-cctv-14/live.m3u8
+http://play.kankanlive.com/live/1698423575756915.m3u8
+#EXTINF:-1 tvg-name="CCTV-15音乐" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-15音乐
+http://play.kankanlive.com/live/1698423607826914.m3u8
+http://hbhh.chinashadt.com:2111/live/hbhhys.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="CCTV-17农业农村" tvg-logo="" group-title="省级频道" http-user-agent="",CCTV-17农业农村
+http://play.kankanlive.com/live/1698423272597921.m3u8
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="" group-title="省级频道" http-user-agent="",CGTN
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226666/1.m3u8
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
-http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
-#EXTINF:-1 tvg-name="CGTN英语" tvg-logo="" group-title="央视频道" http-user-agent="",CGTN英语
-https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
-http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
-#EXTINF:-1 tvg-name="CGTN法语" tvg-logo="" group-title="央视频道" http-user-agent="",CGTN法语
-http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
-#EXTINF:-1 tvg-name="CGTN西语" tvg-logo="" group-title="央视频道" http-user-agent="",CGTN西语
-https://0472.org/hls/cgtnx.m3u8
-#EXTINF:-1 tvg-name="CGTN阿语" tvg-logo="" group-title="央视频道" http-user-agent="",CGTN阿语
-https://0472.org/hls/cgtna.m3u8
-#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="" group-title="央视频道" http-user-agent="",CGTN纪录
+https://english-liveali.cgtn.com/hls/yypdyyctzb/yypdyyctzbcd/playlist.m3u8
+https://english-liveali.cgtn.com/hls/yypdyyctzb/yypdyyctzbhd/playlist.m3u8
+https://english-liveali.cgtn.com/hls/yypdyyctzb/playlist.m3u8
+https://english-livews.cgtn.com/hls/yypdyyctzbhd/playlist.m3u8
+https://english-livews.cgtn.com/hls/yypdyyctzb/playlist.m3u8
+https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+https://english-livetx.cgtn.com/hls/yypdyyctzb/playlist.m3u8
+https://english-livebkali.cgtn.com/live/encgtn_1.m3u8
+https://english-livebkali.cgtn.com/live/encgtn_2.m3u8
+http://play.kankanlive.com/live/1698423645566913.m3u8
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="" group-title="省级频道" http-user-agent="",CGTN纪录
 https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
-https://0472.org/hls/cgtnd.m3u8
-#EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="" group-title="央视频道" http-user-agent="",CHC影迷电影
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=chchd
-http://192.151.150.154/live/chchd.m3u8
-http://107.150.60.122/live/chchd.m3u8
-#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="" group-title="央视频道" http-user-agent="",CHC动作电影
-http://120.198.86.186:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
-http://120.238.94.82:9901/tsfile/live/1052_1.m3u8
-http://198.204.228.26/live/chcdz.m3u8
-#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="" group-title="央视频道" http-user-agent="",CHC家庭影院
-http://107.150.60.122/live/chcjt.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
-http://192.151.150.154/live/chcjt.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",湖南卫视
-http://107.150.60.122/live/hnwshd.m3u8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd
-#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",浙江卫视
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",江苏卫视
-http://114.241.110.52:85/tsfile/live/32/1032_1.m3u8?key=txiptv
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
-#EXTINF:-1 tvg-name="东方卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",东方卫视
-http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
-#EXTINF:-1 tvg-name="广东卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",广东卫视
-http://45.192.97.170:8880/play/265886.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
-#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",深圳卫视
-http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
-http://192.151.150.154/live/szwshd.m3u8
-http://36.136.38.87:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="北京卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",北京卫视
-http://45.192.97.170:8880/play/265884.m3u8
-http://112.27.5.218:9901/tsfile/live/faacts/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-http://107.150.60.122/live/bjwshd.m3u8
-#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",安徽卫视
-http://114.241.110.52:85/tsfile/live/29/1029_1.m3u8?key=txiptv
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
-http://45.192.97.170:8880/play/98102.m3u8
-#EXTINF:-1 tvg-name="山东卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",山东卫视
-http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd
-#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",湖北卫视
-http://173.208.212.130:8181/1080p/hbwshd.m3u8
-http://192.151.150.154/live/hbwshd.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",河南卫视
-http://221.7.175.154:8445/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
-http://114.241.110.52:85/tsfile/live/34/1034_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="河北卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",河北卫视
-https://event.pull.hebtv.com/live/live101.m3u8
-http://221.7.175.154:8445/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
-#EXTINF:-1 tvg-name="四川卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",四川卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
-https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-http://45.192.97.170:8880/play/265899.m3u8
-#EXTINF:-1 tvg-name="天津卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",天津卫视
-http://218.13.139.26:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
-http://107.150.60.122/live/tjwshd.m3u8
-#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",重庆卫视
-http://221.7.175.154:8445/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-http://222.223.41.27:8888/hls/43/index.m3u8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
-#EXTINF:-1 tvg-name="东南卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",东南卫视
-http://114.241.110.52:85/tsfile/live/43/1043_1.m3u8?key=txiptv
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
-http://107.150.60.122/live/dnwshd.m3u8
-#EXTINF:-1 tvg-name="江西卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",江西卫视
-http://114.241.110.52:85/tsfile/live/37/1037_1.m3u8?key=txiptv
-http://219.147.245.238:25480/newlive/live/hls/89/live.m3u8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",辽宁卫视
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
-http://36.136.38.87:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",黑龙江卫视
-http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8
-http://107.150.60.122/live/hljwshd.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd
-#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",陕西卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
-http://45.192.97.170:8880/play/1595.m3u8
-http://45.192.97.170:8880/play/265898.m3u8
-#EXTINF:-1 tvg-name="山西卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",山西卫视
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
-http://120.198.95.220:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&down=1
-https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="广西卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",广西卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
-http://36.136.38.87:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
-#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",贵州卫视
-https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
-http://218.104.239.114:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
-#EXTINF:-1 tvg-name="云南卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",云南卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
-http://45.192.97.170:8880/play/265901.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
-#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",甘肃卫视
-http://58.56.162.102:4466/newlive/live/hls/46/live.m3u8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
-http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",吉林卫视
-http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-http://114.241.110.52:85/tsfile/live/47/1047_1.m3u8?key=txiptv
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
-#EXTINF:-1 tvg-name="海南卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",海南卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
-http://45.192.97.170:8880/play/265889.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",内蒙古卫视
-http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-http://192.151.150.154/live/nmgws.m3u8
-https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",宁夏卫视
-http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxws
-https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="青海卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",青海卫视
-http://38.75.136.137:98/gslb/dsdqbv/qhws.m3u8?auth=test20251009
-http://204.12.221.218:8181/3m1080p/qhws.m3u8
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
-#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",新疆卫视
-http://118.193.115.2:9901/tsfile/live/0110_1.m3u8?key=txiptv
-http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
-http://38.75.136.137:98/gslb/dsdqbv/xjws.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",西藏卫视
-http://221.7.175.154:8445/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
-http://120.198.86.186:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
-https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",大湾区卫视
-http://167.88.62.43:64011/0.ts
-http://198.204.228.26/live/nfws.m3u8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws
-#EXTINF:-1 tvg-name="三沙卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",三沙卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws
-http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
-https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
-#EXTINF:-1 tvg-name="五星体育" tvg-logo="" group-title="卫视频道" http-user-agent="",五星体育
-http://198.204.228.26/live/wxtyhd.m3u8
-http://38.75.136.137:98/gslb/dsdqpub/wxtyhd.m3u8?auth=testpub
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wxtyhd
-#EXTINF:-1 tvg-name="人间卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",人间卫视
-http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="" group-title="卫视频道" http-user-agent="",凤凰中文
-http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
-http://31.43.191.125:8080/restream/restream/34629
-http://221.7.175.154:8445/tsfile/live/1020_1.m3u8
-#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="" group-title="卫视频道" http-user-agent="",凤凰资讯
-http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
-http://31.43.191.125:8080/restream/restream/34641
-http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
-#EXTINF:-1 tvg-name="凤凰香港" tvg-logo="" group-title="卫视频道" http-user-agent="",凤凰香港
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
-https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
-http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
-#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",厦门卫视
-http://221.226.51.220:50081/newlive/live/hls/28/live.m3u8
-http://8.138.7.223/so/tool/live/20261201111421_00019.m3u8
-https://iptv.catvod.com/catvod.php?id=xmws
-#EXTINF:-1 tvg-name="延边卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",延边卫视
-https://srs.iyb983.cn:443/video/CYS/index.m3u8
-http://srs.iyb983.cn/video/CYS/index.m3u8
+https://english-liveali.cgtn.com/hls/yypdjlctzb/yypdjlctzbcd/playlist.m3u8
+https://english-liveali.cgtn.com/hls/yypdjlctzb/yypdjlctzbhd/playlist.m3u8
+https://english-liveali.cgtn.com/hls/yypdjlctzb/playlist.m3u8
+https://english-livebkali.cgtn.com/live/doccgtn_1.m3u8
+https://english-livebkali.cgtn.com/live/doccgtn_2.m3u8
+#EXTINF:-1 tvg-name="中央新影-中学生" tvg-logo="" group-title="省级频道" http-user-agent="",中央新影-中学生
+http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
+#EXTINF:-1 tvg-name="中国教育1" tvg-logo="" group-title="省级频道" http-user-agent="",中国教育1
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226712/1.m3u8
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226673/1.m3u8
+https://hlscdn.liangtv.cn/live/49ca2ef8d65c43259c47156cfbede55e/0d5dff949c4648ddb5f2e2e9ebfd011b.m3u8
+http://tv05.tsytv.com.cn/liveho/CETV-1.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="中国教育2" tvg-logo="" group-title="省级频道" http-user-agent="",中国教育2
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226718/1.m3u8
+https://hlscdn.liangtv.cn/live/fe27f2056c0c41439a598b4fc6f1c580/705c05d0f8df4a42b6be8f0ae8a85d6a.m3u8
+#EXTINF:-1 tvg-name="中国教育3" tvg-logo="" group-title="省级频道" http-user-agent="",中国教育3
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226722/1.m3u8
+#EXTINF:-1 tvg-name="中国教育4" tvg-logo="" group-title="省级频道" http-user-agent="",中国教育4
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226724/1.m3u8
+https://hlscdn.liangtv.cn/live/343e872aba6d4096a14f2c675e698528/a65bdcf36db94eda8cb5ce02e1395f2a.m3u8
+#EXTINF:-1 tvg-name="睛彩青少" tvg-logo="" group-title="省级频道" http-user-agent="",睛彩青少
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226965/1.m3u8
+#EXTINF:-1 tvg-name="湖南卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",湖南卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226698/1.m3u8
+#EXTINF:-1 tvg-name="江苏卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",江苏卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226692/1.m3u8
+#EXTINF:-1 tvg-name="浙江卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",浙江卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226690/1.m3u8
+https://play-qukan.cztv.com/live/1746687468244305.m3u8
+https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+#EXTINF:-1 tvg-name="东方卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",东方卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226734/1.m3u8
+#EXTINF:-1 tvg-name="深圳卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",深圳卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226688/1.m3u8
+#EXTINF:-1 tvg-name="北京卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",北京卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226719/1.m3u8
+#EXTINF:-1 tvg-name="天津卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",天津卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226686/1.m3u8
+#EXTINF:-1 tvg-name="山东卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",山东卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226693/1.m3u8
+#EXTINF:-1 tvg-name="湖北卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",湖北卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226713/1.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",黑龙江卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226716/1.m3u8
+https://idclive.hljtv.com:4430/live/hljws_own.m3u8
+#EXTINF:-1 tvg-name="河北卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",河北卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226684/1.m3u8
+#EXTINF:-1 tvg-name="安徽卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",安徽卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226655/1.m3u8
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226664/1.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",辽宁卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226689/1.m3u8
+#EXTINF:-1 tvg-name="东南卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",东南卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226670/1.m3u8
+#EXTINF:-1 tvg-name="江西卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",江西卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226726/1.m3u8
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226682/1.m3u8
+#EXTINF:-1 tvg-name="重庆卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",重庆卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226680/1.m3u8
+#EXTINF:-1 tvg-name="四川卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",四川卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226659/1.m3u8
+#EXTINF:-1 tvg-name="广西卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",广西卫视HD
+https://live.gxrb.com.cn/tv/gxtvlive03/index.m3u8&kdsplayer=media
+http://222.216.111.82:8088/flv0
+#EXTINF:-1 tvg-name="云南卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",云南卫视HD
+https://hwapi.yntv.net/62hdvf/nqyn7w.m3u8
+#EXTINF:-1 tvg-name="河南卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",河南卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226668/1.m3u8
+#EXTINF:-1 tvg-name="贵州卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",贵州卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226672/1.m3u8
+#EXTINF:-1 tvg-name="海南卫视HD" tvg-logo="" group-title="省级频道" http-user-agent="",海南卫视HD
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226679/1.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="" group-title="省级频道" http-user-agent="",湖南卫视
+http://media.hndyjyfw.gov.cn/live/jz-hunanweishi-gq/live.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="" group-title="省级频道" http-user-agent="",江苏卫视
+http://media.hndyjyfw.gov.cn/live/jz-jiangsuweishi-gq/live.m3u8
+http://hebcx.chinashadt.com:2036/live/10006.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="" group-title="省级频道" http-user-agent="",浙江卫视
+https://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
+http://media.hndyjyfw.gov.cn/live/jz-zhejiangweishi/live.m3u8
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="" group-title="省级频道" http-user-agent="",东方卫视
+http://media.hndyjyfw.gov.cn/live/jz-shanghaiweishi-gq/live.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="" group-title="省级频道" http-user-agent="",深圳卫视
+http://media.hndyjyfw.gov.cn/live/jz-shenzhenweishi/live.m3u8
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="" group-title="省级频道" http-user-agent="",北京卫视
+http://media.hndyjyfw.gov.cn/live/jz-beijingweishi/live.m3u8
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="" group-title="省级频道" http-user-agent="",山东卫视
+http://221.2.36.14/video/s10001-SDTV/index.m3u8
+http://60.211.179.171/video/s10001-SDTV/index.m3u8
+http://111.17.177.164/video/s10001-SDTV/index.m3u8
+http://lives.jnnews.tv/video/s10001-SDTV/index.m3u8
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="" group-title="省级频道" http-user-agent="",河北卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226665/1.m3u8
+http://tvnew.lnshw.com.cn:58123/live/lntv2.m3u8
+http://hbwq.chinashadt.com:2035/live/stream:hbws.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="" group-title="省级频道" http-user-agent="",贵州卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226676/1.m3u8
+https://qnhi-hls.gzstv.com/livegztv-hi/CH01_hd.m3u8
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="" group-title="省级频道" http-user-agent="",山西卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226704/1.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="" group-title="省级频道" http-user-agent="",安徽卫视
+http://media.hndyjyfw.gov.cn/live/jz-anhuiweishi-gq/live.m3u8
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="" group-title="省级频道" http-user-agent="",东南卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226675/1.m3u8
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="" group-title="省级频道" http-user-agent="",青海卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226696/1.m3u8
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="" group-title="省级频道" http-user-agent="",云南卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226709/1.m3u8
+https://zhzt.edehong.com:8001/srs1/live/2557455.flv
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="" group-title="省级频道" http-user-agent="",河南卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226687/1.m3u8
+http://hnqf.chinashadt.com:2036/live/2.stream/playlist.m3u8
+http://media.hndyjyfw.gov.cn/live/jz-hnweishi/live.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="" group-title="省级频道" http-user-agent="",陕西卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226707/1.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="" group-title="省级频道" http-user-agent="",吉林卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226671/1.m3u8
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="" group-title="省级频道" http-user-agent="",广西卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226681/1.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="" group-title="省级频道" http-user-agent="",西藏卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226710/1.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="" group-title="省级频道" http-user-agent="",内蒙古卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226685/1.m3u8
+https://livestream-bt.nmtv.cn/nmtv/3208526general.m3u8?txSecret=eb5a3102dd5406c7ffeddf560b024952&txTime=76B2F9A0
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="" group-title="省级频道" http-user-agent="",四川卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226697/1.m3u8
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="" group-title="省级频道" http-user-agent="",宁夏卫视
+https://hls.nxhhy.cn/live/nxws1M.m3u8
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226691/1.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="" group-title="省级频道" http-user-agent="",甘肃卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226662/1.m3u8
+https://live.gstv.com.cn/live/oxfhvoy.m3u8
+https://hls.gstv.com.cn/skt649/1ef20o.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="" group-title="省级频道" http-user-agent="",重庆卫视
+http://media.hndyjyfw.gov.cn/live/jz-chongqingweishi/live.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="" group-title="省级频道" http-user-agent="",新疆卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226700/1.m3u8
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="" group-title="省级频道" http-user-agent="",海南卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226683/1.m3u8
+http://222.203.241.36:5001/nn_live.m3u8?id=sm_hnlyws
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="" group-title="省级频道" http-user-agent="",兵团卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226661/1.m3u8
+https://liveout.btzx.com.cn/62ds9e/yil08g.m3u8
+#EXTINF:-1 tvg-name="厦门卫视" tvg-logo="" group-title="省级频道" http-user-agent="",厦门卫视
+http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226695/1.m3u8
+#EXTINF:-1 tvg-name="延边卫视" tvg-logo="" group-title="省级频道" http-user-agent="",延边卫视
+http://stream2.jlntv.cn/jlyb/sd/live.m3u8
 https://srs.iyb983.cn/video/CYS/index.m3u8
-#EXTINF:-1 tvg-name="福建海峡卫视" tvg-logo="" group-title="卫视频道" http-user-agent="",福建海峡卫视
-http://218.104.239.114:9901/tsfile/live/0150_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="乐至综合" tvg-logo="" group-title="四川" http-user-agent="",乐至综合
-http://175.155.106.72:89/live1/live1.m3u8?zsicd
-http://175.155.106.72:89/live1/live1.m3u8
-http://175.155.106.72:89/live1/live1.m3u8?zsicd;http://rmlive.lzxrmtzx.com/live1/live1.m3u8?zsicd
-#EXTINF:-1 tvg-name="井研综合" tvg-logo="" group-title="四川" http-user-agent="",井研综合
-http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
-#EXTINF:-1 tvg-name="名山综合" tvg-logo="" group-title="四川" http-user-agent="",名山综合
-http://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
-https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
-#EXTINF:-1 tvg-name="夹江新闻综合" tvg-logo="" group-title="四川" http-user-agent="",夹江新闻综合
-http://tvfile.swrmt.cn/nmip-media/channellive/channel100064/playlist.m3u8
-#EXTINF:-1 tvg-name="广安公共" tvg-logo="" group-title="四川" http-user-agent="",广安公共
+#EXTINF:-1 tvg-name="内蒙古蒙语" tvg-logo="" group-title="省级频道" http-user-agent="",内蒙古蒙语
+http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+#EXTINF:-1 tvg-name="四川科教频道" tvg-logo="" group-title="地方频道" http-user-agent="",四川科教频道
+http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
+#EXTINF:-1 tvg-name="广安新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",广安新闻综合
+http://live1.gatv.com.cn:85/live/XWZH.m3u8
+http://live1.gatv.com.cn:85/live/XWZH_HD.m3u8
+#EXTINF:-1 tvg-name="广安文旅乡村" tvg-logo="" group-title="地方频道" http-user-agent="",广安文旅乡村
+http://live1.gatv.com.cn:90/live/GGPD.m3u8
 http://live1.gatv.com.cn:85/live/GGPD.m3u8
 http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8
-http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd
-#EXTINF:-1 tvg-name="旺苍新闻综合" tvg-logo="" group-title="四川" http-user-agent="",旺苍新闻综合
-http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-#EXTINF:-1 tvg-name="汶川新闻综合" tvg-logo="" group-title="四川" http-user-agent="",汶川新闻综合
-http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#rtmp://tv.mcrm.org.cn:1935/channellive/tv01
-#EXTINF:-1 tvg-name="泸县新闻综合" tvg-logo="" group-title="四川" http-user-agent="",泸县新闻综合
-https://m3u8channel-sm.yunxya.com/nmip-media/channellive/channel100420/playlist.m3u8
-#EXTINF:-1 tvg-name="甘孜综合" tvg-logo="" group-title="四川" http-user-agent="",甘孜综合
-https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
-#EXTINF:-1 tvg-name="荥经综合" tvg-logo="" group-title="四川" http-user-agent="",荥经综合
-http://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
-http://file.ysxtv.cn/nmip-media/channellive/channel101492/playlist.m3u8
-https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
-#EXTINF:-1 tvg-name="营山电视台" tvg-logo="" group-title="四川" http-user-agent="",营山电视台
-http://tv.drs.ysxtv.cn:8100/channellive/ystv-bak.flv
-http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8
-https://file.ysxtv.cn/nmip-media/channellive/channel101492/playlist.m3u8
-#EXTINF:-1 tvg-name="金川新闻综合" tvg-logo="" group-title="四川" http-user-agent="",金川新闻综合
-http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd
-http://139.203.180.9:90/live/zhxw.m3u8
-http://live.jinchuanrmt.com:90/live/zhxw.m3u8
-#EXTINF:-1 tvg-name="雅安新闻综合" tvg-logo="" group-title="四川" http-user-agent="",雅安新闻综合
+#EXTINF:-1 tvg-name="雅安新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",雅安新闻综合
 https://play.yunxya.com/channellive/xinwen.m3u8
-http://play.yunxya.com/channellive/xinwen.m3u8
-http://110.40.170.5:8890/diai/live_iptv.php?id=53&token=sfjfd78tfk
-#EXTINF:-1 tvg-name="青川综合" tvg-logo="" group-title="四川" http-user-agent="",青川综合
-http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
-#EXTINF:-1 tvg-name="广元公共" tvg-logo="" group-title="四川" http-user-agent="",广元公共
+#EXTINF:-1 tvg-name="雅安文化生活" tvg-logo="" group-title="地方频道" http-user-agent="",雅安文化生活
+https://play.yunxya.com/channellive/whsh.m3u8
+#EXTINF:-1 tvg-name="雅安雨城频道" tvg-logo="" group-title="地方频道" http-user-agent="",雅安雨城频道
+https://m3u8channel-yc.yunxya.com/nmip-media/channellive/channel100103/playlist.m3u8
+#EXTINF:-1 tvg-name="广元综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",广元综合频道
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8
+#EXTINF:-1 tvg-name="广元文化生活" tvg-logo="" group-title="地方频道" http-user-agent="",广元文化生活
 https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8
-#EXTINF:-1 tvg-name="刑事侦缉档案" tvg-logo="" group-title="电影频道" http-user-agent="",刑事侦缉档案
-https://live.metshop.top/huya/29465856
-#EXTINF:-1 tvg-name="创世纪" tvg-logo="" group-title="电影频道" http-user-agent="",创世纪
-https://live.metshop.top/huya/29465852
-#EXTINF:-1 tvg-name="南宁影视娱乐" tvg-logo="" group-title="电影频道" http-user-agent="",南宁影视娱乐
-http://hls.nntv.cn/nnlive/YSYL_244.m3u8
-#EXTINF:-1 tvg-name="古天乐电影" tvg-logo="" group-title="电影频道" http-user-agent="",古天乐电影
-https://live.metshop.top/huya/29982675
-#EXTINF:-1 tvg-name="周星驰电影" tvg-logo="" group-title="电影频道" http-user-agent="",周星驰电影
-https://live.metshop.top/huya/11342412
-#EXTINF:-1 tvg-name="大唐双龙传" tvg-logo="" group-title="电影频道" http-user-agent="",大唐双龙传
-https://live.metshop.top/huya/29465850
-#EXTINF:-1 tvg-name="大时代" tvg-logo="" group-title="电影频道" http-user-agent="",大时代
-https://live.metshop.top/huya/23865161
-https://lbds.us.ci/23865161
-#EXTINF:-1 tvg-name="天龙八部" tvg-logo="" group-title="电影频道" http-user-agent="",天龙八部
-https://godmusic.bs2dl.yy.com/dHZlZmVhMWUxMDYzYjQ0ZmJkYjU4MmE4NDlkYjRmNmMxMy0xMTY2Mzk0Njky?Cf=cf.mp4
-https://txmov2.a.kwimgs.com/upic/2021/02/26/11/BMjAyMTAyMjYxMTAwNTBfNDAzMDAxOTlfNDUwNDcyNzM5MTRfMF8z_b_B75ed716649c36f65fc2354f75dba47a5.mp4
-https://live.ottiptv.cc/yy/1351814644
-#EXTINF:-1 tvg-name="妙手仁心" tvg-logo="" group-title="电影频道" http-user-agent="",妙手仁心
-https://live.metshop.top/huya/29465853
-#EXTINF:-1 tvg-name="寻秦记" tvg-logo="" group-title="电影频道" http-user-agent="",寻秦记
-https://live.metshop.top/huya/30080146
-http://live.ottiptv.cc/huya/30080146
-https://lbds.us.ci/29465848
-#EXTINF:-1 tvg-name="封神榜" tvg-logo="" group-title="电影频道" http-user-agent="",封神榜
-https://live.metshop.top/huya/29465849
-https://lbds.us.ci/29465849
-https://live.ottiptv.cc/huya/29465849
-#EXTINF:-1 tvg-name="强森电影" tvg-logo="" group-title="电影频道" http-user-agent="",强森电影
-https://live.metshop.top/huya/21059581
-#EXTINF:-1 tvg-name="扫黄先锋" tvg-logo="" group-title="电影频道" http-user-agent="",扫黄先锋
-https://live.metshop.top/huya/29465855
-#EXTINF:-1 tvg-name="无心法师" tvg-logo="" group-title="电影频道" http-user-agent="",无心法师
-https://live.metshop.top/huya/30080233
-#EXTINF:-1 tvg-name="末日电影合集" tvg-logo="" group-title="电影频道" http-user-agent="",末日电影合集
-https://live.metshop.top/yy/1354889019
-#EXTINF:-1 tvg-name="林正英电影" tvg-logo="" group-title="电影频道" http-user-agent="",林正英电影
-https://live.metshop.top/huya/11342421
-#EXTINF:-1 tvg-name="楚汉骄雄" tvg-logo="" group-title="电影频道" http-user-agent="",楚汉骄雄
-https://live.metshop.top/huya/29465854
-#EXTINF:-1 tvg-name="武侠电影" tvg-logo="" group-title="电影频道" http-user-agent="",武侠电影
-https://live.metshop.top/huya/11342427
-#EXTINF:-1 tvg-name="沈腾电影" tvg-logo="" group-title="电影频道" http-user-agent="",沈腾电影
-https://live.metshop.top/huya/11601968
-#EXTINF:-1 tvg-name="浙江教科影视" tvg-logo="" group-title="电影频道" http-user-agent="",浙江教科影视
-http://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
-http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
-http://ali-xwl.cztv.com/live/channel04720Plxw.m3u8
-#EXTINF:-1 tvg-name="狄仁杰电影" tvg-logo="" group-title="电影频道" http-user-agent="",狄仁杰电影
-https://live.metshop.top/huya/30080229
-#EXTINF:-1 tvg-name="电影八点档" tvg-logo="" group-title="电影频道" http-user-agent="",电影八点档
-http://live.metshop.top/huya/880261?cdn=alicdn
-#EXTINF:-1 tvg-name="电影动作电影" tvg-logo="" group-title="电影频道" http-user-agent="",电影动作电影
-http://live.metshop.top/huya/11602077?cdn=alicdn
-#EXTINF:-1 tvg-name="电影周星星" tvg-logo="" group-title="电影频道" http-user-agent="",电影周星星
-http://live.metshop.top/huya/11336587?cdn=alicdn
-#EXTINF:-1 tvg-name="电影喜剧专场" tvg-logo="" group-title="电影频道" http-user-agent="",电影喜剧专场
-http://live.metshop.top/huya/11602044?cdn=alicdn
-#EXTINF:-1 tvg-name="电影嫣然影厅" tvg-logo="" group-title="电影频道" http-user-agent="",电影嫣然影厅
-http://live.metshop.top/huya/11601977?cdn=alicdn
-#EXTINF:-1 tvg-name="电影搞笑喜剧" tvg-logo="" group-title="电影频道" http-user-agent="",电影搞笑喜剧
-http://live.metshop.top/huya/11342423?cdn=alicdn
-#EXTINF:-1 tvg-name="电影犯罪片" tvg-logo="" group-title="电影频道" http-user-agent="",电影犯罪片
-http://live.metshop.top/huya/11352974?cdn=alicdn
-#EXTINF:-1 tvg-name="电影蜘蛛侠" tvg-logo="" group-title="电影频道" http-user-agent="",电影蜘蛛侠
-http://live.metshop.top/huya/21059599?cdn=alicdn
-#EXTINF:-1 tvg-name="电影谍战" tvg-logo="" group-title="电影频道" http-user-agent="",电影谍战
-http://live.metshop.top/huya/21059585?cdn=alicdn
-#EXTINF:-1 tvg-name="电影谍战片" tvg-logo="" group-title="电影频道" http-user-agent="",电影谍战片
-http://live.metshop.top/huya/21059587?cdn=alicdn
-#EXTINF:-1 tvg-name="电影高分动作" tvg-logo="" group-title="电影频道" http-user-agent="",电影高分动作
-http://live.metshop.top/huya/11352884?cdn=alicdn
-#EXTINF:-1 tvg-name="谍战电影" tvg-logo="" group-title="电影频道" http-user-agent="",谍战电影
-https://live.metshop.top/huya/21059585
-#EXTINF:-1 tvg-name="野蛮亲家" tvg-logo="" group-title="电影频道" http-user-agent="",野蛮亲家
-https://live.metshop.top/huya/23863796
-#EXTINF:-1 tvg-name="金枝欲孽" tvg-logo="" group-title="电影频道" http-user-agent="",金枝欲孽
-https://live.metshop.top/huya/29465847
-#EXTINF:-1 tvg-name="鉴证实录" tvg-logo="" group-title="电影频道" http-user-agent="",鉴证实录
-https://live.metshop.top/huya/23903183
-#EXTINF:-1 tvg-name="陀枪师姐" tvg-logo="" group-title="电影频道" http-user-agent="",陀枪师姐
-https://live.metshop.top/huya/29465857
-https://lbds.us.ci/29465857
-#EXTINF:-1 tvg-name="鹿鼎记" tvg-logo="" group-title="电影频道" http-user-agent="",鹿鼎记
-https://live.ottiptv.cc/yy/28265277
-http://live.ottiptv.cc/huya/23650774
-#EXTINF:-1 tvg-name="黄渤电影" tvg-logo="" group-title="电影频道" http-user-agent="",黄渤电影
-https://live.metshop.top/huya/11352876
-#EXTINF:-1 tvg-name="喜羊羊与灰太狼" tvg-logo="" group-title="儿童频道" http-user-agent="",喜羊羊与灰太狼
-https://live.metshop.top/huya/23865080
-#EXTINF:-1 tvg-name="浙江少儿" tvg-logo="" group-title="儿童频道" http-user-agent="",浙江少儿
-https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?
-https://ali-xwl.cztv.com/live/channel08720Pnew.m3u8
+#EXTINF:-1 tvg-name="泸州新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",泸州新闻综合
+http://tvdrs.luzhoubs.com:8100/channellive/lztv1.flv
+#EXTINF:-1 tvg-name="泸州科教生活" tvg-logo="" group-title="地方频道" http-user-agent="",泸州科教生活
+http://tvdrs.luzhoubs.com:8100/channellive/lztv3.flv
+#EXTINF:-1 tvg-name="内江综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",内江综合频道
+https://www.scnj.tv/hls_njtv_direct/2.m3u8
+#EXTINF:-1 tvg-name="内江科教生活" tvg-logo="" group-title="地方频道" http-user-agent="",内江科教生活
+https://www.scnj.tv/hls_njtv_direct/9.m3u8
+#EXTINF:-1 tvg-name="甘孜综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",甘孜综合频道
+http://tv.drs.ganzitv.com:8100/channellive/gztv.flv
+http://tv.drs.ganzitv.com:8100/channellive/gztv.flv?zsicd
+#EXTINF:-1 tvg-name="崇州综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",崇州综合频道
+https://livesec.mudu.tv/watch/x6h90s.m3u8?auth_key=1718591057-413387-0-d86b69d055411656b69ef6be0fc89497
+#EXTINF:-1 tvg-name="金堂电视台" tvg-logo="" group-title="地方频道" http-user-agent="",金堂电视台
+http://live.jtxwzx.com.cn/jtdst/hd/live.m3u8
+#EXTINF:-1 tvg-name="长宁综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",长宁综合频道
+http://cnpull.sccnfb.com/live/123456.flv?timestamp=20260410093356&encrypt=62b002fe97abffc6fd6ed52584677530
+#EXTINF:-1 tvg-name="大竹新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",大竹新闻综合
+https://lmt.dazhutv.cn/live1/live1.m3u8
+#EXTINF:-1 tvg-name="开江新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",开江新闻综合
+https://lmt.kjzx.net:98/live1/live1.m3u8
+#EXTINF:-1 tvg-name="渠县新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",渠县新闻综合
+http://183.222.248.153:81/hls/cfp2p8m3.m3u8
+#EXTINF:-1 tvg-name="仪陇综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",仪陇综合频道
+https://live.yilongnews.com/live/ylzhpd.m3u8?auth_key=1741134122-0-0-fbf8d764c05b0a2547234f0f9f64e4b6
+#EXTINF:-1 tvg-name="营山电视台" tvg-logo="" group-title="地方频道" http-user-agent="",营山电视台
+http://tv.drs.ysxtv.cn:8100/channellive/ystv-bak.flv
+#EXTINF:-1 tvg-name="黑水新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",黑水新闻综合
+http://live.schstv.com:90/live/xwzh.m3u8
+#EXTINF:-1 tvg-name="金川新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",金川新闻综合
+http://live.jinchuanrmt.com:90/live/zhxw.m3u8
+http://139.203.180.9:90/live/zhxw.m3u8
+#EXTINF:-1 tvg-name="金川乡村频道" tvg-logo="" group-title="地方频道" http-user-agent="",金川乡村频道
+http://139.203.180.9:90/live/jcxc.m3u8
+#EXTINF:-1 tvg-name="松潘新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",松潘新闻综合
+http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd
+http://live.spccmc.com:90/live/spxwzh.m3u8
+#EXTINF:-1 tvg-name="荣县综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",荣县综合频道
+https://play.rongxianwang.net/ydrx/rongxianlive.m3u8?auth_key=1715846517-0-0-69728c58ca3d40f9331a8cf77d985e93
+#EXTINF:-1 tvg-name="朝天新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",朝天新闻综合
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8
+#EXTINF:-1 tvg-name="苍溪综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",苍溪综合频道
+http://118.121.231.225:8081/live/hdmi054.m3u8
+#EXTINF:-1 tvg-name="剑阁新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",剑阁新闻综合
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8
+#EXTINF:-1 tvg-name="旺苍新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",旺苍新闻综合
+http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-name="彭山综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",彭山综合频道
+https://play.psrmt.cn/live/ZYADBGLP_C0/playlist.m3u8
+#EXTINF:-1 tvg-name="青神综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",青神综合频道
+http://lmt.scqstv.cn/live1/live1.m3u8
+#EXTINF:-1 tvg-name="仁寿综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",仁寿综合频道
+https://play.scrstv.com.cn/TV/xwzh.m3u8?auth_key=1724660870-0-0-a245e661caf0188f84e8e486754a80ce
+#EXTINF:-1 tvg-name="德格综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",德格综合频道
+http://tv.drs.ganzitv.com:8100/channellive/dege.flv
+#EXTINF:-1 tvg-name="宝兴综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",宝兴综合频道
+https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
+#EXTINF:-1 tvg-name="汉源综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",汉源综合频道
+https://m3u8channel-hy.yunxya.com/nmip-media/channellive/channel104355/playlist.m3u8
+#EXTINF:-1 tvg-name="名山综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",名山综合频道
+https://m3u8channel-ms.yunxya.com/nmip-media/channellive/channel100249/playlist.m3u8
+https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
+#EXTINF:-1 tvg-name="天全新闻频道" tvg-logo="" group-title="地方频道" http-user-agent="",天全新闻频道
+http://tv.yunxya.com/channellive/tianquan.flv
+#EXTINF:-1 tvg-name="荥经综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",荥经综合频道
+https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
+#EXTINF:-1 tvg-name="通江新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",通江新闻综合
+http://dcpull.sctvcloud.com/live/04ea69fa018910006ae9ef0600000000/playlist.m3u8
+#EXTINF:-1 tvg-name="井研综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",井研综合频道
+http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 tvg-name="叙永综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",叙永综合频道
+http://luzhi.xuyongrongmei.cn:1935/live/_definst_/xyxw/playlist.m3u8
+#EXTINF:-1 tvg-name="华蓥综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",华蓥综合频道
+http://218.89.61.237:83/live/xwzh.m3u8
+#EXTINF:-1 tvg-name="延庆电视台" tvg-logo="" group-title="地方频道" http-user-agent="",延庆电视台
+https://videoplaynew.yanqingrmzx.com/yq/ds.m3u8
+#EXTINF:-1 tvg-name="顺义电视" tvg-logo="" group-title="地方频道" http-user-agent="",顺义电视
+https://livebjsy.chinamcache.com/live/zb01.flv
+#EXTINF:-1 tvg-name="中国国际教育1" tvg-logo="" group-title="地方频道" http-user-agent="",中国国际教育1
+http://play.cec-tv.com.cn/channel/cec-tv1.m3u8
+#EXTINF:-1 tvg-name="中国国际教育4" tvg-logo="" group-title="地方频道" http-user-agent="",中国国际教育4
+http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
+#EXTINF:-1 tvg-name="党员教育频道" tvg-logo="" group-title="地方频道" http-user-agent="",党员教育频道
+https://12371wbndali.v.myalicdn.com/12371wbnd/dangyuanwang_2hd.m3u8
+#EXTINF:-1 tvg-name="韶关综合" tvg-logo="" group-title="地方频道" http-user-agent="",韶关综合
+https://live.sgmsw.cn/hls/lhx1FUeZg/playlist.m3u8
+#EXTINF:-1 tvg-name="番禺综合" tvg-logo="" group-title="地方频道" http-user-agent="",番禺综合
+http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv
+#EXTINF:-1 tvg-name="古丈综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",古丈综合频道
+https://liveplay-srs.voc.com.cn/hls/tv/144_4efb38.m3u8
+#EXTINF:-1 tvg-name="吉首综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",吉首综合频道
+https://liveplay-srs.voc.com.cn/hls/tv/143_70175b.m3u8
+#EXTINF:-1 tvg-name="龙山综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",龙山综合频道
+https://liveplay-srs.voc.com.cn/hls/tv/146_f067fe.m3u8
+#EXTINF:-1 tvg-name="汨罗新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",汨罗新闻综合
+https://liveplay-srs.voc.com.cn/hls/tv/166_a4ad1b.m3u8
+#EXTINF:-1 tvg-name="平江新闻频道" tvg-logo="" group-title="地方频道" http-user-agent="",平江新闻频道
+https://liveplay-srs.voc.com.cn/hls/tv/168_ce2a0c.m3u8
+#EXTINF:-1 tvg-name="湘阴综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",湘阴综合频道
+https://liveplay-srs.voc.com.cn/hls/tv/165_13506b.m3u8
+#EXTINF:-1 tvg-name="桂东综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",桂东综合频道
+https://liveplay-srs.voc.com.cn/hls/tv/174_6ab9f8.m3u8
+#EXTINF:-1 tvg-name="桂阳新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",桂阳新闻综合
+https://liveplay-srs.voc.com.cn/hls/tv/7_7c833e.m3u8
+#EXTINF:-1 tvg-name="嘉禾新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",嘉禾新闻综合
+https://liveplay-srs.voc.com.cn/hls/tv/184_e3af1a.m3u8
+#EXTINF:-1 tvg-name="永兴综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",永兴综合频道
+https://liveplay-srs.voc.com.cn/hls/tv/40_1d0ed0.m3u8
+#EXTINF:-1 tvg-name="衡东综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",衡东综合频道
+https://liveplay-srs.voc.com.cn/hls/tv/180_60f888.m3u8
+#EXTINF:-1 tvg-name="衡阳县时政综合" tvg-logo="" group-title="地方频道" http-user-agent="",衡阳县时政综合
+https://liveplay-srs.voc.com.cn/hls/tv/183_554704.m3u8
+#EXTINF:-1 tvg-name="耒阳时政综合" tvg-logo="" group-title="地方频道" http-user-agent="",耒阳时政综合
+https://liveplay-srs.voc.com.cn/hls/tv/27_e9e1e5.m3u8
+#EXTINF:-1 tvg-name="汉寿综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",汉寿综合频道
+https://liveplay-srs.voc.com.cn/hls/tv/31_226756.m3u8
+#EXTINF:-1 tvg-name="津市新闻频道" tvg-logo="" group-title="地方频道" http-user-agent="",津市新闻频道
+https://liveplay-srs.voc.com.cn/hls/tv/187_2abf84.m3u8
+#EXTINF:-1 tvg-name="桃源综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",桃源综合频道
+https://liveplay-srs.voc.com.cn/hls/tv/157_66df9e.m3u8
+#EXTINF:-1 tvg-name="城步电视" tvg-logo="" group-title="地方频道" http-user-agent="",城步电视
+https://liveplay-srs.voc.com.cn/hls/tv/169_b4d7a4.m3u8
+#EXTINF:-1 tvg-name="绥宁综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",绥宁综合频道
+https://liveplay-srs.voc.com.cn/hls/tv/182_3c0dc6.m3u8
+#EXTINF:-1 tvg-name="安化综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",安化综合频道
+https://liveplay-srs.voc.com.cn/hls/tv/204_16cb0f.m3u8
+#EXTINF:-1 tvg-name="沅江电视台" tvg-logo="" group-title="地方频道" http-user-agent="",沅江电视台
+https://liveplay-srs.voc.com.cn/hls/tv/163_2c7011.m3u8
+#EXTINF:-1 tvg-name="蓝山综合" tvg-logo="" group-title="地方频道" http-user-agent="",蓝山综合
+https://liveplay-srs.voc.com.cn/hls/tv/26_370917.m3u8
+#EXTINF:-1 tvg-name="双峰电视一套" tvg-logo="" group-title="地方频道" http-user-agent="",双峰电视一套
+https://liveplay-srs.voc.com.cn/hls/tv/131_acfb72.m3u8
+#EXTINF:-1 tvg-name="新化新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",新化新闻综合
+https://liveplay-srs.voc.com.cn/hls/tv/170_49c556.m3u8
+#EXTINF:-1 tvg-name="桑植新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",桑植新闻综合
+https://liveplay-srs.voc.com.cn/hls/tv/185_938292.m3u8
+#EXTINF:-1 tvg-name="靖州综合" tvg-logo="" group-title="地方频道" http-user-agent="",靖州综合
+https://liveplay-srs.voc.com.cn/hls/tv/34_5156ed.m3u8
+#EXTINF:-1 tvg-name="新晃时政" tvg-logo="" group-title="地方频道" http-user-agent="",新晃时政
+https://liveplay-srs.voc.com.cn/hls/tv/23_5d556a.m3u8
+#EXTINF:-1 tvg-name="中方综合" tvg-logo="" group-title="地方频道" http-user-agent="",中方综合
+https://liveplay-srs.voc.com.cn/hls/tv/18_3aa230.m3u8
+#EXTINF:-1 tvg-name="芷江综合" tvg-logo="" group-title="地方频道" http-user-agent="",芷江综合
+https://liveplay-srs.voc.com.cn/hls/tv/20_68acda.m3u8
+#EXTINF:-1 tvg-name="浙江钱江都市" tvg-logo="" group-title="地方频道" http-user-agent="",浙江钱江都市
+https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
+#EXTINF:-1 tvg-name="浙江经济生活" tvg-logo="" group-title="地方频道" http-user-agent="",浙江经济生活
+http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
+http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8
+#EXTINF:-1 tvg-name="浙江教科影视" tvg-logo="" group-title="地方频道" http-user-agent="",浙江教科影视
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+https://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
+#EXTINF:-1 tvg-name="浙江民生休闲" tvg-logo="" group-title="地方频道" http-user-agent="",浙江民生休闲
+https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+https://ali-xwl.cztv.com/live/channel061080Plxw.m3u8
+http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8
+#EXTINF:-1 tvg-name="浙江新闻" tvg-logo="" group-title="地方频道" http-user-agent="",浙江新闻
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?
+https://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
+#EXTINF:-1 tvg-name="浙江少儿" tvg-logo="" group-title="地方频道" http-user-agent="",浙江少儿
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
-#EXTINF:-1 tvg-name="灌篮高手" tvg-logo="" group-title="儿童频道" http-user-agent="",灌篮高手
-https://lunbo.ottiptv.cc/yy/1382735626
-https://live.metshop.top/yy/1382735626
-#EXTINF:-1 tvg-name="福州少儿" tvg-logo="" group-title="儿童频道" http-user-agent="",福州少儿
+https://ali-xwl.cztv.com/live/channel081080Plxw.m3u8
+#EXTINF:-1 tvg-name="浙江国际" tvg-logo="" group-title="地方频道" http-user-agent="",浙江国际
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?
+https://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
+#EXTINF:-1 tvg-name="浙江之江纪录" tvg-logo="" group-title="地方频道" http-user-agent="",浙江之江纪录
+https://ali-xwl.cztv.com/live/channel121080Plxw.m3u8
+#EXTINF:-1 tvg-name="好易购" tvg-logo="" group-title="地方频道" http-user-agent="",好易购
+https://ali-xwl.cztv.com/live/channel111080Plxw.m3u8
+#EXTINF:-1 tvg-name="杭州综合" tvg-logo="" group-title="地方频道" http-user-agent="",杭州综合
+https://l.cztvcloud.com/channels/lantian/sxchannel01/1080p.m3u8
+https://play.htv-1.com/tv/htv1.m3u8
+https://ali-xwl.cztv.com/live/hangzhouds.m3u8
+#EXTINF:-1 tvg-name="宁波新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",宁波新闻综合
+https://ali-xwl.cztv.com/live/ningbods.m3u8
+#EXTINF:-1 tvg-name="绍兴新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",绍兴新闻综合
+https://l.cztvcloud.com/channels/lantian/sxchannel04/1080p.m3u8
+http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8?zzhed
+http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8
+#EXTINF:-1 tvg-name="台州新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",台州新闻综合
+https://l.cztvcloud.com/channels/lantian/sxchannel10/1080p.m3u8
+https://ali-xwl.cztv.com/live/taizhouds.m3u8
+#EXTINF:-1 tvg-name="金华新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",金华新闻综合
+https://l.cztvcloud.com/channels/lantian/sxchannel07/1080p.m3u8
+https://ali-xwl.cztv.com/live/jinhuads.m3u8
+#EXTINF:-1 tvg-name="舟山新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",舟山新闻综合
+https://ali-xwl.cztv.com/live/zhoushands.m3u8
+#EXTINF:-1 tvg-name="湖州新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",湖州新闻综合
+https://l.cztvcloud.com/channels/lantian/sxchannel05/1080p.m3u8
+http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
+#EXTINF:-1 tvg-name="嘉兴新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",嘉兴新闻综合
+https://l.cztvcloud.com/channels/lantian/sxchannel06/1080p.m3u8
+http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 tvg-name="温州新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",温州新闻综合
+https://l.cztvcloud.com/channels/lantian/sxchannel03/1080p.m3u8
+https://ali-xwl.cztv.com/live/wenzhouds.m3u8
+#EXTINF:-1 tvg-name="丽水新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",丽水新闻综合
+https://ali-xwl.cztv.com/live/lishuids.m3u8
+#EXTINF:-1 tvg-name="东阳新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",东阳新闻综合
+http://play-sh13.quklive.com/live/1681113308206040.m3u8?auth_key=2028413158-ad2723c5e94045f393c4ccc595b573f9-0-c75b8d81f4470e67519c154e85115a4e
+#EXTINF:-1 tvg-name="武义新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",武义新闻综合
+https://epg.pw/stream/0077dd0cdd20b184ff9fa9291950b02b0129a68b7d7ca9b1e14da5be96046007.m3u8
+http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="平湖新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",平湖新闻综合
+http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed
+https://epg.pw/stream/42b48170548b6a57776c7592ecda1c9f326f0ed39dc0631337d1e8961aa97486.m3u8
+#EXTINF:-1 tvg-name="萧山新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",萧山新闻综合
+https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+#EXTINF:-1 tvg-name="桐庐综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",桐庐综合频道
+https://31666.hlsplay.aodianyun.com/tv_radio_31666/tv_channel_3566.m3u8?auth_key=4867613167-0-0-7e4d136d59c046f779f0c50461de5fe5&extra_key=ZsnRdSSZsd_55ssIU7GXV9vL2bVgmdCUfbd0zhEWRYtF1fIJa_P34oEH8HVCgRtNY3GLWcIgRP1lO0kocw3d7cCCfJYKu980fDypjkFzkHzqrB4amtUEsglZvsGvzYzoDZyioKwM9H2EUg0PFXBSWFJ1WyLLQNoQey-Q6kSGklw
+#EXTINF:-1 tvg-name="余杭综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",余杭综合频道
+http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="余杭未来E频道" tvg-logo="" group-title="地方频道" http-user-agent="",余杭未来E频道
+http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="嵊州新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",嵊州新闻综合
+https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
+#EXTINF:-1 tvg-name="诸暨新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",诸暨新闻综合
+https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+#EXTINF:-1 tvg-name="上虞新商都" tvg-logo="" group-title="地方频道" http-user-agent="",上虞新商都
+http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="新昌生活频道" tvg-logo="" group-title="地方频道" http-user-agent="",新昌生活频道
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+#EXTINF:-1 tvg-name="洞头综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",洞头综合频道
+http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed
+http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="长兴新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",长兴新闻综合
+http://play-a11.quklive.com/live/1689126294179076.m3u8
+#EXTINF:-1 tvg-name="象山新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",象山新闻综合
+https://epg.pw/stream/19c5142ea270b459d4f7b4bd6ee40d94f774a61bfc3ee98a4a41f31e4a2956f6.m3u8
+http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+#EXTINF:-1 tvg-name="龙游新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",龙游新闻综合
+https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
+#EXTINF:-1 tvg-name="龙游生活娱乐" tvg-logo="" group-title="地方频道" http-user-agent="",龙游生活娱乐
+https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
+http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
+#EXTINF:-1 tvg-name="龙泉新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",龙泉新闻综合
+http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="青田电视台" tvg-logo="" group-title="地方频道" http-user-agent="",青田电视台
+http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
+#EXTINF:-1 tvg-name="苏州新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",苏州新闻综合
+http://36.137.190.15:5021/live_hls/1/playlist.m3u8
+#EXTINF:-1 tvg-name="苏州社会经济" tvg-logo="" group-title="地方频道" http-user-agent="",苏州社会经济
+http://36.137.190.15:5021/live_hls/2/playlist.m3u8
+https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+#EXTINF:-1 tvg-name="苏州文化生活" tvg-logo="" group-title="地方频道" http-user-agent="",苏州文化生活
+http://36.137.190.15:5021/live_hls/3/playlist.m3u8
+#EXTINF:-1 tvg-name="苏州生活资讯" tvg-logo="" group-title="地方频道" http-user-agent="",苏州生活资讯
+http://36.137.190.15:5021/live_hls/4/playlist.m3u8
+https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+#EXTINF:-1 tvg-name="苏州4K频道" tvg-logo="" group-title="地方频道" http-user-agent="",苏州4K频道
+https://tylive.kan0512.com/norecord/csztv4k_fhd.m3u8
+https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
+#EXTINF:-1 tvg-name="泰州经济生活" tvg-logo="" group-title="地方频道" http-user-agent="",泰州经济生活
+http://stream1.mytaizhou.net/jjshnew/playlist.m3u8
+#EXTINF:-1 tvg-name="镇江新闻时政" tvg-logo="" group-title="地方频道" http-user-agent="",镇江新闻时政
+http://zjtv-wshls.homecdn.com/live/2aa50.m3u8
+#EXTINF:-1 tvg-name="镇江教育民生" tvg-logo="" group-title="地方频道" http-user-agent="",镇江教育民生
+http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
+#EXTINF:-1 tvg-name="张家港民生频道" tvg-logo="" group-title="地方频道" http-user-agent="",张家港民生频道
+http://3gvod.zjgonline.com.cn:1935/live/_definst_/shehuishenghuo_app/chunklist.m3u8
+#EXTINF:-1 tvg-name="溧阳新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",溧阳新闻综合
+http://tvlive.cxzly.com/live/tv.m3u8
+#EXTINF:-1 tvg-name="武进新闻频道" tvg-logo="" group-title="地方频道" http-user-agent="",武进新闻频道
+https://live.wjyanghu.com/live/CH1.m3u8
+#EXTINF:-1 tvg-name="武进生活频道" tvg-logo="" group-title="地方频道" http-user-agent="",武进生活频道
+https://live.wjyanghu.com/live/CH2.m3u8
+http://live.wjyanghu.com/live/CH2.m3u8
+#EXTINF:-1 tvg-name="靖江新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",靖江新闻综合
+http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8
+#EXTINF:-1 tvg-name="东方购物" tvg-logo="" group-title="地方频道" http-user-agent="",东方购物
+http://ocj2.kksmg.com/ocj2/ocj2.m3u8
+#EXTINF:-1 tvg-name="烟台新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",烟台新闻综合
+http://live.yantaitv.cn/live/212803c257394d429606a0815d20e3ce/710c510f5a5441cb8fc062e2dd3e1a76.m3u8
+http://live.yantaitv.cn/live/3e81a8879da44c5dadf3bd9c10468e1c/9b776d420ee4438199b7657c8eb88f07-1.m3u8?shandd
+#EXTINF:-1 tvg-name="烟台公共频道" tvg-logo="" group-title="地方频道" http-user-agent="",烟台公共频道
+http://live.yantaitv.cn/live/e50f104a4ffe4a41b2217cbda534146f/d86092e69df94668b33390278b061700-1.m3u8
+#EXTINF:-1 tvg-name="临沂综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",临沂综合频道
+https://m3u8-channel.lytv.tv/nmip-media/channellive/channel111841/playlist.m3u8
+#EXTINF:-1 tvg-name="临沂经济频道" tvg-logo="" group-title="地方频道" http-user-agent="",临沂经济频道
+https://m3u8-channel.lytv.tv/nmip-media/channellive/channel115062/playlist.m3u8
+#EXTINF:-1 tvg-name="菏泽经济生活" tvg-logo="" group-title="地方频道" http-user-agent="",菏泽经济生活
+http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="安徽导视" tvg-logo="" group-title="地方频道" http-user-agent="",安徽导视
+http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
+#EXTINF:-1 tvg-name="池州新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",池州新闻综合
+http://gbds.chiznews.com:8037/live/xwzh.flv
+http://gbds.chiznews.com:8037/live/xwzh.m3u8
+#EXTINF:-1 tvg-name="淮北经济生活" tvg-logo="" group-title="地方频道" http-user-agent="",淮北经济生活
+https://vms-x.hbnews.net/video/JJSH/index.m3u8
+#EXTINF:-1 tvg-name="亳州新闻频道" tvg-logo="" group-title="地方频道" http-user-agent="",亳州新闻频道
+http://zbbf2.ahbztv.com/live/416.m3u8
+#EXTINF:-1 tvg-name="亳州农村频道" tvg-logo="" group-title="地方频道" http-user-agent="",亳州农村频道
+http://zbbf2.ahbztv.com/live/418.m3u8
+http://zbbf2.ahbztv.com/live/418.m3u8?zanhd
+#EXTINF:-1 tvg-name="马鞍山科教生活" tvg-logo="" group-title="地方频道" http-user-agent="",马鞍山科教生活
+https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048eabb0d7afa.m3u8?auth_key=2334657804-859d6a4ae6094480b20ff635612cd14d-0-8151ea4280c5f6a71fad438456ffa6df
+#EXTINF:-1 tvg-name="广德新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",广德新闻综合
+https://live.gdtv.ah.cn/live/newsTV.m3u8
+#EXTINF:-1 tvg-name="祁门综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",祁门综合频道
+http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
+#EXTINF:-1 tvg-name="涡阳新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",涡阳新闻综合
+http://220.180.124.18:888/live/ch0.m3u8
+#EXTINF:-1 tvg-name="望江黄梅戏" tvg-logo="" group-title="地方频道" http-user-agent="",望江黄梅戏
+https://gnhls.qingmei.tv/live/hmxpd.m3u8?volcTime=1804666907&volcSecret=ef138b32a3fff323dc6b6cef3c9078ca
+#EXTINF:-1 tvg-name="梁平综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",梁平综合频道
+https://yypull.cbg.cn/applive/lplive01/playlist.m3u8
+#EXTINF:-1 tvg-name="璧山综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",璧山综合频道
+http://222.179.42.129:8181/hls1.m3u8
+#EXTINF:-1 tvg-name="荣昌综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",荣昌综合频道
+http://183.64.181.25:40023/rongchang01.m3u8?zzhongqd
+#EXTINF:-1 tvg-name="福州生活" tvg-logo="" group-title="地方频道" http-user-agent="",福州生活
+http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-name="福州少儿" tvg-logo="" group-title="地方频道" http-user-agent="",福州少儿
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-http://206.187.210.30/sf/yt.php?l=1&type=play&id=fjfztv4
+#EXTINF:-1 tvg-name="宁德新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",宁德新闻综合
+https://live.0593tv.cn/live/ozipx5nu1ryz.m3u8
+#EXTINF:-1 tvg-name="宁德文化旅游" tvg-logo="" group-title="地方频道" http-user-agent="",宁德文化旅游
+https://live.0593tv.cn/live/pq5nedomj7bu.m3u8
+#EXTINF:-1 tvg-name="德化新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",德化新闻综合
+https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
+#EXTINF:-1 tvg-name="晋江电视台" tvg-logo="" group-title="地方频道" http-user-agent="",晋江电视台
+https://live.ijjnews.com/jjtv/sd/live.m3u8
+#EXTINF:-1 tvg-name="云霄综合" tvg-logo="" group-title="地方频道" http-user-agent="",云霄综合
+https://live.zzyxxw.com:2443/live/xwzh.m3u8
+http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian,
+http://live.zzyxxw.com:85/live/xwzh.m3u8
+#EXTINF:-1 tvg-name="甘肃科教频道" tvg-logo="" group-title="地方频道" http-user-agent="",甘肃科教频道
+https://live.gstv.com.cn/live/8lr1gvm.m3u8
+#EXTINF:-1 tvg-name="甘肃少儿频道" tvg-logo="" group-title="地方频道" http-user-agent="",甘肃少儿频道
+https://live.gstv.com.cn/live/456r6be.m3u8
+#EXTINF:-1 tvg-name="甘肃公共应急" tvg-logo="" group-title="地方频道" http-user-agent="",甘肃公共应急
+https://live.gstv.com.cn/live/c6gljof.m3u8
+#EXTINF:-1 tvg-name="甘肃文化影视" tvg-logo="" group-title="地方频道" http-user-agent="",甘肃文化影视
+https://live.gstv.com.cn/live/lg2va3a.m3u8
+#EXTINF:-1 tvg-name="甘肃移动电视" tvg-logo="" group-title="地方频道" http-user-agent="",甘肃移动电视
+https://live.gstv.com.cn/live/j6od116.m3u8
+#EXTINF:-1 tvg-name="兰州新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",兰州新闻综合
+https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+#EXTINF:-1 tvg-name="兰州文旅频道" tvg-logo="" group-title="地方频道" http-user-agent="",兰州文旅频道
+https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+#EXTINF:-1 tvg-name="嘉峪关综合" tvg-logo="" group-title="地方频道" http-user-agent="",嘉峪关综合
+http://play.kankanlive.com/live/1720583434627241.m3u8
+https://play.kankanlive.com/live/1754465670263218.m3u8
+#EXTINF:-1 tvg-name="白银综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",白银综合频道
+http://play.kankanlive.com/live/1720408089419110.m3u8
+#EXTINF:-1 tvg-name="甘南综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",甘南综合频道
+https://play.kankanlive.com/live/1711955176432990.m3u8
+#EXTINF:-1 tvg-name="庆阳综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",庆阳综合频道
+https://play.kankanlive.com/live/1704762690210987.m3u8
+#EXTINF:-1 tvg-name="平凉新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",平凉新闻综合
+https://play.kankanlive.com/live/1694661314645984.m3u8
+#EXTINF:-1 tvg-name="张掖农业旅游" tvg-logo="" group-title="地方频道" http-user-agent="",张掖农业旅游
+https://play.kankanlive.com/live/1720583009200246.m3u8
+#EXTINF:-1 tvg-name="定西综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",定西综合频道
+https://play.kankanlive.com/live/1745232061100288.m3u8
+#EXTINF:-1 tvg-name="定西文旅生活" tvg-logo="" group-title="地方频道" http-user-agent="",定西文旅生活
+https://play.kankanlive.com/live/1745232082475287.m3u8
+#EXTINF:-1 tvg-name="靖远综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",靖远综合频道
+https://play.kankanlive.com/live/1756882864967208.m3u8
+#EXTINF:-1 tvg-name="平川综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",平川综合频道
+https://play.kankanlive.com/live/1756258234024340.m3u8
+#EXTINF:-1 tvg-name="玉门综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",玉门综合频道
+http://live.yumentv.cn:30600/hls/_PfBKgfNR/playlist.m3u8
+#EXTINF:-1 tvg-name="古浪综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",古浪综合频道
+https://play.kankanlive.com/live/1711282408137964.m3u8
+#EXTINF:-1 tvg-name="陇西综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",陇西综合频道
+https://play.kankanlive.com/live/1733904632183369.m3u8
+#EXTINF:-1 tvg-name="临夏市电视台" tvg-logo="" group-title="地方频道" http-user-agent="",临夏市电视台
+http://124.152.34.102:8030/wCMq71/wCMq71_0.m3u8
+#EXTINF:-1 tvg-name="西峰综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",西峰综合频道
+https://play.kankanlive.com/live/1683944827526991.m3u8
+#EXTINF:-1 tvg-name="天祝综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",天祝综合频道
+https://play.kankanlive.com/live/1656487214793905.m3u8
+#EXTINF:-1 tvg-name="南宁新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",南宁新闻综合
+https://hls.nntv.cn/nnlive/XWZH_24.m3u8
+#EXTINF:-1 tvg-name="南宁影视娱乐" tvg-logo="" group-title="地方频道" http-user-agent="",南宁影视娱乐
+https://hls.nntv.cn/nnlive/YSYL_244.m3u8
+http://hls.nntv.cn/nnlive/YSYL_244.m3u8
+#EXTINF:-1 tvg-name="南宁文旅生活" tvg-logo="" group-title="地方频道" http-user-agent="",南宁文旅生活
+https://hls.nntv.cn/nnlive/WLSH_24.m3u8
+#EXTINF:-1 tvg-name="来宾综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",来宾综合频道
+http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="来宾新闻荟萃" tvg-logo="" group-title="地方频道" http-user-agent="",来宾新闻荟萃
+http://zb.gxlbamc.com:1935/live/xwhc.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="都安综合" tvg-logo="" group-title="地方频道" http-user-agent="",都安综合
+https://lives.myun.tv/live/lgo97185.m3u8
+https://rtmp.gdlive.gdmain.com/live/lgo97185.m3u8
+#EXTINF:-1 tvg-name="凌云综合" tvg-logo="" group-title="地方频道" http-user-agent="",凌云综合
+https://rtmp.gdlive.gdmain.com/live/lnp683z5.m3u8
+https://lives.myun.tv/live/lnp683z5.m3u8
+#EXTINF:-1 tvg-name="那坡综合" tvg-logo="" group-title="地方频道" http-user-agent="",那坡综合
+https://lives.myun.tv/live/ljkp2890.m3u8
+#EXTINF:-1 tvg-name="石阡新闻" tvg-logo="" group-title="地方频道" http-user-agent="",石阡新闻
+http://cmsrtmp.todcy.cn/live/154/c6cc918d93fc47b1ad882de4c80eb496/c6cc918d93fc47b1ad882de4c80eb496.m3u8
+#EXTINF:-1 tvg-name="望谟综合" tvg-logo="" group-title="地方频道" http-user-agent="",望谟综合
+http://cmsrtmp.todcy.cn/live/167/64df598530b044a68632460c53cffb09/64df598530b044a68632460c53cffb09.m3u8
+#EXTINF:-1 tvg-name="海口新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",海口新闻综合
+https://live2.hkbtv.cn/live/tv2501.m3u8
+#EXTINF:-1 tvg-name="海口生活娱乐" tvg-logo="" group-title="地方频道" http-user-agent="",海口生活娱乐
+https://live2.hkbtv.cn/live/tv2503.m3u8
+#EXTINF:-1 tvg-name="石家庄新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",石家庄新闻综合
+https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8
+#EXTINF:-1 tvg-name="石家庄文化娱乐" tvg-logo="" group-title="地方频道" http-user-agent="",石家庄文化娱乐
+https://live.sjzntv.cn/rftlive/849ad206f7744df093416f1f546d370a/849ad206f7744df093416f1f546d370a.m3u8
+#EXTINF:-1 tvg-name="石家庄城市服务" tvg-logo="" group-title="地方频道" http-user-agent="",石家庄城市服务
+https://live.sjzntv.cn/rftlive/0060c91216b1474aaefacdf48dac0d17/0060c91216b1474aaefacdf48dac0d17.m3u8
+#EXTINF:-1 tvg-name="邯郸新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",邯郸新闻综合
+https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="邯郸公共频道" tvg-logo="" group-title="地方频道" http-user-agent="",邯郸公共频道
+https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="" group-title="地方频道" http-user-agent="",邯郸科技教育
+https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8?zhebd
+https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="衡水新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",衡水新闻综合
+https://tvfile.hscmw.cn/live/hshstv1.m3u8
+#EXTINF:-1 tvg-name="衡水经济科教" tvg-logo="" group-title="地方频道" http-user-agent="",衡水经济科教
+https://tvfile.hscmw.cn/live/hshstv2.m3u8
+#EXTINF:-1 tvg-name="邢台城市生活" tvg-logo="" group-title="地方频道" http-user-agent="",邢台城市生活
+https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="张家口一套" tvg-logo="" group-title="地方频道" http-user-agent="",张家口一套
+https://nlive.zjkgdcs.com:8572/live/xwzhpd.m3u8
+#EXTINF:-1 tvg-name="涉县新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",涉县新闻综合
+https://jwcdnqx.hebyun.com.cn/live/SXTV1/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="枣强综合" tvg-logo="" group-title="地方频道" http-user-agent="",枣强综合
+http://hbzqdb.chinashadt.com:1937/live/zqzh.stream_360p/playlist.m3u8
+#EXTINF:-1 tvg-name="昌黎综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",昌黎综合频道
+https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
+https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="南宫电视一套" tvg-logo="" group-title="地方频道" http-user-agent="",南宫电视一套
+https://jwcdnqx.hebyun.com.cn/live/ngtv1/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="南和综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",南和综合频道
+https://jwcdnqx.hebyun.com.cn/live/NHTV1/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="肃宁一套" tvg-logo="" group-title="地方频道" http-user-agent="",肃宁一套
+http://jwplay.hebyun.com.cn/live/sndst01/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="滦平新闻频道" tvg-logo="" group-title="地方频道" http-user-agent="",滦平新闻频道
+http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="平泉综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",平泉综合频道
+https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="平泉影视频道" tvg-logo="" group-title="地方频道" http-user-agent="",平泉影视频道
+https://jwcdnqx.hebyun.com.cn/live/pqys/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="兴隆综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",兴隆综合频道
+https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="黑龙江文体" tvg-logo="" group-title="地方频道" http-user-agent="",黑龙江文体
+https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8?zheild
+https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8
+#EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-logo="" group-title="地方频道" http-user-agent="",黑龙江新闻法治
+https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8
+#EXTINF:-1 tvg-name="黑龙江农业科教" tvg-logo="" group-title="地方频道" http-user-agent="",黑龙江农业科教
+https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8
+#EXTINF:-1 tvg-name="黑龙江影视" tvg-logo="" group-title="地方频道" http-user-agent="",黑龙江影视
+https://idclive.hljtv.com:4430/live/hljys_hd.m3u8
+#EXTINF:-1 tvg-name="黑龙江都市" tvg-logo="" group-title="地方频道" http-user-agent="",黑龙江都市
+https://idclive.hljtv.com:4430/live/dushi_hd.m3u8
+https://idclive.hljtv.com:4430/live/dushi_hd.m3u8?zheild
+#EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="" group-title="地方频道" http-user-agent="",黑龙江少儿
+https://idclive.hljtv.com:4430/live/hljse_hd.m3u8
+#EXTINF:-1 tvg-name="哈尔滨新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",哈尔滨新闻综合
+https://masterpull.hljtv.com/live/sPvVy8Ju.m3u8
+https://rmplive.hljtv.com/live/haerbin.m3u8
+#EXTINF:-1 tvg-name="大庆新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",大庆新闻综合
+https://rmplive.hljtv.com/live/daqing.m3u8
+https://masterpull.hljtv.com/live/4WdrZLCq.m3u8
+#EXTINF:-1 tvg-name="绥化综合" tvg-logo="" group-title="地方频道" http-user-agent="",绥化综合
+https://masterpull.hljtv.com/live/v4o2g1hs.m3u8
+https://rmplive.hljtv.com/live/suihua.m3u8
+#EXTINF:-1 tvg-name="伊春综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",伊春综合频道
+https://masterpull.hljtv.com/live/vQtnS3vX.m3u8
+https://rmplive.hljtv.com/live/yichun.m3u8
+#EXTINF:-1 tvg-name="鹤岗新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",鹤岗新闻综合
+https://masterpull.hljtv.com/live/rApKWXbX.m3u8
+https://rmplive.hljtv.com/live/hegang.m3u8
+#EXTINF:-1 tvg-name="七台河新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",七台河新闻综合
+https://masterpull.hljtv.com/live/9FZ7k2XF.m3u8
+https://rmplive.hljtv.com/live/qitaihe.m3u8
+http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="佳木斯新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",佳木斯新闻综合
+https://rmplive.hljtv.com/live/jiamusi.m3u8
+https://masterpull.hljtv.com/live/l9wQtsVs.m3u8
+#EXTINF:-1 tvg-name="鸡西新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",鸡西新闻综合
+https://rmplive.hljtv.com/live/jixi.m3u8
+https://masterpull.hljtv.com/live/uqFwlQDH.m3u8
+#EXTINF:-1 tvg-name="黑河新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",黑河新闻综合
+https://masterpull.hljtv.com/live/iyoENgSP.m3u8
+https://rmplive.hljtv.com/live/heihe.m3u8
+#EXTINF:-1 tvg-name="杜尔伯特综合" tvg-logo="" group-title="地方频道" http-user-agent="",杜尔伯特综合
+https://masterpull.hljtv.com/live/eCNHwyyW.m3u8
+#EXTINF:-1 tvg-name="肇源综合" tvg-logo="" group-title="地方频道" http-user-agent="",肇源综合
+https://masterpull.hljtv.com/live/XkQg7QSI.m3u8
+https://rmplive.hljtv.com/live/zhaoyuan.m3u8
+#EXTINF:-1 tvg-name="富锦电视台" tvg-logo="" group-title="地方频道" http-user-agent="",富锦电视台
+https://masterpull.hljtv.com/live/wOBN3GqO.m3u8
+https://rmplive.hljtv.com/live/fujin.m3u8
+#EXTINF:-1 tvg-name="桦南综合" tvg-logo="" group-title="地方频道" http-user-agent="",桦南综合
+https://masterpull.hljtv.com/live/76oCVZd3.m3u8
+https://rmplive.hljtv.com/live/huanan.m3u8
+#EXTINF:-1 tvg-name="同江电视台" tvg-logo="" group-title="地方频道" http-user-agent="",同江电视台
+https://masterpull.hljtv.com/live/oFc7fCUf.m3u8
+https://rmplive.hljtv.com/live/tongjiang.m3u8
+#EXTINF:-1 tvg-name="汤原综合" tvg-logo="" group-title="地方频道" http-user-agent="",汤原综合
+https://rmplive.hljtv.com/live/tangyuan.m3u8
+https://masterpull.hljtv.com/live/lt2CmppY.m3u8
+#EXTINF:-1 tvg-name="安达综合" tvg-logo="" group-title="地方频道" http-user-agent="",安达综合
+https://rmplive.hljtv.com/live/anda.m3u8
+https://masterpull.hljtv.com/live/FsGxlDZQ.m3u8
+#EXTINF:-1 tvg-name="海伦综合" tvg-logo="" group-title="地方频道" http-user-agent="",海伦综合
+https://rmplive.hljtv.com/live/hailun.m3u8
+https://masterpull.hljtv.com/live/VFNlgeFO.m3u8
+#EXTINF:-1 tvg-name="庆安综合" tvg-logo="" group-title="地方频道" http-user-agent="",庆安综合
+https://rmplive.hljtv.com/live/qingan.m3u8
+https://masterpull.hljtv.com/live/ayksl1Ur.m3u8
+#EXTINF:-1 tvg-name="青冈综合" tvg-logo="" group-title="地方频道" http-user-agent="",青冈综合
+https://rmplive.hljtv.com/live/qinggang.m3u8
+https://masterpull.hljtv.com/live/bJGIloJe.m3u8
+#EXTINF:-1 tvg-name="绥棱综合" tvg-logo="" group-title="地方频道" http-user-agent="",绥棱综合
+https://masterpull.hljtv.com/live/p7WSvrJJ.m3u8
+https://rmplive.hljtv.com/live/suileng.m3u8
+#EXTINF:-1 tvg-name="望奎综合" tvg-logo="" group-title="地方频道" http-user-agent="",望奎综合
+https://rmplive.hljtv.com/live/wangkui.m3u8
+https://masterpull.hljtv.com/live/d3loVdqX.m3u8
+#EXTINF:-1 tvg-name="肇东综合" tvg-logo="" group-title="地方频道" http-user-agent="",肇东综合
+https://rmplive.hljtv.com/live/zhaodong.m3u8
+https://masterpull.hljtv.com/live/G84ZsUTP.m3u8
+#EXTINF:-1 tvg-name="巴彦电视台" tvg-logo="" group-title="地方频道" http-user-agent="",巴彦电视台
+https://masterpull.hljtv.com/live/vAtZi96R.m3u8
+https://rmplive.hljtv.com/live/bayan.m3u8
+#EXTINF:-1 tvg-name="方正综合" tvg-logo="" group-title="地方频道" http-user-agent="",方正综合
+https://rmplive.hljtv.com/live/fangzheng.m3u8
+https://masterpull.hljtv.com/live/sSN2Uyb2.m3u8
+#EXTINF:-1 tvg-name="呼兰综合" tvg-logo="" group-title="地方频道" http-user-agent="",呼兰综合
+https://rmplive.hljtv.com/live/hulan.m3u8
+https://masterpull.hljtv.com/live/zja8TAIO.m3u8
+#EXTINF:-1 tvg-name="尚志新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",尚志新闻综合
+https://masterpull.hljtv.com/live/EQnKvoc9.m3u8
+https://rmplive.hljtv.com/live/shangzhi.m3u8
+#EXTINF:-1 tvg-name="通河新闻" tvg-logo="" group-title="地方频道" http-user-agent="",通河新闻
+https://masterpull.hljtv.com/live/b71kCDir.m3u8
+https://rmplive.hljtv.com/live/tonghe.m3u8
+#EXTINF:-1 tvg-name="五常综合" tvg-logo="" group-title="地方频道" http-user-agent="",五常综合
+https://masterpull.hljtv.com/live/R9bOklLT.m3u8
+https://rmplive.hljtv.com/live/wuchang.m3u8
+#EXTINF:-1 tvg-name="依兰新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",依兰新闻综合
+https://masterpull.hljtv.com/live/4sTJDdbE.m3u8
+https://rmplive.hljtv.com/live/yilan.m3u8
+#EXTINF:-1 tvg-name="延寿综合" tvg-logo="" group-title="地方频道" http-user-agent="",延寿综合
+https://masterpull.hljtv.com/live/XBqKssjB.m3u8
+https://rmplive.hljtv.com/live/yanshou.m3u8
+#EXTINF:-1 tvg-name="嫩江综合" tvg-logo="" group-title="地方频道" http-user-agent="",嫩江综合
+https://rmplive.hljtv.com/live/nenjiang.m3u8
+https://masterpull.hljtv.com/live/hrSfaA6T.m3u8
+#EXTINF:-1 tvg-name="孙吴综合" tvg-logo="" group-title="地方频道" http-user-agent="",孙吴综合
+https://masterpull.hljtv.com/live/eXFjvNaf.m3u8
+https://rmplive.hljtv.com/live/sunwu.m3u8
+#EXTINF:-1 tvg-name="五大连池综合" tvg-logo="" group-title="地方频道" http-user-agent="",五大连池综合
+https://masterpull.hljtv.com/live/6ic4FFgF.m3u8
+https://rmplive.hljtv.com/live/wudalianchi.m3u8
+#EXTINF:-1 tvg-name="逊克综合" tvg-logo="" group-title="地方频道" http-user-agent="",逊克综合
+https://masterpull.hljtv.com/live/a0CULO9O.m3u8
+#EXTINF:-1 tvg-name="东宁综合" tvg-logo="" group-title="地方频道" http-user-agent="",东宁综合
+https://masterpull.hljtv.com/live/UQdxnsw8.m3u8
+https://rmplive.hljtv.com/live/dongning.m3u8
+#EXTINF:-1 tvg-name="海林综合" tvg-logo="" group-title="地方频道" http-user-agent="",海林综合
+https://masterpull.hljtv.com/live/lqo9Fcdy.m3u8
+#EXTINF:-1 tvg-name="林口综合" tvg-logo="" group-title="地方频道" http-user-agent="",林口综合
+https://rmplive.hljtv.com/live/linkou.m3u8
+https://masterpull.hljtv.com/live/pqheD07F.m3u8
+#EXTINF:-1 tvg-name="穆棱综合" tvg-logo="" group-title="地方频道" http-user-agent="",穆棱综合
+https://rmplive.hljtv.com/live/muleng.m3u8
+https://masterpull.hljtv.com/live/5c9Mi3FV.m3u8
+#EXTINF:-1 tvg-name="绥芬河综合" tvg-logo="" group-title="地方频道" http-user-agent="",绥芬河综合
+https://masterpull.hljtv.com/live/pXxFNIbi.m3u8
+https://rmplive.hljtv.com/live/suifenhe.m3u8
+#EXTINF:-1 tvg-name="铁力综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",铁力综合频道
+https://rmplive.hljtv.com/live/tieli.m3u8
+https://masterpull.hljtv.com/live/iUtbDFud.m3u8
+#EXTINF:-1 tvg-name="拜泉综合" tvg-logo="" group-title="地方频道" http-user-agent="",拜泉综合
+https://masterpull.hljtv.com/live/zHtOXXUz.m3u8
+https://rmplive.hljtv.com/live/baiquan.m3u8
+#EXTINF:-1 tvg-name="富裕综合" tvg-logo="" group-title="地方频道" http-user-agent="",富裕综合
+http://221.209.44.174:1980/hls/1001.m3u8?zheild
+http://221.209.44.174:1980/hls/1001.m3u8
+#EXTINF:-1 tvg-name="甘南县综合" tvg-logo="" group-title="地方频道" http-user-agent="",甘南县综合
+https://masterpull.hljtv.com/live/YbFyF4Jb.m3u8
+https://rmplive.hljtv.com/live/gannan.m3u8
+#EXTINF:-1 tvg-name="克东综合" tvg-logo="" group-title="地方频道" http-user-agent="",克东综合
+https://masterpull.hljtv.com/live/PO1DiGiN.m3u8
+https://rmplive.hljtv.com/live/kedong.m3u8
+#EXTINF:-1 tvg-name="龙江综合" tvg-logo="" group-title="地方频道" http-user-agent="",龙江综合
+https://masterpull.hljtv.com/live/vRSdDMSR.m3u8
+https://rmplive.hljtv.com/live/longjiang.m3u8
+#EXTINF:-1 tvg-name="讷河综合" tvg-logo="" group-title="地方频道" http-user-agent="",讷河综合
+https://masterpull.hljtv.com/live/PXWxDY1V.m3u8
+https://rmplive.hljtv.com/live/nehe.m3u8
+#EXTINF:-1 tvg-name="泰来综合" tvg-logo="" group-title="地方频道" http-user-agent="",泰来综合
+https://rmplive.hljtv.com/live/tailai.m3u8
+https://masterpull.hljtv.com/live/cfkAgOUK.m3u8
+#EXTINF:-1 tvg-name="依安综合" tvg-logo="" group-title="地方频道" http-user-agent="",依安综合
+https://masterpull.hljtv.com/live/4hhgo1mX.m3u8
+https://rmplive.hljtv.com/live/yian.m3u8
+#EXTINF:-1 tvg-name="呼玛综合" tvg-logo="" group-title="地方频道" http-user-agent="",呼玛综合
+https://masterpull.hljtv.com/live/yN3vDovm.m3u8
+https://rmplive.hljtv.com/live/huma.m3u8
+#EXTINF:-1 tvg-name="漠河综合" tvg-logo="" group-title="地方频道" http-user-agent="",漠河综合
+https://rmplive.hljtv.com/live/mohe.m3u8
+https://masterpull.hljtv.com/live/rlVvbTZN.m3u8
+#EXTINF:-1 tvg-name="虎林综合" tvg-logo="" group-title="地方频道" http-user-agent="",虎林综合
+https://rmplive.hljtv.com/live/hulin.m3u8
+https://masterpull.hljtv.com/live/SJJAEqBS.m3u8
+#EXTINF:-1 tvg-name="鸡东综合" tvg-logo="" group-title="地方频道" http-user-agent="",鸡东综合
+https://masterpull.hljtv.com/live/o4NExHSz.m3u8
+#EXTINF:-1 tvg-name="饶河综合" tvg-logo="" group-title="地方频道" http-user-agent="",饶河综合
+https://masterpull.hljtv.com/live/DokNxER6.m3u8
+#EXTINF:-1 tvg-name="勃利综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",勃利综合频道
+https://rmplive.hljtv.com/live/boli.m3u8
+https://masterpull.hljtv.com/live/6rx9bifO.m3u8
+#EXTINF:-1 tvg-name="郑州教育频道" tvg-logo="" group-title="地方频道" http-user-agent="",郑州教育频道
+https://livezzutv.chinamcache.com/zb02/zb02.m3u8?auth_key=1694413413-0-0-fdccf5824fa42b4a2e285f73e7d2d12b
+#EXTINF:-1 tvg-name="安阳新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",安阳新闻综合
+http://zhpull.dxhmt.cn/anyang/7e3b40563af54e2f9f48e2c67c5d9fab/playlist.m3u8
+#EXTINF:-1 tvg-name="安阳文旅频道" tvg-logo="" group-title="地方频道" http-user-agent="",安阳文旅频道
+http://zhpull.dxhmt.cn/anyang/24edb37167474b17948c6fbaf09890b8/playlist.m3u8
+#EXTINF:-1 tvg-name="焦作综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",焦作综合频道
+http://zhpull.dxhmt.cn/jiaozuo/b75a92c9503e47cf9e89f7ff247b65f2/playlist.m3u8?zhend
+http://zhpull.dxhmt.cn/jiaozuo/b75a92c9503e47cf9e89f7ff247b65f2/playlist.m3u8
+#EXTINF:-1 tvg-name="信阳综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",信阳综合频道
+https://rtmp.xytv.cn/live/514f8a62d467.m3u8
+#EXTINF:-1 tvg-name="信阳文旅频道" tvg-logo="" group-title="地方频道" http-user-agent="",信阳文旅频道
+https://rtmp.xytv.cn/live/118cfcf8c6df.m3u8
+#EXTINF:-1 tvg-name="平顶山教育" tvg-logo="" group-title="地方频道" http-user-agent="",平顶山教育
+http://219.150.204.175:81/hls/live1.m3u8
+#EXTINF:-1 tvg-name="永城新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",永城新闻综合
+http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
+#EXTINF:-1 tvg-name="上街电视台" tvg-logo="" group-title="地方频道" http-user-agent="",上街电视台
+http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
+#EXTINF:-1 tvg-name="荥阳综合" tvg-logo="" group-title="地方频道" http-user-agent="",荥阳综合
+http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?wsSecret=df15530a0abec41b14bca00fc96270d1&wsTime=1654956569
+#EXTINF:-1 tvg-name="新野综合" tvg-logo="" group-title="地方频道" http-user-agent="",新野综合
+http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend?
+http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8
+http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend
+#EXTINF:-1 tvg-name="延津综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",延津综合频道
+http://tvpull.dxhmt.cn:9081/tv/10726-1.m3u8
+#EXTINF:-1 tvg-name="华龙有线" tvg-logo="" group-title="地方频道" http-user-agent="",华龙有线
+http://tvpull.dxhmt.cn:9081/tv/10902-1.m3u8
+#EXTINF:-1 tvg-name="襄阳经济生活" tvg-logo="" group-title="地方频道" http-user-agent="",襄阳经济生活
+https://34911-live.hlsplay.aodianyun.com/tv_radio_34911/tv_channel_2675.m3u8?auth_key=3341354196-0-0-4f57d23b9b993662753a7fcc254d244d&extra_key=DvfpyLJ32Vv8klXZFfP-IuLn8RqvXLeY1cyJjgBe8SL4ayNpI7gvFlgroM_-85oAJpNCVJbKFDvFkEhrbok3c1x_3s0yqt_jYRqUczWbiRGefRfLwgZaPDbUv0FS0c4Li6h03g-xAkuRHmAGMLa2n144WBXri9f7s2VqOvjmPjU
+#EXTINF:-1 tvg-name="恩施文旅" tvg-logo="" group-title="地方频道" http-user-agent="",恩施文旅
+https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=3343948687-0-0-a1e48ec225259156b66eea5dce5bc3fb&extra_key=RFAvTUdY0x9125_usYJ57eFvkeVUSUFDlwAwiUGuQ0_e9ewepOZ-_CXQetNPWKAhh_tMI0apwRNeR0TAa55zc8_RtKR5m1qPdUvf2R6OZhk5H8Tmf32OjXu11w3LCYf9_M4tQX7B5rx3mO4vAmLkrOUd1ALVJE3q-6Dop8U_9lo
+#EXTINF:-1 tvg-name="荆门科教文旅" tvg-logo="" group-title="地方频道" http-user-agent="",荆门科教文旅
+https://jingmen-live21.cjyun.org/10101/s10101-jmjytv.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-1e90257c8c16a64505ae51e378086271
+#EXTINF:-1 tvg-name="黄石新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",黄石新闻综合
+https://huangshifb-live21.cjyun.org/10200/s10200-huangshitv01.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-881db406245fb25ab51e962f0b5b23a1
+#EXTINF:-1 tvg-name="长阳综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",长阳综合频道
+https://changyang-live21.cjyun.org/10114/s10114-cy1t.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-69b7adceccbc5ea8f2cc6f34b34171af
+#EXTINF:-1 tvg-name="秭归新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",秭归新闻综合
+https://zigui-live21.cjyun.org/10111/s10111-ZGTV1.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-fc032e0724906de59bac0fc30c676db3
+#EXTINF:-1 tvg-name="赤壁综合" tvg-logo="" group-title="地方频道" http-user-agent="",赤壁综合
+https://chibi-live21.cjyun.org/10138/s10138-CBTV1.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-90d01dc5111710ab4196d08997323917
+#EXTINF:-1 tvg-name="嘉鱼新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",嘉鱼新闻综合
+https://jiayu-live21.cjyun.org/10131/s10131-jyzh.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-90997969c48171e39b738519231accac
+#EXTINF:-1 tvg-name="神农架新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",神农架新闻综合
+http://221.234.48.152:19888/flv/hls/snjt.flv
+#EXTINF:-1 tvg-name="江夏新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",江夏新闻综合
+http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
+http://59.175.226.142:280/gb28181/xwzh.m3u8
+#EXTINF:-1 tvg-name="吉安新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",吉安新闻综合
+https://play.jarmt.cn/live/c3756d7171c348539cb9598232390460.m3u8
+#EXTINF:-1 tvg-name="吉安公共频道" tvg-logo="" group-title="地方频道" http-user-agent="",吉安公共频道
+https://play.jarmt.cn/live/b7431049d491429db72abcad0422f98c.m3u8
+#EXTINF:-1 tvg-name="宜春综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",宜春综合频道
+https://live-yc.newsyc.com/wetef/sd/live.m3u8
+#EXTINF:-1 tvg-name="德兴新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",德兴新闻综合
+http://218.64.164.152:5021/live_hls/2/playlist.m3u8
+#EXTINF:-1 tvg-name="延边朝鲜语综合" tvg-logo="" group-title="地方频道" http-user-agent="",延边朝鲜语综合
+https://srs.iyb983.cn/video/ybtv1/index.m3u8
+#EXTINF:-1 tvg-name="延边汉语综合" tvg-logo="" group-title="地方频道" http-user-agent="",延边汉语综合
+https://srs.iyb983.cn/video/ybtv2/index.m3u8
+#EXTINF:-1 tvg-name="吉林市新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",吉林市新闻综合
+http://stream2.jlntv.cn/jilin1/sd/live.m3u8
+#EXTINF:-1 tvg-name="松原新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",松原新闻综合
+http://stream2.jlntv.cn/sytv/sd/live.m3u8
+#EXTINF:-1 tvg-name="德惠综合" tvg-logo="" group-title="地方频道" http-user-agent="",德惠综合
+http://stream11.jlntv.cn/dehuitv/sd/live.m3u8
+#EXTINF:-1 tvg-name="九台综合" tvg-logo="" group-title="地方频道" http-user-agent="",九台综合
+http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild
+http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
+#EXTINF:-1 tvg-name="榆树综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",榆树综合频道
+http://stream11.jlntv.cn/yushuds/sd/live.m3u8
+#EXTINF:-1 tvg-name="江源综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",江源综合频道
+http://stream10.jlntv.cn/jiangyuantv/sd/live.m3u8
+#EXTINF:-1 tvg-name="靖宇综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",靖宇综合频道
+http://stream8.jlntv.cn/jytv/sd/live.m3u8
+#EXTINF:-1 tvg-name="敦化一套" tvg-logo="" group-title="地方频道" http-user-agent="",敦化一套
+http://stream8.jlntv.cn/dhtv/playlist.m3u8
+#EXTINF:-1 tvg-name="珲春新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",珲春新闻综合
+https://epg.pw/stream/fda444a770245fbced13c1292344da143a4ba42d98de269c5614119a78435716.m3u8
+#EXTINF:-1 tvg-name="公主岭综合" tvg-logo="" group-title="地方频道" http-user-agent="",公主岭综合
+http://stream5.jlntv.cn/gzl/sd/live.m3u8
+#EXTINF:-1 tvg-name="通榆综合" tvg-logo="" group-title="地方频道" http-user-agent="",通榆综合
+http://stream6.jlntv.cn/ty/playlist.m3u8
+#EXTINF:-1 tvg-name="舒兰新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",舒兰新闻综合
+http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
+http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="永吉综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",永吉综合频道
+http://stream10.jlntv.cn/yongji/sd/live.m3u8
+#EXTINF:-1 tvg-name="东丰综合" tvg-logo="" group-title="地方频道" http-user-agent="",东丰综合
+http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="东辽综合" tvg-logo="" group-title="地方频道" http-user-agent="",东辽综合
+http://stream5.jlntv.cn/dl/sd/live.m3u8
+#EXTINF:-1 tvg-name="伊通综合" tvg-logo="" group-title="地方频道" http-user-agent="",伊通综合
+http://stream6.jlntv.cn/yt/playlist.m3u8
+#EXTINF:-1 tvg-name="乾安综合" tvg-logo="" group-title="地方频道" http-user-agent="",乾安综合
+http://stream6.jlntv.cn/qa/playlist.m3u8
+#EXTINF:-1 tvg-name="辉南新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",辉南新闻综合
+http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
+http://stream5.jlntv.cn/hn/sd/live.m3u8
+#EXTINF:-1 tvg-name="柳河综合" tvg-logo="" group-title="地方频道" http-user-agent="",柳河综合
+http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="锦州新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",锦州新闻综合
+https://srs.beijihainews.com.cn/video/jinzhou1/index.m3u8
+#EXTINF:-1 tvg-name="内蒙古新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",内蒙古新闻综合
+http://play1-qk.nmtv.cn/live/1769652054950003.m3u8
+#EXTINF:-1 tvg-name="内蒙古文体娱乐" tvg-logo="" group-title="地方频道" http-user-agent="",内蒙古文体娱乐
+http://play1-qk.nmtv.cn/live/1769652136365000.m3u8
+#EXTINF:-1 tvg-name="内蒙古经济生活" tvg-logo="" group-title="地方频道" http-user-agent="",内蒙古经济生活
+http://play1-qk.nmtv.cn/live/1769652200508020.m3u8
+#EXTINF:-1 tvg-name="呼和浩特新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",呼和浩特新闻综合
+http://play1-qk.nmtv.cn/live/1735545967595013.m3u8
+#EXTINF:-1 tvg-name="鄂尔多斯新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",鄂尔多斯新闻综合
+http://play1-qk.nmtv.cn/live/1735546299241021.m3u8
+#EXTINF:-1 tvg-name="兴安新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",兴安新闻综合
+http://play1-qk.nmtv.cn/live/1735546886977046.m3u8
+#EXTINF:-1 tvg-name="通辽新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",通辽新闻综合
+http://play1-qk.nmtv.cn/live/1735546745882037.m3u8
+#EXTINF:-1 tvg-name="呼伦贝尔新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",呼伦贝尔新闻综合
+http://play1-qk.nmtv.cn/live/1735546791130040.m3u8
+#EXTINF:-1 tvg-name="阿拉善新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",阿拉善新闻综合
+http://play1-qk.nmtv.cn/live/1735547046115053.m3u8
+#EXTINF:-1 tvg-name="乌海新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",乌海新闻综合
+http://live.wuhainews.org.cn/xwzh/sd/live.m3u8
+#EXTINF:-1 tvg-name="锡林郭勒盟一套" tvg-logo="" group-title="地方频道" http-user-agent="",锡林郭勒盟一套
+http://play1-qk.nmtv.cn/live/1735546994821050.m3u8
+#EXTINF:-1 tvg-name="宁夏公共" tvg-logo="" group-title="地方频道" http-user-agent="",宁夏公共
+https://hls.nxhhy.cn/live/nxgg1M.m3u8
+#EXTINF:-1 tvg-name="宁夏经济" tvg-logo="" group-title="地方频道" http-user-agent="",宁夏经济
+https://hls.nxhhy.cn/live/nxjj1M.m3u8
+#EXTINF:-1 tvg-name="宁夏少儿" tvg-logo="" group-title="地方频道" http-user-agent="",宁夏少儿
+https://hls.nxhhy.cn/live/nxse1M.m3u8
+#EXTINF:-1 tvg-name="西安新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",西安新闻综合
+https://xatv-yt.xiancity.cn/live/1/index.m3u8
+#EXTINF:-1 tvg-name="晋城新闻" tvg-logo="" group-title="地方频道" http-user-agent="",晋城新闻
+https://epg.pw/stream/b7f44c7cf0937773ca350ff513cb1bb9e8a89a1c39b4834fa72e6c41695ebcc5.m3u8
+#EXTINF:-1 tvg-name="吕梁公共频道" tvg-logo="" group-title="地方频道" http-user-agent="",吕梁公共频道
+https://live.llxw.cn:8088/rftlive/58f7e2682964437f96163ffc73f2d941/58f7e2682964437f96163ffc73f2d941.m3u8
+#EXTINF:-1 tvg-name="壶关电视台" tvg-logo="" group-title="地方频道" http-user-agent="",壶关电视台
+http://zmjp3jin.live.sxmty.com/live/hls/268fe96f955d496db37fb10bb887cda9/fc196029d289449ea524a94a95379a0d.m3u8
+#EXTINF:-1 tvg-name="平顺综合" tvg-logo="" group-title="地方频道" http-user-agent="",平顺综合
+http://player4.juyun.tv/tv/149466149.m3u8
+#EXTINF:-1 tvg-name="上党区电视台" tvg-logo="" group-title="地方频道" http-user-agent="",上党区电视台
+http://zhibo.czmarathon.net/cdd/TVLive.m3u8?auth_key=1724143889-0-0-929d4ecd8b7700822ec202b14ebc6c3c
+#EXTINF:-1 tvg-name="屯留综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",屯留综合频道
+https://f3jok3az.live.sxmty.com/live/hls/ebaa2bf2e7f94dc79d4e642ac76d2415/0d97361a940348729fbd0ee3f4eb9e47.m3u8
+#EXTINF:-1 tvg-name="古交综合" tvg-logo="" group-title="地方频道" http-user-agent="",古交综合
+http://pili-live-hls.189.i2863.com/i2863-189/live_189_170656.m3u8
+#EXTINF:-1 tvg-name="平鲁综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",平鲁综合频道
+http://player4.juyun.tv/tv/167019161.m3u8
+#EXTINF:-1 tvg-name="汾西综合" tvg-logo="" group-title="地方频道" http-user-agent="",汾西综合
+https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8
+https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd
+#EXTINF:-1 tvg-name="古县综合" tvg-logo="" group-title="地方频道" http-user-agent="",古县综合
+https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8
+https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
+#EXTINF:-1 tvg-name="万荣综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",万荣综合频道
+http://60.222.246.220:19433/hls1.m3u8
+#EXTINF:-1 tvg-name="闻喜综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",闻喜综合频道
+https://www.wxhcgbds.com:8081/channelTv/WXTV_1.flv
+https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
+#EXTINF:-1 tvg-name="垣曲综合频道" tvg-logo="" group-title="地方频道" http-user-agent="",垣曲综合频道
+https://media.yqrmt.com/hls/hd-live.m3u8
+#EXTINF:-1 tvg-name="宁武综合" tvg-logo="" group-title="地方频道" http-user-agent="",宁武综合
+https://fvsln5ps.live.sxmty.com/live/hls/7922d2cdc4734bb3921826418cfa992d/cd7756e2135a48758e73017d502d8ec1-1.m3u8
+https://fvsln5ps.live.sxmty.com/live/hls/7922d2cdc4734bb3921826418cfa992d/cd7756e2135a48758e73017d502d8ec1-1.m3u8?zshanxd
+#EXTINF:-1 tvg-name="布尔津汉语综合" tvg-logo="" group-title="地方频道" http-user-agent="",布尔津汉语综合
+https://st-video.xjmty.com/fs/livedit/6fc961a3e0f06313/c9338510613c6394.m3u8
+#EXTINF:-1 tvg-name="布尔津哈语综合" tvg-logo="" group-title="地方频道" http-user-agent="",布尔津哈语综合
+https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8
+#EXTINF:-1 tvg-name="兵团五师双河新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",兵团五师双河新闻综合
+https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8
+https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd
+#EXTINF:-1 tvg-name="兵团六师五家渠新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",兵团六师五家渠新闻综合
+https://liveout.btzx.com.cn/62ds9e/d9vi5g.m3u8
+#EXTINF:-1 tvg-name="兵团七师胡杨河新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",兵团七师胡杨河新闻综合
+https://liveout.btzx.com.cn/ybtkau/078syl.m3u8
+#EXTINF:-1 tvg-name="兵团八师石河子新闻综合" tvg-logo="" group-title="地方频道" http-user-agent="",兵团八师石河子新闻综合
+http://124.88.144.73:1935/live/xwzh/playlist.m3u8
+http://124.88.144.73:1935/live/xwzh/playlist.m3u8?zxinjd
+#EXTINF:-1 tvg-name="兵团九师白杨电视台" tvg-logo="" group-title="地方频道" http-user-agent="",兵团九师白杨电视台
+https://liveout.btzx.com.cn/3pyc0h/dbfvwu.m3u8
+#EXTINF:-1 tvg-name="兵团十三师新星综合" tvg-logo="" group-title="地方频道" http-user-agent="",兵团十三师新星综合
+http://test5.btzx.com.cn/live/13TV.stream/playlist.m3u8?zxinjd
+#EXTINF:-1 tvg-name="国产剧场1" tvg-logo="" group-title="电视频道" http-user-agent="",国产剧场1
+http://120.26.72.137/pub/douyu.m3u8?id=12434419&action=play
+#EXTINF:-1 tvg-name="国产剧场2" tvg-logo="" group-title="电视频道" http-user-agent="",国产剧场2
+http://120.26.72.137/pub/douyu.m3u8?id=7882691&action=play
+#EXTINF:-1 tvg-name="经典剧场" tvg-logo="" group-title="电视频道" http-user-agent="",经典剧场
+http://120.26.72.137/pub/douyu.m3u8?id=4549169&action=play
+#EXTINF:-1 tvg-name="神话剧场" tvg-logo="" group-title="电视频道" http-user-agent="",神话剧场
+http://120.26.72.137/pub/douyu.m3u8?id=8009547&action=play
+#EXTINF:-1 tvg-name="僵尸剧场" tvg-logo="" group-title="电视频道" http-user-agent="",僵尸剧场
+http://120.26.72.137/pub/douyu.m3u8?id=11849873&action=play
+#EXTINF:-1 tvg-name="电视剧1" tvg-logo="" group-title="电视频道" http-user-agent="",电视剧1
+http://120.26.72.137/pub/douyu.m3u8?id=8371123&action=play
+#EXTINF:-1 tvg-name="电视剧2" tvg-logo="" group-title="电视频道" http-user-agent="",电视剧2
+http://120.26.72.137/pub/douyu.m3u8?id=431460&action=play
+#EXTINF:-1 tvg-name="电视剧3" tvg-logo="" group-title="电视频道" http-user-agent="",电视剧3
+http://120.26.72.137/pub/douyu.m3u8?id=434971&action=play
+#EXTINF:-1 tvg-name="电视剧4" tvg-logo="" group-title="电视频道" http-user-agent="",电视剧4
+http://120.26.72.137/pub/douyu.m3u8?id=6906628&action=play
+#EXTINF:-1 tvg-name="电视剧5" tvg-logo="" group-title="电视频道" http-user-agent="",电视剧5
+http://120.26.72.137/pub/douyu.m3u8?id=747764&action=play
+#EXTINF:-1 tvg-name="电视剧6" tvg-logo="" group-title="电视频道" http-user-agent="",电视剧6
+http://120.26.72.137/pub/douyu.m3u8?id=74374&action=play
+#EXTINF:-1 tvg-name="电视剧7" tvg-logo="" group-title="电视频道" http-user-agent="",电视剧7
+http://120.26.72.137/pub/douyu.m3u8?id=12437542&action=play
+#EXTINF:-1 tvg-name="喜剧剧场" tvg-logo="" group-title="电视频道" http-user-agent="",喜剧剧场
+http://120.26.72.137/pub/douyu.m3u8?id=11851549&action=play
+#EXTINF:-1 tvg-name="三国演义" tvg-logo="" group-title="电视频道" http-user-agent="",三国演义
+http://120.26.72.137/pub/douyu.m3u8?id=12463728&action=play
+#EXTINF:-1 tvg-name="【经典剧场】经典武侠 动作 老剧你懂的" tvg-logo="" group-title="电视频道" http-user-agent="",【经典剧场】经典武侠 动作 老剧你懂的
+http://120.26.72.137/pub/douyu.m3u8?id=4246519&action=play
+#EXTINF:-1 tvg-name="【超清1】经典港剧天地" tvg-logo="" group-title="电视频道" http-user-agent="",【超清1】经典港剧天地
+http://120.26.72.137/pub/douyu.m3u8?id=4290711&action=play
+#EXTINF:-1 tvg-name="【顺才少爷】国语经典" tvg-logo="" group-title="电视频道" http-user-agent="",【顺才少爷】国语经典
+http://120.26.72.137/pub/douyu.m3u8?id=10084875&action=play
+#EXTINF:-1 tvg-name="【超清3】人气港剧天地" tvg-logo="" group-title="电视频道" http-user-agent="",【超清3】人气港剧天地
+http://120.26.72.137/pub/douyu.m3u8?id=5261342&action=play
+#EXTINF:-1 tvg-name="【超清2】热门港剧天地" tvg-logo="" group-title="电视频道" http-user-agent="",【超清2】热门港剧天地
+http://120.26.72.137/pub/douyu.m3u8?id=5522351&action=play
+#EXTINF:-1 tvg-name="(三国）桃源结义" tvg-logo="" group-title="电视频道" http-user-agent="",(三国）桃源结义
+http://120.26.72.137/pub/douyu.m3u8?id=12180551&action=play
+#EXTINF:-1 tvg-name="【米尼影院】经典电视剧" tvg-logo="" group-title="电视频道" http-user-agent="",【米尼影院】经典电视剧
+http://120.26.72.137/pub/douyu.m3u8?id=7642724&action=play
+#EXTINF:-1 tvg-name="经典神剧！！" tvg-logo="" group-title="电视频道" http-user-agent="",经典神剧！！
+http://120.26.72.137/pub/douyu.m3u8?id=508118&action=play
+#EXTINF:-1 tvg-name="一起陪伴我们成长的神剧" tvg-logo="" group-title="电视频道" http-user-agent="",一起陪伴我们成长的神剧
+http://120.26.72.137/pub/douyu.m3u8?id=1006179&action=play
+#EXTINF:-1 tvg-name="大星与海绵方块" tvg-logo="" group-title="电视频道" http-user-agent="",大星与海绵方块
+http://120.26.72.137/pub/douyu.m3u8?id=3949681&action=play
+#EXTINF:-1 tvg-name="❤️新三国老三国❤️鼎之轻重，何以问呼？" tvg-logo="" group-title="电视频道" http-user-agent="",❤️新三国老三国❤️鼎之轻重，何以问呼？
+http://120.26.72.137/pub/douyu.m3u8?id=12253936&action=play
+#EXTINF:-1 tvg-name="《武侠剧》" tvg-logo="" group-title="电视频道" http-user-agent="",《武侠剧》
+http://120.26.72.137/pub/douyu.m3u8?id=7655471&action=play
+#EXTINF:-1 tvg-name="【港剧/动作】武侠 经典 古装" tvg-logo="" group-title="电视频道" http-user-agent="",【港剧/动作】武侠 经典 古装
+http://120.26.72.137/pub/douyu.m3u8?id=2793084&action=play
+#EXTINF:-1 tvg-name="❤️下饭神剧❤️" tvg-logo="" group-title="电视频道" http-user-agent="",❤️下饭神剧❤️
+http://120.26.72.137/pub/douyu.m3u8?id=3700024&action=play
+#EXTINF:-1 tvg-name="顺风为主 其他情喜影剧集锦为辅 随机连播" tvg-logo="" group-title="电视频道" http-user-agent="",顺风为主 其他情喜影剧集锦为辅 随机连播
+http://120.26.72.137/pub/douyu.m3u8?id=6369954&action=play
+#EXTINF:-1 tvg-name="【清汤寡水经典剧】" tvg-logo="" group-title="电视频道" http-user-agent="",【清汤寡水经典剧】
+http://120.26.72.137/pub/douyu.m3u8?id=12131666&action=play
+#EXTINF:-1 tvg-name="美剧解说精彩不断" tvg-logo="" group-title="电视频道" http-user-agent="",美剧解说精彩不断
+http://120.26.72.137/pub/douyu.m3u8?id=9643264&action=play
+#EXTINF:-1 tvg-name="【1900影剧室】精讲剧场" tvg-logo="" group-title="电视频道" http-user-agent="",【1900影剧室】精讲剧场
+http://120.26.72.137/pub/douyu.m3u8?id=7796193&action=play
+#EXTINF:-1 tvg-name="解说：高能国产悬疑推理剧集" tvg-logo="" group-title="电视频道" http-user-agent="",解说：高能国产悬疑推理剧集
+http://120.26.72.137/pub/douyu.m3u8?id=8741860&action=play
+#EXTINF:-1 tvg-name="经典美剧解说，悬疑科幻惊悚" tvg-logo="" group-title="电视频道" http-user-agent="",经典美剧解说，悬疑科幻惊悚
+http://120.26.72.137/pub/douyu.m3u8?id=9123570&action=play
+#EXTINF:-1 tvg-name="【红雷】经典电视剧精讲" tvg-logo="" group-title="电视频道" http-user-agent="",【红雷】经典电视剧精讲
+http://120.26.72.137/pub/douyu.m3u8?id=9650131&action=play
+#EXTINF:-1 tvg-name="【雍正、杨贵妃】剧集精讲" tvg-logo="" group-title="电视频道" http-user-agent="",【雍正、杨贵妃】剧集精讲
+http://120.26.72.137/pub/douyu.m3u8?id=9660127&action=play
+#EXTINF:-1 tvg-name="【史君观影】国产刑侦电视剧太精彩了" tvg-logo="" group-title="电视频道" http-user-agent="",【史君观影】国产刑侦电视剧太精彩了
+http://120.26.72.137/pub/douyu.m3u8?id=9644669&action=play
+#EXTINF:-1 tvg-name="欢乐时光经典剧场" tvg-logo="" group-title="电视频道" http-user-agent="",欢乐时光经典剧场
+http://120.26.72.137/pub/douyu.m3u8?id=755851&action=play
+#EXTINF:-1 tvg-name="爆笑神剧陪你下饭！24小时不间断轮播" tvg-logo="" group-title="电视频道" http-user-agent="",爆笑神剧陪你下饭！24小时不间断轮播
+http://120.26.72.137/pub/douyu.m3u8?id=9339300&action=play
+#EXTINF:-1 tvg-name="❤️经典电影电视剧港剧速看❤️" tvg-logo="" group-title="电视频道" http-user-agent="",❤️经典电影电视剧港剧速看❤️
+http://120.26.72.137/pub/douyu.m3u8?id=499239&action=play
+#EXTINF:-1 tvg-name="【大蓝雀】最新神剧爆笑解说" tvg-logo="" group-title="电视频道" http-user-agent="",【大蓝雀】最新神剧爆笑解说
+http://120.26.72.137/pub/douyu.m3u8?id=8656759&action=play
+#EXTINF:-1 tvg-name="热门电视剧/综艺的疯狂吐槽" tvg-logo="" group-title="电视频道" http-user-agent="",热门电视剧/综艺的疯狂吐槽
+http://120.26.72.137/pub/douyu.m3u8?id=9663084&action=play
+#EXTINF:-1 tvg-name="【老剧新赏/影视】第一人称视角解说" tvg-logo="" group-title="电视频道" http-user-agent="",【老剧新赏/影视】第一人称视角解说
+http://120.26.72.137/pub/douyu.m3u8?id=9663665&action=play
+#EXTINF:-1 tvg-name="开心逛剧场" tvg-logo="" group-title="电视频道" http-user-agent="",开心逛剧场
+http://120.26.72.137/pub/douyu.m3u8?id=10329310&action=play
+#EXTINF:-1 tvg-name="【牛叔】N分钟带你看完大片" tvg-logo="" group-title="电影频道" http-user-agent="",【牛叔】N分钟带你看完大片
+http://120.26.72.137/pub/douyu.m3u8?id=2758565&action=play
+#EXTINF:-1 tvg-name="【片片】片荒的时候看片片" tvg-logo="" group-title="电影频道" http-user-agent="",【片片】片荒的时候看片片
+http://120.26.72.137/pub/douyu.m3u8?id=4258555&action=play
+#EXTINF:-1 tvg-name="【科幻Fans】精彩科幻影视，解说连连看" tvg-logo="" group-title="电影频道" http-user-agent="",【科幻Fans】精彩科幻影视，解说连连看
+http://120.26.72.137/pub/douyu.m3u8?id=3508304&action=play
+#EXTINF:-1 tvg-name="[弟邊爐][粤语][西片]钟意嚼完唔松" tvg-logo="" group-title="电影频道" http-user-agent="",[弟邊爐][粤语][西片]钟意嚼完唔松
+http://120.26.72.137/pub/douyu.m3u8?id=8912325&action=play
+#EXTINF:-1 tvg-name="【粤语电影】吴孟达 达叔 周星驰 经典" tvg-logo="" group-title="电影频道" http-user-agent="",【粤语电影】吴孟达 达叔 周星驰 经典
+http://120.26.72.137/pub/douyu.m3u8?id=1226741&action=play
+#EXTINF:-1 tvg-name="【刘老师】每天爆笑解说不断" tvg-logo="" group-title="电影频道" http-user-agent="",【刘老师】每天爆笑解说不断
+http://120.26.72.137/pub/douyu.m3u8?id=8317926&action=play
+#EXTINF:-1 tvg-name="电影最TOP" tvg-logo="" group-title="电影频道" http-user-agent="",电影最TOP
+http://120.26.72.137/pub/douyu.m3u8?id=2164691&action=play
+#EXTINF:-1 tvg-name="已更新！星君带你看大片" tvg-logo="" group-title="电影频道" http-user-agent="",已更新！星君带你看大片
+http://120.26.72.137/pub/douyu.m3u8?id=8014467&action=play
+#EXTINF:-1 tvg-name="周扒片深度解说" tvg-logo="" group-title="电影频道" http-user-agent="",周扒片深度解说
+http://120.26.72.137/pub/douyu.m3u8?id=6434857&action=play
+#EXTINF:-1 tvg-name="迷小雅最新爽剧解说" tvg-logo="" group-title="电影频道" http-user-agent="",迷小雅最新爽剧解说
+http://120.26.72.137/pub/douyu.m3u8?id=9639225&action=play
+#EXTINF:-1 tvg-name="【特辑电影】有骨气酒楼营业中" tvg-logo="" group-title="电影频道" http-user-agent="",【特辑电影】有骨气酒楼营业中
+http://120.26.72.137/pub/douyu.m3u8?id=3637778&action=play
+#EXTINF:-1 tvg-name="史剧解说洪武年间大案" tvg-logo="" group-title="电影频道" http-user-agent="",史剧解说洪武年间大案
+http://120.26.72.137/pub/douyu.m3u8?id=297689&action=play
+#EXTINF:-1 tvg-name="【百晓生】经典武侠解说" tvg-logo="" group-title="电影频道" http-user-agent="",【百晓生】经典武侠解说
+http://120.26.72.137/pub/douyu.m3u8?id=9649681&action=play
+#EXTINF:-1 tvg-name="【科幻片】最专业的科幻片解说" tvg-logo="" group-title="电影频道" http-user-agent="",【科幻片】最专业的科幻片解说
+http://120.26.72.137/pub/douyu.m3u8?id=9338839&action=play
+#EXTINF:-1 tvg-name="【洗碗君】 解说 爷青回！" tvg-logo="" group-title="电影频道" http-user-agent="",【洗碗君】 解说 爷青回！
+http://120.26.72.137/pub/douyu.m3u8?id=9446706&action=play
+#EXTINF:-1 tvg-name="1000部悬疑电影" tvg-logo="" group-title="电影频道" http-user-agent="",1000部悬疑电影
+http://120.26.72.137/pub/douyu.m3u8?id=9601429&action=play
+#EXTINF:-1 tvg-name="【恐怖片】专注恐怖片赏析与原创解说！！！" tvg-logo="" group-title="电影频道" http-user-agent="",【恐怖片】专注恐怖片赏析与原创解说！！！
+http://120.26.72.137/pub/douyu.m3u8?id=9280384&action=play
+#EXTINF:-1 tvg-name="悬疑烧脑影视大合集！" tvg-logo="" group-title="电影频道" http-user-agent="",悬疑烧脑影视大合集！
+http://120.26.72.137/pub/douyu.m3u8?id=5354713&action=play
+#EXTINF:-1 tvg-name="刘哔讲电影，东北话解说嘎嘎强" tvg-logo="" group-title="电影频道" http-user-agent="",刘哔讲电影，东北话解说嘎嘎强
+http://120.26.72.137/pub/douyu.m3u8?id=2632223&action=play
+#EXTINF:-1 tvg-name="一个只讲恐怖电影的电影解说" tvg-logo="" group-title="电影频道" http-user-agent="",一个只讲恐怖电影的电影解说
+http://120.26.72.137/pub/douyu.m3u8?id=8415464&action=play
+#EXTINF:-1 tvg-name="【一目十影】温情解说经典电影" tvg-logo="" group-title="电影频道" http-user-agent="",【一目十影】温情解说经典电影
+http://120.26.72.137/pub/douyu.m3u8?id=3643605&action=play
+#EXTINF:-1 tvg-name="【速看】爆笑解说，欢乐百分百！" tvg-logo="" group-title="电影频道" http-user-agent="",【速看】爆笑解说，欢乐百分百！
+http://120.26.72.137/pub/douyu.m3u8?id=2660125&action=play
+#EXTINF:-1 tvg-name="燃爆全网的动作大片都在这里！！！！！！！" tvg-logo="" group-title="电影频道" http-user-agent="",燃爆全网的动作大片都在这里！！！！！！！
+http://120.26.72.137/pub/douyu.m3u8?id=9614847&action=play
+#EXTINF:-1 tvg-name="【电影天堂】优秀电影展播" tvg-logo="" group-title="电影频道" http-user-agent="",【电影天堂】优秀电影展播
+http://120.26.72.137/pub/douyu.m3u8?id=3811092&action=play
+#EXTINF:-1 tvg-name="林正英混剪 各类电影剪辑混剪盘点系列" tvg-logo="" group-title="电影频道" http-user-agent="",林正英混剪 各类电影剪辑混剪盘点系列
+http://120.26.72.137/pub/douyu.m3u8?id=9607934&action=play
+#EXTINF:-1 tvg-name="荒野求生纪录片小天地" tvg-logo="" group-title="电影频道" http-user-agent="",荒野求生纪录片小天地
+http://120.26.72.137/pub/douyu.m3u8?id=9661369&action=play
+#EXTINF:-1 tvg-name="【老王】经典电影看不停" tvg-logo="" group-title="电影频道" http-user-agent="",【老王】经典电影看不停
+http://120.26.72.137/pub/douyu.m3u8?id=9687733&action=play
+#EXTINF:-1 tvg-name="【影视/动作】那些操作猛如虎的精彩瞬间" tvg-logo="" group-title="电影频道" http-user-agent="",【影视/动作】那些操作猛如虎的精彩瞬间
+http://120.26.72.137/pub/douyu.m3u8?id=9627172&action=play
+#EXTINF:-1 tvg-name="【正在解说光头琦玉】饭点陪聊" tvg-logo="" group-title="电影频道" http-user-agent="",【正在解说光头琦玉】饭点陪聊
+http://120.26.72.137/pub/douyu.m3u8?id=9527700&action=play
+#EXTINF:-1 tvg-name="【谁语Whospeak】精彩电影解说" tvg-logo="" group-title="电影频道" http-user-agent="",【谁语Whospeak】精彩电影解说
+http://120.26.72.137/pub/douyu.m3u8?id=8705754&action=play
+#EXTINF:-1 tvg-name="【奥雷】带你看遍奇葩老电影" tvg-logo="" group-title="电影频道" http-user-agent="",【奥雷】带你看遍奇葩老电影
+http://120.26.72.137/pub/douyu.m3u8?id=1224356&action=play
+#EXTINF:-1 tvg-name="贰哥带你看电影" tvg-logo="" group-title="电影频道" http-user-agent="",贰哥带你看电影
+http://120.26.72.137/pub/douyu.m3u8?id=9338867&action=play
+#EXTINF:-1 tvg-name="小姐姐解说大马猴电影" tvg-logo="" group-title="电影频道" http-user-agent="",小姐姐解说大马猴电影
+http://120.26.72.137/pub/douyu.m3u8?id=8851063&action=play
+#EXTINF:-1 tvg-name="神羊说电影＋一起看电影" tvg-logo="" group-title="电影频道" http-user-agent="",神羊说电影＋一起看电影
+http://120.26.72.137/pub/douyu.m3u8?id=9443552&action=play
+#EXTINF:-1 tvg-name="【松轩】速看大片，体味人生" tvg-logo="" group-title="电影频道" http-user-agent="",【松轩】速看大片，体味人生
+http://120.26.72.137/pub/douyu.m3u8?id=1524969&action=play
+#EXTINF:-1 tvg-name="【快看张不止】带你看香港经典电影" tvg-logo="" group-title="电影频道" http-user-agent="",【快看张不止】带你看香港经典电影
+http://120.26.72.137/pub/douyu.m3u8?id=8413226&action=play
+#EXTINF:-1 tvg-name="【火龙果讲电影】超爽的电影解说" tvg-logo="" group-title="电影频道" http-user-agent="",【火龙果讲电影】超爽的电影解说
+http://120.26.72.137/pub/douyu.m3u8?id=2039501&action=play
+#EXTINF:-1 tvg-name="【大坑】悬疑推理视频解说" tvg-logo="" group-title="电影频道" http-user-agent="",【大坑】悬疑推理视频解说
+http://120.26.72.137/pub/douyu.m3u8?id=9440339&action=play
+#EXTINF:-1 tvg-name="【科幻】九叔带你看大片！" tvg-logo="" group-title="电影频道" http-user-agent="",【科幻】九叔带你看大片！
+http://120.26.72.137/pub/douyu.m3u8?id=9348282&action=play
+#EXTINF:-1 tvg-name="老刘带你看大片" tvg-logo="" group-title="电影频道" http-user-agent="",老刘带你看大片
+http://120.26.72.137/pub/douyu.m3u8?id=3985805&action=play
+#EXTINF:-1 tvg-name="快乐男孩解说经典" tvg-logo="" group-title="电影频道" http-user-agent="",快乐男孩解说经典
+http://120.26.72.137/pub/douyu.m3u8?id=8795274&action=play
+#EXTINF:-1 tvg-name="【独立鱼】鱼叔荐好片 爱看你就来" tvg-logo="" group-title="电影频道" http-user-agent="",【独立鱼】鱼叔荐好片 爱看你就来
+http://120.26.72.137/pub/douyu.m3u8?id=2413555&action=play
+#EXTINF:-1 tvg-name="【崽崽】创意电影脑洞大开" tvg-logo="" group-title="电影频道" http-user-agent="",【崽崽】创意电影脑洞大开
+http://120.26.72.137/pub/douyu.m3u8?id=8325511&action=play
+#EXTINF:-1 tvg-name="用细致的角度观察电影" tvg-logo="" group-title="电影频道" http-user-agent="",用细致的角度观察电影
+http://120.26.72.137/pub/douyu.m3u8?id=3715426&action=play
+#EXTINF:-1 tvg-name="看遍世界各地的纪录片" tvg-logo="" group-title="电影频道" http-user-agent="",看遍世界各地的纪录片
+http://120.26.72.137/pub/douyu.m3u8?id=8834003&action=play
+#EXTINF:-1 tvg-name="经典老电影，那种非常经典的" tvg-logo="" group-title="电影频道" http-user-agent="",经典老电影，那种非常经典的
+http://120.26.72.137/pub/douyu.m3u8?id=10411518&action=play
+#EXTINF:-1 tvg-name="爱电影更爱你！" tvg-logo="" group-title="电影频道" http-user-agent="",爱电影更爱你！
+http://120.26.72.137/pub/douyu.m3u8?id=549693&action=play
+#EXTINF:-1 tvg-name="【午夜消暑】伊藤润二恐怖漫画血亏解说专场" tvg-logo="" group-title="电影频道" http-user-agent="",【午夜消暑】伊藤润二恐怖漫画血亏解说专场
+http://120.26.72.137/pub/douyu.m3u8?id=8936207&action=play
+#EXTINF:-1 tvg-name="【恐怖电影】 林正英 僵尸 鬼片 经典" tvg-logo="" group-title="电影频道" http-user-agent="",【恐怖电影】 林正英 僵尸 鬼片 经典
+http://120.26.72.137/pub/douyu.m3u8?id=9275635&action=play
+#EXTINF:-1 tvg-name="【经典悬疑烧脑剧解说】你值得拥有" tvg-logo="" group-title="电影频道" http-user-agent="",【经典悬疑烧脑剧解说】你值得拥有
+http://120.26.72.137/pub/douyu.m3u8?id=8790357&action=play
+#EXTINF:-1 tvg-name="鹏友说电影、一起看电影" tvg-logo="" group-title="电影频道" http-user-agent="",鹏友说电影、一起看电影
+http://120.26.72.137/pub/douyu.m3u8?id=9445244&action=play
+#EXTINF:-1 tvg-name="【熊猫电影】超详细的电影解说" tvg-logo="" group-title="电影频道" http-user-agent="",【熊猫电影】超详细的电影解说
+http://120.26.72.137/pub/douyu.m3u8?id=3506483&action=play
+#EXTINF:-1 tvg-name="正在解说【犯罪心理】，值得研究" tvg-logo="" group-title="电影频道" http-user-agent="",正在解说【犯罪心理】，值得研究
+http://120.26.72.137/pub/douyu.m3u8?id=8851140&action=play
+#EXTINF:-1 tvg-name="剪辑让电影变得更有趣！" tvg-logo="" group-title="电影频道" http-user-agent="",剪辑让电影变得更有趣！
+http://120.26.72.137/pub/douyu.m3u8?id=8443438&action=play
+#EXTINF:-1 tvg-name="【速看】超精彩的电影解说，等你来看！" tvg-logo="" group-title="电影频道" http-user-agent="",【速看】超精彩的电影解说，等你来看！
+http://120.26.72.137/pub/douyu.m3u8?id=8808506&action=play
+#EXTINF:-1 tvg-name="【电影黑匣子】用心去解读每一部电影" tvg-logo="" group-title="电影频道" http-user-agent="",【电影黑匣子】用心去解读每一部电影
+http://120.26.72.137/pub/douyu.m3u8?id=8706652&action=play
+#EXTINF:-1 tvg-name="女汉子还是女神，看看她讲的电影就知道了" tvg-logo="" group-title="电影频道" http-user-agent="",女汉子还是女神，看看她讲的电影就知道了
+http://120.26.72.137/pub/douyu.m3u8?id=9395966&action=play
+#EXTINF:-1 tvg-name="【粤语】看的不是电影【是回忆】求关注" tvg-logo="" group-title="电影频道" http-user-agent="",【粤语】看的不是电影【是回忆】求关注
+http://120.26.72.137/pub/douyu.m3u8?id=7919720&action=play
+#EXTINF:-1 tvg-name="长片短解，精彩的电影都有" tvg-logo="" group-title="电影频道" http-user-agent="",长片短解，精彩的电影都有
+http://120.26.72.137/pub/douyu.m3u8?id=9410946&action=play
+#EXTINF:-1 tvg-name="科幻战舰，为你带来好看的科幻片" tvg-logo="" group-title="电影频道" http-user-agent="",科幻战舰，为你带来好看的科幻片
+http://120.26.72.137/pub/douyu.m3u8?id=8772060&action=play
+#EXTINF:-1 tvg-name="【安小闫说电影】每日电影解说更新" tvg-logo="" group-title="电影频道" http-user-agent="",【安小闫说电影】每日电影解说更新
+http://120.26.72.137/pub/douyu.m3u8?id=1842621&action=play
+#EXTINF:-1 tvg-name="探案解说中" tvg-logo="" group-title="电影频道" http-user-agent="",探案解说中
+http://120.26.72.137/pub/douyu.m3u8?id=9065302&action=play
+#EXTINF:-1 tvg-name="带你看没时间看的经典电影" tvg-logo="" group-title="电影频道" http-user-agent="",带你看没时间看的经典电影
+http://120.26.72.137/pub/douyu.m3u8?id=9375743&action=play
+#EXTINF:-1 tvg-name="【阿木】解读高分经典电影" tvg-logo="" group-title="电影频道" http-user-agent="",【阿木】解读高分经典电影
+http://120.26.72.137/pub/douyu.m3u8?id=532050&action=play
+#EXTINF:-1 tvg-name="童乐说电影" tvg-logo="" group-title="电影频道" http-user-agent="",童乐说电影
+http://120.26.72.137/pub/douyu.m3u8?id=9660704&action=play
+#EXTINF:-1 tvg-name="小丽说电影每日更新" tvg-logo="" group-title="电影频道" http-user-agent="",小丽说电影每日更新
+http://120.26.72.137/pub/douyu.m3u8?id=9368016&action=play
+#EXTINF:-1 tvg-name="【喜人电影】讲解最新海外高分大片" tvg-logo="" group-title="电影频道" http-user-agent="",【喜人电影】讲解最新海外高分大片
+http://120.26.72.137/pub/douyu.m3u8?id=10348735&action=play
+#EXTINF:-1 tvg-name="老王的夜电影院" tvg-logo="" group-title="电影频道" http-user-agent="",老王的夜电影院
+http://120.26.72.137/pub/douyu.m3u8?id=3498219&action=play
+#EXTINF:-1 tvg-name="带您进入总之的电影世界" tvg-logo="" group-title="电影频道" http-user-agent="",带您进入总之的电影世界
+http://120.26.72.137/pub/douyu.m3u8?id=8978669&action=play
+#EXTINF:-1 tvg-name="看一部电影 体百味人生" tvg-logo="" group-title="电影频道" http-user-agent="",看一部电影 体百味人生
+http://120.26.72.137/pub/douyu.m3u8?id=8774345&action=play
+#EXTINF:-1 tvg-name="最好看的影视片段" tvg-logo="" group-title="电影频道" http-user-agent="",最好看的影视片段
+http://120.26.72.137/pub/douyu.m3u8?id=7212528&action=play
+#EXTINF:-1 tvg-name="指缝君看大片" tvg-logo="" group-title="电影频道" http-user-agent="",指缝君看大片
+http://120.26.72.137/pub/douyu.m3u8?id=9647834&action=play
+#EXTINF:-1 tvg-name="恐怖片解说，想来点刺激的" tvg-logo="" group-title="电影频道" http-user-agent="",恐怖片解说，想来点刺激的
+http://120.26.72.137/pub/douyu.m3u8?id=9447668&action=play
+#EXTINF:-1 tvg-name="【看电影了没】深度讲解电影" tvg-logo="" group-title="电影频道" http-user-agent="",【看电影了没】深度讲解电影
+http://120.26.72.137/pub/douyu.m3u8?id=9562616&action=play
+#EXTINF:-1 tvg-name="带您进入腹黑电影的电影世界" tvg-logo="" group-title="电影频道" http-user-agent="",带您进入腹黑电影的电影世界
+http://120.26.72.137/pub/douyu.m3u8?id=8867878&action=play
+#EXTINF:-1 tvg-name="【麦绿素】几分钟带你完整看电影（尽量）" tvg-logo="" group-title="电影频道" http-user-agent="",【麦绿素】几分钟带你完整看电影（尽量）
+http://120.26.72.137/pub/douyu.m3u8?id=9336437&action=play
+#EXTINF:-1 tvg-name="郭云神奇的神奇解说" tvg-logo="" group-title="电影频道" http-user-agent="",郭云神奇的神奇解说
+http://120.26.72.137/pub/douyu.m3u8?id=8694831&action=play
+#EXTINF:-1 tvg-name="已更新：宇哥带你几分钟看完一部好电影" tvg-logo="" group-title="电影频道" http-user-agent="",已更新：宇哥带你几分钟看完一部好电影
+http://120.26.72.137/pub/douyu.m3u8?id=2104744&action=play
+#EXTINF:-1 tvg-name="【鸡哥】一部电影就是一个人生" tvg-logo="" group-title="电影频道" http-user-agent="",【鸡哥】一部电影就是一个人生
+http://120.26.72.137/pub/douyu.m3u8?id=5067952&action=play
+#EXTINF:-1 tvg-name="带您走进博然的电影世界" tvg-logo="" group-title="电影频道" http-user-agent="",带您走进博然的电影世界
+http://120.26.72.137/pub/douyu.m3u8?id=9561992&action=play
+#EXTINF:-1 tvg-name="奇葩电影一次看个够" tvg-logo="" group-title="电影频道" http-user-agent="",奇葩电影一次看个够
+http://120.26.72.137/pub/douyu.m3u8?id=3508538&action=play
+#EXTINF:-1 tvg-name="【一拳超人】高燃解说！！！" tvg-logo="" group-title="电影频道" http-user-agent="",【一拳超人】高燃解说！！！
+http://120.26.72.137/pub/douyu.m3u8?id=9568700&action=play
+#EXTINF:-1 tvg-name="杰森、人皮脸，各种杀人魔解说，你敢看吗？" tvg-logo="" group-title="电影频道" http-user-agent="",杰森、人皮脸，各种杀人魔解说，你敢看吗？
+http://120.26.72.137/pub/douyu.m3u8?id=9314689&action=play
+#EXTINF:-1 tvg-name="【电影漩涡】好电影让你感同身受" tvg-logo="" group-title="电影频道" http-user-agent="",【电影漩涡】好电影让你感同身受
+http://120.26.72.137/pub/douyu.m3u8?id=8706350&action=play
+#EXTINF:-1 tvg-name="【冬粮】解析电影 品评人生" tvg-logo="" group-title="电影频道" http-user-agent="",【冬粮】解析电影 品评人生
+http://120.26.72.137/pub/douyu.m3u8?id=5192695&action=play
+#EXTINF:-1 tvg-name="斗鱼最温情电影解说" tvg-logo="" group-title="电影频道" http-user-agent="",斗鱼最温情电影解说
+http://120.26.72.137/pub/douyu.m3u8?id=8799435&action=play
+#EXTINF:-1 tvg-name="驴哥解说最奇葩的电影" tvg-logo="" group-title="电影频道" http-user-agent="",驴哥解说最奇葩的电影
+http://120.26.72.137/pub/douyu.m3u8?id=5376478&action=play
+#EXTINF:-1 tvg-name="【小侠】带你看电影" tvg-logo="" group-title="电影频道" http-user-agent="",【小侠】带你看电影
+http://120.26.72.137/pub/douyu.m3u8?id=9734042&action=play
+#EXTINF:-1 tvg-name="【恶搞】一样的电影，不一样的feel" tvg-logo="" group-title="电影频道" http-user-agent="",【恶搞】一样的电影，不一样的feel
+http://120.26.72.137/pub/douyu.m3u8?id=2519745&action=play
+#EXTINF:-1 tvg-name="来看一只熊熊解说电影" tvg-logo="" group-title="电影频道" http-user-agent="",来看一只熊熊解说电影
+http://120.26.72.137/pub/douyu.m3u8?id=9386057&action=play
+#EXTINF:-1 tvg-name="一只喵讲电影会是什么样？" tvg-logo="" group-title="电影频道" http-user-agent="",一只喵讲电影会是什么样？
+http://120.26.72.137/pub/douyu.m3u8?id=9312432&action=play
+#EXTINF:-1 tvg-name="影视绝美混剪轮播" tvg-logo="" group-title="电影频道" http-user-agent="",影视绝美混剪轮播
+http://120.26.72.137/pub/douyu.m3u8?id=9662856&action=play
+#EXTINF:-1 tvg-name="小姐姐小乔讲电影" tvg-logo="" group-title="电影频道" http-user-agent="",小姐姐小乔讲电影
+http://120.26.72.137/pub/douyu.m3u8?id=8413908&action=play
+#EXTINF:-1 tvg-name="【二哈】几分钟看完各种恐怖大片" tvg-logo="" group-title="电影频道" http-user-agent="",【二哈】几分钟看完各种恐怖大片
+http://120.26.72.137/pub/douyu.m3u8?id=8778280&action=play
+#EXTINF:-1 tvg-name="最新奇幻电影解说-宇宙无敌韩三金" tvg-logo="" group-title="电影频道" http-user-agent="",最新奇幻电影解说-宇宙无敌韩三金
+http://120.26.72.137/pub/douyu.m3u8?id=3194372&action=play
+#EXTINF:-1 tvg-name="大壮撞电影" tvg-logo="" group-title="电影频道" http-user-agent="",大壮撞电影
+http://120.26.72.137/pub/douyu.m3u8?id=9437349&action=play
+#EXTINF:-1 tvg-name="【叶尘】N分钟带你看完大片" tvg-logo="" group-title="电影频道" http-user-agent="",【叶尘】N分钟带你看完大片
+http://120.26.72.137/pub/douyu.m3u8?id=9252442&action=play
+#EXTINF:-1 tvg-name="恐怖电影，北大落说大片" tvg-logo="" group-title="电影频道" http-user-agent="",恐怖电影，北大落说大片
+http://120.26.72.137/pub/douyu.m3u8?id=8828811&action=play
+#EXTINF:-1 tvg-name="珞珞说电影" tvg-logo="" group-title="电影频道" http-user-agent="",珞珞说电影
+http://120.26.72.137/pub/douyu.m3u8?id=3718888&action=play
+#EXTINF:-1 tvg-name="带您进入新视角解说的电影世界" tvg-logo="" group-title="电影频道" http-user-agent="",带您进入新视角解说的电影世界
+http://120.26.72.137/pub/douyu.m3u8?id=8813254&action=play
+#EXTINF:-1 tvg-name="来看声音比电影好听的粽子" tvg-logo="" group-title="电影频道" http-user-agent="",来看声音比电影好听的粽子
+http://120.26.72.137/pub/douyu.m3u8?id=8867276&action=play
+#EXTINF:-1 tvg-name="辉夜大小姐想让你看漫画解说~" tvg-logo="" group-title="电影频道" http-user-agent="",辉夜大小姐想让你看漫画解说~
+http://120.26.72.137/pub/douyu.m3u8?id=9039399&action=play
+#EXTINF:-1 tvg-name="带您进入威生天霖的电影世界" tvg-logo="" group-title="电影频道" http-user-agent="",带您进入威生天霖的电影世界
+http://120.26.72.137/pub/douyu.m3u8?id=9393403&action=play
+#EXTINF:-1 tvg-name="速看丽姐说电影" tvg-logo="" group-title="电影频道" http-user-agent="",速看丽姐说电影
+http://120.26.72.137/pub/douyu.m3u8?id=9437283&action=play
+#EXTINF:-1 tvg-name="精彩电影，看就完事了" tvg-logo="" group-title="电影频道" http-user-agent="",精彩电影，看就完事了
+http://120.26.72.137/pub/douyu.m3u8?id=9486015&action=play
+#EXTINF:-1 tvg-name="带您走进周墨的电影世界" tvg-logo="" group-title="电影频道" http-user-agent="",带您走进周墨的电影世界
+http://120.26.72.137/pub/douyu.m3u8?id=9505584&action=play
+#EXTINF:-1 tvg-name="【柚子树】悬疑电影大观园" tvg-logo="" group-title="电影频道" http-user-agent="",【柚子树】悬疑电影大观园
+http://120.26.72.137/pub/douyu.m3u8?id=9606419&action=play
+#EXTINF:-1 tvg-name="冷冷冷！没有比这里更冷门的电影解说了" tvg-logo="" group-title="电影频道" http-user-agent="",冷冷冷！没有比这里更冷门的电影解说了
+http://120.26.72.137/pub/douyu.m3u8?id=9666219&action=play
+#EXTINF:-1 tvg-name="咕噜带您看大片" tvg-logo="" group-title="电影频道" http-user-agent="",咕噜带您看大片
+http://120.26.72.137/pub/douyu.m3u8?id=10082307&action=play
+#EXTINF:-1 tvg-name="大魔王解说" tvg-logo="" group-title="电影频道" http-user-agent="",大魔王解说
+http://120.26.72.137/pub/douyu.m3u8?id=10415661&action=play
+#EXTINF:-1 tvg-name="车门锁死了，贫道和你一起看电影" tvg-logo="" group-title="电影频道" http-user-agent="",车门锁死了，贫道和你一起看电影
+http://120.26.72.137/pub/douyu.m3u8?id=9463586&action=play
+#EXTINF:-1 tvg-name="超精彩电影解说" tvg-logo="" group-title="电影频道" http-user-agent="",超精彩电影解说
+http://120.26.72.137/pub/douyu.m3u8?id=10319545&action=play
+#EXTINF:-1 tvg-name="【罗杰】高分悬疑推理电影盘点解读" tvg-logo="" group-title="电影频道" http-user-agent="",【罗杰】高分悬疑推理电影盘点解读
+http://120.26.72.137/pub/douyu.m3u8?id=8821917&action=play
+#EXTINF:-1 tvg-name="【三七电影】好看电影解说" tvg-logo="" group-title="电影频道" http-user-agent="",【三七电影】好看电影解说
+http://120.26.72.137/pub/douyu.m3u8?id=9457792&action=play
+#EXTINF:-1 tvg-name="很有趣的电影解说" tvg-logo="" group-title="电影频道" http-user-agent="",很有趣的电影解说
+http://120.26.72.137/pub/douyu.m3u8?id=8837964&action=play
+#EXTINF:-1 tvg-name="涛浪浪说电影集锦" tvg-logo="" group-title="电影频道" http-user-agent="",涛浪浪说电影集锦
+http://120.26.72.137/pub/douyu.m3u8?id=5424258&action=play
+#EXTINF:-1 tvg-name="菠萝说电影" tvg-logo="" group-title="电影频道" http-user-agent="",菠萝说电影
+http://120.26.72.137/pub/douyu.m3u8?id=3714736&action=play
+#EXTINF:-1 tvg-name="猪弟侃电影" tvg-logo="" group-title="电影频道" http-user-agent="",猪弟侃电影
+http://120.26.72.137/pub/douyu.m3u8?id=8862501&action=play
+#EXTINF:-1 tvg-name="电影解说人" tvg-logo="" group-title="电影频道" http-user-agent="",电影解说人
+http://120.26.72.137/pub/douyu.m3u8?id=9431125&action=play
+#EXTINF:-1 tvg-name="小岛电影精选" tvg-logo="" group-title="电影频道" http-user-agent="",小岛电影精选
+http://120.26.72.137/pub/douyu.m3u8?id=9390955&action=play
+#EXTINF:-1 tvg-name="影子叔影视解说，每日更新" tvg-logo="" group-title="电影频道" http-user-agent="",影子叔影视解说，每日更新
+http://120.26.72.137/pub/douyu.m3u8?id=9446338&action=play
+#EXTINF:-1 tvg-name="【月影轮播间】后宫番解说" tvg-logo="" group-title="电影频道" http-user-agent="",【月影轮播间】后宫番解说
+http://120.26.72.137/pub/douyu.m3u8?id=8885525&action=play
+#EXTINF:-1 tvg-name="【经典电影】 历届奥斯卡最佳影片盘点解说" tvg-logo="" group-title="电影频道" http-user-agent="",【经典电影】 历届奥斯卡最佳影片盘点解说
+http://120.26.72.137/pub/douyu.m3u8?id=9402110&action=play
+#EXTINF:-1 tvg-name="超精彩的高能影视剪辑" tvg-logo="" group-title="电影频道" http-user-agent="",超精彩的高能影视剪辑
+http://120.26.72.137/pub/douyu.m3u8?id=9487090&action=play
+#EXTINF:-1 tvg-name="超然电影解说" tvg-logo="" group-title="电影频道" http-user-agent="",超然电影解说
+http://120.26.72.137/pub/douyu.m3u8?id=4626315&action=play
+#EXTINF:-1 tvg-name="带您进入莱纳电影的电影世界" tvg-logo="" group-title="电影频道" http-user-agent="",带您进入莱纳电影的电影世界
+http://120.26.72.137/pub/douyu.m3u8?id=9356937&action=play
+#EXTINF:-1 tvg-name="带您进入醉我天涯的影视世界" tvg-logo="" group-title="电影频道" http-user-agent="",带您进入醉我天涯的影视世界
+http://120.26.72.137/pub/douyu.m3u8?id=9479775&action=play
+#EXTINF:-1 tvg-name="最详细的解说" tvg-logo="" group-title="电影频道" http-user-agent="",最详细的解说
+http://120.26.72.137/pub/douyu.m3u8?id=9542834&action=play
+#EXTINF:-1 tvg-name="电影解说：了解不为人知的真实电影" tvg-logo="" group-title="电影频道" http-user-agent="",电影解说：了解不为人知的真实电影
+http://120.26.72.137/pub/douyu.m3u8?id=1690081&action=play
+#EXTINF:-1 tvg-name="周队长电影解说" tvg-logo="" group-title="电影频道" http-user-agent="",周队长电影解说
+http://120.26.72.137/pub/douyu.m3u8?id=9023539&action=play
+#EXTINF:-1 tvg-name="什么都解说一下的育碧先生" tvg-logo="" group-title="电影频道" http-user-agent="",什么都解说一下的育碧先生
+http://120.26.72.137/pub/douyu.m3u8?id=9505962&action=play
+#EXTINF:-1 tvg-name="带你看好剧好电影，喜欢点个关注哦" tvg-logo="" group-title="电影频道" http-user-agent="",带你看好剧好电影，喜欢点个关注哦
+http://120.26.72.137/pub/douyu.m3u8?id=8747638&action=play
+#EXTINF:-1 tvg-name="【骑士】 10分钟浓缩电影精华" tvg-logo="" group-title="电影频道" http-user-agent="",【骑士】 10分钟浓缩电影精华
+http://120.26.72.137/pub/douyu.m3u8?id=9958943&action=play
+#EXTINF:-1 tvg-name="【持续更新】中外经典功夫格斗大战-解说" tvg-logo="" group-title="电影频道" http-user-agent="",【持续更新】中外经典功夫格斗大战-解说
+http://120.26.72.137/pub/douyu.m3u8?id=10329889&action=play
+#EXTINF:-1 tvg-name="哈喽，大家好 一起来看电影吧" tvg-logo="" group-title="电影频道" http-user-agent="",哈喽，大家好 一起来看电影吧
+http://120.26.72.137/pub/douyu.m3u8?id=9440966&action=play
+#EXTINF:-1 tvg-name="一起欣赏电影" tvg-logo="" group-title="电影频道" http-user-agent="",一起欣赏电影
+http://120.26.72.137/pub/douyu.m3u8?id=9444627&action=play
+#EXTINF:-1 tvg-name="花町馆长——进击的巨人精彩解说" tvg-logo="" group-title="电影频道" http-user-agent="",花町馆长——进击的巨人精彩解说
+http://120.26.72.137/pub/douyu.m3u8?id=2295993&action=play
+#EXTINF:-1 tvg-name="八月几分钟带你看经典电影" tvg-logo="" group-title="电影频道" http-user-agent="",八月几分钟带你看经典电影
+http://120.26.72.137/pub/douyu.m3u8?id=8816671&action=play
+#EXTINF:-1 tvg-name="总有一部让你觉得很哇塞的电影" tvg-logo="" group-title="电影频道" http-user-agent="",总有一部让你觉得很哇塞的电影
+http://120.26.72.137/pub/douyu.m3u8?id=9820039&action=play
+#EXTINF:-1 tvg-name="黑菠萝陪你侃大片" tvg-logo="" group-title="电影频道" http-user-agent="",黑菠萝陪你侃大片
+http://120.26.72.137/pub/douyu.m3u8?id=5803764&action=play
+#EXTINF:-1 tvg-name="晓麦带你看电影 453963" tvg-logo="" group-title="电影频道" http-user-agent="",晓麦带你看电影 453963
+http://120.26.72.137/pub/douyu.m3u8?id=453963&action=play
+#EXTINF:-1 tvg-name="【吟笑派】爆笑解说" tvg-logo="" group-title="电影频道" http-user-agent="",【吟笑派】爆笑解说
+http://120.26.72.137/pub/douyu.m3u8?id=2987100&action=play
+#EXTINF:-1 tvg-name="【小超讲电影】几分钟看完一部精彩电影" tvg-logo="" group-title="电影频道" http-user-agent="",【小超讲电影】几分钟看完一部精彩电影
+http://120.26.72.137/pub/douyu.m3u8?id=3432645&action=play
+#EXTINF:-1 tvg-name="带您进入享看电影的世界" tvg-logo="" group-title="电影频道" http-user-agent="",带您进入享看电影的世界
+http://120.26.72.137/pub/douyu.m3u8?id=8974130&action=play
+#EXTINF:-1 tvg-name="【酉晨君】进来一起影视解说" tvg-logo="" group-title="电影频道" http-user-agent="",【酉晨君】进来一起影视解说
+http://120.26.72.137/pub/douyu.m3u8?id=9484541&action=play
+#EXTINF:-1 tvg-name="解说-厨神当道 地狱厨房 天桥骄子" tvg-logo="" group-title="电影频道" http-user-agent="",解说-厨神当道 地狱厨房 天桥骄子
+http://120.26.72.137/pub/douyu.m3u8?id=9753585&action=play
+#EXTINF:-1 tvg-name="西施约你看电影" tvg-logo="" group-title="电影频道" http-user-agent="",西施约你看电影
+http://120.26.72.137/pub/douyu.m3u8?id=7532080&action=play
+#EXTINF:-1 tvg-name="77电影解说，每日更新" tvg-logo="" group-title="电影频道" http-user-agent="",77电影解说，每日更新
+http://120.26.72.137/pub/douyu.m3u8?id=9444320&action=play
+#EXTINF:-1 tvg-name="【我是阿树酱】不一样的影视解说" tvg-logo="" group-title="电影频道" http-user-agent="",【我是阿树酱】不一样的影视解说
+http://120.26.72.137/pub/douyu.m3u8?id=9486020&action=play
+#EXTINF:-1 tvg-name="最会讲电影的漂亮小姐姐看一看" tvg-logo="" group-title="电影频道" http-user-agent="",最会讲电影的漂亮小姐姐看一看
+http://120.26.72.137/pub/douyu.m3u8?id=9464182&action=play
+#EXTINF:-1 tvg-name="【青凌】N分钟带你看完大片" tvg-logo="" group-title="电影频道" http-user-agent="",【青凌】N分钟带你看完大片
+http://120.26.72.137/pub/douyu.m3u8?id=9488836&action=play
+#EXTINF:-1 tvg-name="非常有格调的影视剪辑~" tvg-logo="" group-title="电影频道" http-user-agent="",非常有格调的影视剪辑~
+http://120.26.72.137/pub/douyu.m3u8?id=9384527&action=play
+#EXTINF:-1 tvg-name="【漫画解说】漫威宇宙解读" tvg-logo="" group-title="电影频道" http-user-agent="",【漫画解说】漫威宇宙解读
+http://120.26.72.137/pub/douyu.m3u8?id=5907076&action=play
+#EXTINF:-1 tvg-name="欢乐猴群纪录片" tvg-logo="" group-title="电影频道" http-user-agent="",欢乐猴群纪录片
+http://120.26.72.137/pub/douyu.m3u8?id=7921708&action=play
+#EXTINF:-1 tvg-name="动漫剧场" tvg-logo="" group-title="儿童频道" http-user-agent="",动漫剧场
+http://120.26.72.137/pub/douyu.m3u8?id=1487654&action=play
+#EXTINF:-1 tvg-name="海绵宝宝" tvg-logo="" group-title="儿童频道" http-user-agent="",海绵宝宝
+http://120.26.72.137/pub/douyu.m3u8?id=12400977&action=play
+#EXTINF:-1 tvg-name="【萌小鬼】剧" tvg-logo="" group-title="儿童频道" http-user-agent="",【萌小鬼】剧
+http://120.26.72.137/pub/douyu.m3u8?id=3928&action=play
+#EXTINF:-1 tvg-name="【动漫】超燃 怀旧 经典" tvg-logo="" group-title="儿童频道" http-user-agent="",【动漫】超燃 怀旧 经典
+http://120.26.72.137/pub/douyu.m3u8?id=1174353&action=play
+#EXTINF:-1 tvg-name="【Hunter】动漫 热血 老贼 冒险" tvg-logo="" group-title="儿童频道" http-user-agent="",【Hunter】动漫 热血 老贼 冒险
+http://120.26.72.137/pub/douyu.m3u8?id=6610883&action=play
+#EXTINF:-1 tvg-name="【樱木花道灌篮】PP动漫精彩解说" tvg-logo="" group-title="儿童频道" http-user-agent="",【樱木花道灌篮】PP动漫精彩解说
+http://120.26.72.137/pub/douyu.m3u8?id=9837291&action=play
+#EXTINF:-1 tvg-name="【虫哥】魔性吐槽童年回忆" tvg-logo="" group-title="儿童频道" http-user-agent="",【虫哥】魔性吐槽童年回忆
+http://120.26.72.137/pub/douyu.m3u8?id=8915074&action=play
+#EXTINF:-1 tvg-name="【拳叔】那些经典的动漫" tvg-logo="" group-title="儿童频道" http-user-agent="",【拳叔】那些经典的动漫
+http://120.26.72.137/pub/douyu.m3u8?id=9484105&action=play
+#EXTINF:-1 tvg-name="【茶啊二中】好看的动画" tvg-logo="" group-title="儿童频道" http-user-agent="",【茶啊二中】好看的动画
+http://120.26.72.137/pub/douyu.m3u8?id=2925610&action=play
+#EXTINF:-1 tvg-name="战斗吧！热血动漫全看" tvg-logo="" group-title="儿童频道" http-user-agent="",战斗吧！热血动漫全看
+http://120.26.72.137/pub/douyu.m3u8?id=9641152&action=play
+#EXTINF:-1 tvg-name="爆笑解说各种动漫" tvg-logo="" group-title="儿童频道" http-user-agent="",爆笑解说各种动漫
+http://120.26.72.137/pub/douyu.m3u8?id=2365&action=play
+#EXTINF:-1 tvg-name="原创惊悚恐怖动画" tvg-logo="" group-title="儿童频道" http-user-agent="",原创惊悚恐怖动画
+http://120.26.72.137/pub/douyu.m3u8?id=9312460&action=play
+#EXTINF:-1 tvg-name="带您进入岚FL的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入岚FL的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9409703&action=play
+#EXTINF:-1 tvg-name="童年经典动漫讲解" tvg-logo="" group-title="儿童频道" http-user-agent="",童年经典动漫讲解
+http://120.26.72.137/pub/douyu.m3u8?id=9734515&action=play
+#EXTINF:-1 tvg-name="来看热血动漫" tvg-logo="" group-title="儿童频道" http-user-agent="",来看热血动漫
+http://120.26.72.137/pub/douyu.m3u8?id=9931766&action=play
+#EXTINF:-1 tvg-name="带您进入忆昔的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入忆昔的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9455518&action=play
+#EXTINF:-1 tvg-name="【前女友】动漫了解一下" tvg-logo="" group-title="儿童频道" http-user-agent="",【前女友】动漫了解一下
+http://120.26.72.137/pub/douyu.m3u8?id=8896746&action=play
+#EXTINF:-1 tvg-name="【有超超】那些童年回忆的动画" tvg-logo="" group-title="儿童频道" http-user-agent="",【有超超】那些童年回忆的动画
+http://120.26.72.137/pub/douyu.m3u8?id=9665484&action=play
+#EXTINF:-1 tvg-name="带您进入LCPD拉登的动画世界" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入LCPD拉登的动画世界
+http://120.26.72.137/pub/douyu.m3u8?id=9503015&action=play
+#EXTINF:-1 tvg-name="带您进入滑稽中二梦V的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入滑稽中二梦V的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=8829706&action=play
+#EXTINF:-1 tvg-name="带您进入皮皮动漫星球的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入皮皮动漫星球的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=8841920&action=play
+#EXTINF:-1 tvg-name="冷门动漫解说" tvg-logo="" group-title="儿童频道" http-user-agent="",冷门动漫解说
+http://120.26.72.137/pub/douyu.m3u8?id=9064711&action=play
+#EXTINF:-1 tvg-name="动漫杂谈放送" tvg-logo="" group-title="儿童频道" http-user-agent="",动漫杂谈放送
+http://120.26.72.137/pub/douyu.m3u8?id=5124602&action=play
+#EXTINF:-1 tvg-name="带您进入孙十一的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入孙十一的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9619048&action=play
+#EXTINF:-1 tvg-name="mzx阿哲 动漫杂谈" tvg-logo="" group-title="儿童频道" http-user-agent="",mzx阿哲 动漫杂谈
+http://120.26.72.137/pub/douyu.m3u8?id=9483965&action=play
+#EXTINF:-1 tvg-name="带您走进心叽酱动漫的小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您走进心叽酱动漫的小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9488056&action=play
+#EXTINF:-1 tvg-name="【小叮当】童年经典动画片" tvg-logo="" group-title="儿童频道" http-user-agent="",【小叮当】童年经典动画片
+http://120.26.72.137/pub/douyu.m3u8?id=9445279&action=play
+#EXTINF:-1 tvg-name="带您进入Fatal飞雪的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入Fatal飞雪的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=8813596&action=play
+#EXTINF:-1 tvg-name="邸生讲解的童年经典" tvg-logo="" group-title="儿童频道" http-user-agent="",邸生讲解的童年经典
+http://120.26.72.137/pub/douyu.m3u8?id=9665298&action=play
+#EXTINF:-1 tvg-name="【娜娜酱】带你一起看动漫" tvg-logo="" group-title="儿童频道" http-user-agent="",【娜娜酱】带你一起看动漫
+http://120.26.72.137/pub/douyu.m3u8?id=9445557&action=play
+#EXTINF:-1 tvg-name="老sao的沙雕动漫解说" tvg-logo="" group-title="儿童频道" http-user-agent="",老sao的沙雕动漫解说
+http://120.26.72.137/pub/douyu.m3u8?id=8833450&action=play
+#EXTINF:-1 tvg-name="动漫混剪放映厅" tvg-logo="" group-title="儿童频道" http-user-agent="",动漫混剪放映厅
+http://120.26.72.137/pub/douyu.m3u8?id=9191006&action=play
+#EXTINF:-1 tvg-name="17号说动漫热血解说" tvg-logo="" group-title="儿童频道" http-user-agent="",17号说动漫热血解说
+http://120.26.72.137/pub/douyu.m3u8?id=9822277&action=play
+#EXTINF:-1 tvg-name="动漫配音 安排安排" tvg-logo="" group-title="儿童频道" http-user-agent="",动漫配音 安排安排
+http://120.26.72.137/pub/douyu.m3u8?id=4049310&action=play
+#EXTINF:-1 tvg-name="乐儿陪你看动漫" tvg-logo="" group-title="儿童频道" http-user-agent="",乐儿陪你看动漫
+http://120.26.72.137/pub/douyu.m3u8?id=8221699&action=play
+#EXTINF:-1 tvg-name="二次元fans鹿鹿~鹿鹿陪你看动漫！" tvg-logo="" group-title="儿童频道" http-user-agent="",二次元fans鹿鹿~鹿鹿陪你看动漫！
+http://120.26.72.137/pub/douyu.m3u8?id=8661526&action=play
+#EXTINF:-1 tvg-name="【奥特】经典童年记忆，没有之一" tvg-logo="" group-title="儿童频道" http-user-agent="",【奥特】经典童年记忆，没有之一
+http://120.26.72.137/pub/douyu.m3u8?id=8841881&action=play
+#EXTINF:-1 tvg-name="没 有 人 比 我 更懂二次元！！！" tvg-logo="" group-title="儿童频道" http-user-agent="",没 有 人 比 我 更懂二次元！！！
+http://120.26.72.137/pub/douyu.m3u8?id=8977251&action=play
+#EXTINF:-1 tvg-name="【久远酱】动漫解说，进来就对了" tvg-logo="" group-title="儿童频道" http-user-agent="",【久远酱】动漫解说，进来就对了
+http://120.26.72.137/pub/douyu.m3u8?id=9046649&action=play
+#EXTINF:-1 tvg-name="二次元放映室！综漫衔接的魅力！" tvg-logo="" group-title="儿童频道" http-user-agent="",二次元放映室！综漫衔接的魅力！
+http://120.26.72.137/pub/douyu.m3u8?id=9192932&action=play
+#EXTINF:-1 tvg-name="补番推荐、动漫吐槽！老二次元了！" tvg-logo="" group-title="儿童频道" http-user-agent="",补番推荐、动漫吐槽！老二次元了！
+http://120.26.72.137/pub/douyu.m3u8?id=9272043&action=play
+#EXTINF:-1 tvg-name="带您进入鸡蛋高的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入鸡蛋高的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9367188&action=play
+#EXTINF:-1 tvg-name="带您进入神之传说的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入神之传说的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9370168&action=play
+#EXTINF:-1 tvg-name="风影无涯看动漫" tvg-logo="" group-title="儿童频道" http-user-agent="",风影无涯看动漫
+http://120.26.72.137/pub/douyu.m3u8?id=9380764&action=play
+#EXTINF:-1 tvg-name="带您进入动画魂的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入动画魂的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9393242&action=play
+#EXTINF:-1 tvg-name="带您进入少年阿虎的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入少年阿虎的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9396762&action=play
+#EXTINF:-1 tvg-name="带您进入永无叙的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入永无叙的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9442980&action=play
+#EXTINF:-1 tvg-name="带您进入华白雨的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入华白雨的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9495454&action=play
+#EXTINF:-1 tvg-name="枫狂吐槽的动漫推荐！没番看就进来吧！" tvg-logo="" group-title="儿童频道" http-user-agent="",枫狂吐槽的动漫推荐！没番看就进来吧！
+http://120.26.72.137/pub/douyu.m3u8?id=9541849&action=play
+#EXTINF:-1 tvg-name="放学后联盟 | 协同动画工作台" tvg-logo="" group-title="儿童频道" http-user-agent="",放学后联盟 | 协同动画工作台
+http://120.26.72.137/pub/douyu.m3u8?id=9543361&action=play
+#EXTINF:-1 tvg-name="没有比我更懂二次元" tvg-logo="" group-title="儿童频道" http-user-agent="",没有比我更懂二次元
+http://120.26.72.137/pub/douyu.m3u8?id=8849954&action=play
+#EXTINF:-1 tvg-name="【草泥泥影院】每日解说欧美高分动画" tvg-logo="" group-title="儿童频道" http-user-agent="",【草泥泥影院】每日解说欧美高分动画
+http://120.26.72.137/pub/douyu.m3u8?id=9091049&action=play
+#EXTINF:-1 tvg-name="带您进入5毒士的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入5毒士的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9406600&action=play
+#EXTINF:-1 tvg-name="二次元放映室，喜欢二次元，关注我就对了!" tvg-logo="" group-title="儿童频道" http-user-agent="",二次元放映室，喜欢二次元，关注我就对了!
+http://120.26.72.137/pub/douyu.m3u8?id=9624330&action=play
+#EXTINF:-1 tvg-name="【经典动漫】 9455567" tvg-logo="" group-title="儿童频道" http-user-agent="",【经典动漫】 9455567
+http://120.26.72.137/pub/douyu.m3u8?id=9455567&action=play
+#EXTINF:-1 tvg-name="动漫二次元#补番推荐#" tvg-logo="" group-title="儿童频道" http-user-agent="",动漫二次元#补番推荐#
+http://120.26.72.137/pub/douyu.m3u8?id=9429545&action=play
+#EXTINF:-1 tvg-name="流小豆 爆笑配音动画" tvg-logo="" group-title="儿童频道" http-user-agent="",流小豆 爆笑配音动画
+http://120.26.72.137/pub/douyu.m3u8?id=2441228&action=play
+#EXTINF:-1 tvg-name="动漫女神儿 每日更新" tvg-logo="" group-title="儿童频道" http-user-agent="",动漫女神儿 每日更新
+http://120.26.72.137/pub/douyu.m3u8?id=9439594&action=play
+#EXTINF:-1 tvg-name="千代语默的动漫世界" tvg-logo="" group-title="儿童频道" http-user-agent="",千代语默的动漫世界
+http://120.26.72.137/pub/douyu.m3u8?id=9484187&action=play
+#EXTINF:-1 tvg-name="带您进入白鱼Sakana的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入白鱼Sakana的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9611771&action=play
+#EXTINF:-1 tvg-name="带您进入安琪儿的羽翼的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入安琪儿的羽翼的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9388783&action=play
+#EXTINF:-1 tvg-name="喜欢二次元动漫就点进来吧" tvg-logo="" group-title="儿童频道" http-user-agent="",喜欢二次元动漫就点进来吧
+http://120.26.72.137/pub/douyu.m3u8?id=4285043&action=play
+#EXTINF:-1 tvg-name="【动漫盘点+老番补番】动漫片段24h轮播" tvg-logo="" group-title="儿童频道" http-user-agent="",【动漫盘点+老番补番】动漫片段24h轮播
+http://120.26.72.137/pub/douyu.m3u8?id=9199976&action=play
+#EXTINF:-1 tvg-name="关云猖动漫剧场" tvg-logo="" group-title="儿童频道" http-user-agent="",关云猖动漫剧场
+http://120.26.72.137/pub/douyu.m3u8?id=8820996&action=play
+#EXTINF:-1 tvg-name="你也爱看动漫吗？" tvg-logo="" group-title="儿童频道" http-user-agent="",你也爱看动漫吗？
+http://120.26.72.137/pub/douyu.m3u8?id=9564766&action=play
+#EXTINF:-1 tvg-name="【托尔兹桃花剑】动漫特设反复横跳" tvg-logo="" group-title="儿童频道" http-user-agent="",【托尔兹桃花剑】动漫特设反复横跳
+http://120.26.72.137/pub/douyu.m3u8?id=8896743&action=play
+#EXTINF:-1 tvg-name="带您进入潇湘公子的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入潇湘公子的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9535657&action=play
+#EXTINF:-1 tvg-name="小姐姐详细解说动漫" tvg-logo="" group-title="儿童频道" http-user-agent="",小姐姐详细解说动漫
+http://120.26.72.137/pub/douyu.m3u8?id=9674566&action=play
+#EXTINF:-1 tvg-name="齐木楠雄陪你看动漫" tvg-logo="" group-title="儿童频道" http-user-agent="",齐木楠雄陪你看动漫
+http://120.26.72.137/pub/douyu.m3u8?id=9415755&action=play
+#EXTINF:-1 tvg-name="带您进入YIKa777的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入YIKa777的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=8868213&action=play
+#EXTINF:-1 tvg-name="带您进入粽子酱的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入粽子酱的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9390685&action=play
+#EXTINF:-1 tvg-name="动漫新番看这里，包子解说" tvg-logo="" group-title="儿童频道" http-user-agent="",动漫新番看这里，包子解说
+http://120.26.72.137/pub/douyu.m3u8?id=9028721&action=play
+#EXTINF:-1 tvg-name="动漫精彩混剪，令人极为舒适的踩点衔接" tvg-logo="" group-title="儿童频道" http-user-agent="",动漫精彩混剪，令人极为舒适的踩点衔接
+http://120.26.72.137/pub/douyu.m3u8?id=9192852&action=play
+#EXTINF:-1 tvg-name="带您走进夙瑶瑾的动漫绘画世界" tvg-logo="" group-title="儿童频道" http-user-agent="",带您走进夙瑶瑾的动漫绘画世界
+http://120.26.72.137/pub/douyu.m3u8?id=9450568&action=play
+#EXTINF:-1 tvg-name="漫威宇宙动漫解说" tvg-logo="" group-title="儿童频道" http-user-agent="",漫威宇宙动漫解说
+http://120.26.72.137/pub/douyu.m3u8?id=9963128&action=play
+#EXTINF:-1 tvg-name="是小x同学呀 原创动画的世界" tvg-logo="" group-title="儿童频道" http-user-agent="",是小x同学呀 原创动画的世界
+http://120.26.72.137/pub/douyu.m3u8?id=9415020&action=play
+#EXTINF:-1 tvg-name="带您进入潜伏的动漫小屋" tvg-logo="" group-title="儿童频道" http-user-agent="",带您进入潜伏的动漫小屋
+http://120.26.72.137/pub/douyu.m3u8?id=9458345&action=play
+#EXTINF:-1 tvg-name="二次元放映室，有呐味儿了!" tvg-logo="" group-title="儿童频道" http-user-agent="",二次元放映室，有呐味儿了!
+http://120.26.72.137/pub/douyu.m3u8?id=8912038&action=play
