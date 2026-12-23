@@ -8,7 +8,7 @@ https://raw.githubusercontent.com/allanaaaaa111/fongmi-live-hd/main/live_hd.m3u
 
 ## 更新方式
 
-- GitHub Actions 每天北京时间 **04:40** 自动运行
+- GitHub Actions 每周日北京时间 **04:40** 自动运行
 - 自动下载并解密乘风TV频道表 zip → 删除广告频道/广告线路 → 只保留 HTTP/HTTPS 线路
 - 分组：央视+卫视→「省级频道」，其余省份→「地方频道」（四川在最前），斗鱼→「电视频道 / 电影频道 / 儿童频道」（已清理主播、生活、游戏直播间）
 - 地方频道应用 `local_quality.json` 质量名单（已实测可用的线路）
@@ -30,7 +30,7 @@ python3 build_cf_playlist.py --download --out live_hd.m3u --list-out 乘风TV频
 | `build_cf_playlist.py` | 下载乘风TV源、去广告、分组、应用质量名单 |
 | `local_quality.json` | 地方频道实测保留的频道与对应可用线路 |
 | `乘风TV频道清单.txt` | 可读频道清单 |
-| `.github/workflows/daily-update.yml` | 每天自动更新并提交 |
+| `.github/workflows/daily-update.yml` | 每周日自动更新并提交 |
 | `sc_mobile_proxy_test.py` | 四川移动代理/组播实测脚本（`SC_MOBILE_PROXY=http://ip:port` 可指定代理） |
 
 旧版 `update_playlist.py`、`lineup.json` 保留归档，不再由 Actions 调用。

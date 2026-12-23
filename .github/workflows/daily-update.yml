@@ -2,8 +2,8 @@ name: daily-update-live-hd
 
 on:
   schedule:
-    # 每天北京时间 04:40 更新
-    - cron: '40 20 * * *'
+    # 每周日北京时间 04:40 更新（周六 20:40 UTC）
+    - cron: '40 20 * * 6'
   workflow_dispatch:
 
 permissions:
