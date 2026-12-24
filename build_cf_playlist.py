@@ -5,7 +5,7 @@
 - 删除广告频道/广告线路（ad.m3u8、818.m3u8）
 - 只保留 HTTP/HTTPS 线路（FongMi 不支持 kdsvod/rtmp/htmlplay）
 - 分组：央视+卫视 -> 省级频道；其余省份 -> 地方频道（四川优先）；
-        斗鱼按名称拆成 电视频道 / 电影频道 / 儿童频道
+        斗鱼直播间代理已失效，当前全部不输出
 """
 import argparse, collections, re, json, os, urllib.request, zipfile, shutil, tempfile
 
@@ -26,6 +26,9 @@ EXTRA_CHANNELS = [
     ('电影频道', '龙华洋片', ['https://8.fast.hidns.vip/163189/lhyp']),
     ('儿童频道', '龙华卡通', ['https://8.fast.hidns.vip/163189/lhkt']),
 ]
+
+# 斗鱼代理 120.26.72.137 已全部返回 404，暂时不再输出斗鱼直播间
+ENABLE_DOUYU = False
 
 
 def cctv_key(name):
@@ -211,13 +214,14 @@ def regroup(cats, urls, cctv_quality=None):
             seen_local.add(name)
             add('地方频道', name, urls.get((cat, name), []))
 
-    # 3) 斗鱼 -> 电视频道 / 电影频道 / 儿童频道
+    # 3) 斗鱼 -> 电视频道 / 电影频道 / 儿童频道（当前代理失效，ENABLE_DOUYU=False 时不输出）
     buckets = collections.OrderedDict((k, []) for k in ('电视频道', '电影频道', '儿童频道'))
-    for name in cats.get('斗鱼', []):
-        us = urls.get(('斗鱼', name), [])
-        if not us or not is_douyu_keep(name):
-            continue
-        buckets[classify_douyu(name)].append((name, us))
+    if ENABLE_DOUYU:
+        for name in cats.get('斗鱼', []):
+            us = urls.get(('斗鱼', name), [])
+            if not us or not is_douyu_keep(name):
+                continue
+            buckets[classify_douyu(name)].append((name, us))
     # 额外频道放在对应分组最前面；同名已存在时不重复添加
     extra_by_group = collections.defaultdict(list)
     for group, name, us in EXTRA_CHANNELS:
@@ -227,7 +231,8 @@ def regroup(cats, urls, cctv_quality=None):
         existing = {name for name, _ in buckets[g]}
         buckets[g] = [it for it in items if it[0] not in existing] + buckets[g]
     for g in ('电视频道', '电影频道', '儿童频道'):
-        groups[g] = buckets[g]
+        if buckets[g]:
+            groups[g] = buckets[g]
     return groups
 
 def write_m3u(groups, out_path):
