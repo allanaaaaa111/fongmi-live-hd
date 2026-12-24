@@ -16,6 +16,17 @@ AD_NAMES = re.compile(r'^(休闲推荐|日用百货|随心看|热门推荐|今�
 AD_URL_PARTS = ('/ad.m3u8', '/ad.', '?id=ad', '&id=ad', 'live.enai1.cn/playlist/818.m3u8')
 CCTV_NAME_RE = re.compile(r'^CCTV[- ]?(\d{1,2})(\+)?', re.I)
 
+# 额外补充频道：龙华系列（独立 HLS 源，放在对应分组最前面）
+EXTRA_CHANNELS = [
+    ('电影频道', '龙华电影', ['https://8.fast.hidns.vip/163189/lhdy']),
+    ('电影频道', '龙华经典', ['https://8.fast.hidns.vip/163189/lhjd']),
+    ('电影频道', '龙华偶像', ['https://8.fast.hidns.vip/163189/lhox']),
+    ('电影频道', '龙华日韩', ['https://8.fast.hidns.vip/163189/lhrh']),
+    ('电影频道', '龙华戏剧', ['https://8.fast.hidns.vip/163189/lhxj']),
+    ('电影频道', '龙华洋片', ['https://8.fast.hidns.vip/163189/lhyp']),
+    ('儿童频道', '龙华卡通', ['https://8.fast.hidns.vip/163189/lhkt']),
+]
+
 
 def cctv_key(name):
     """把 CCTV-1HD / CCTV-1综合 / CCTV-13新闻 统一成 CCTV-1 / CCTV-13。"""
@@ -207,6 +218,14 @@ def regroup(cats, urls, cctv_quality=None):
         if not us or not is_douyu_keep(name):
             continue
         buckets[classify_douyu(name)].append((name, us))
+    # 额外频道放在对应分组最前面；同名已存在时不重复添加
+    extra_by_group = collections.defaultdict(list)
+    for group, name, us in EXTRA_CHANNELS:
+        if group in buckets:
+            extra_by_group[group].append((name, us))
+    for g, items in extra_by_group.items():
+        existing = {name for name, _ in buckets[g]}
+        buckets[g] = [it for it in items if it[0] not in existing] + buckets[g]
     for g in ('电视频道', '电影频道', '儿童频道'):
         groups[g] = buckets[g]
     return groups

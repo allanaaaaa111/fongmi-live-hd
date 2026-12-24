@@ -25,6 +25,7 @@ https://raw.githubusercontent.com/allanaaaaa111/fongmi-live-hd/main/vod.json
 - 分组：央视+卫视→「省级频道」，其余省份→「地方频道」（四川在前），斗鱼→「电视频道 / 电影频道 / 儿童频道」（已清理主播、生活、游戏直播间）
 - 央视按台号合并去重（如 `CCTV-1HD` / `CCTV-1综合` → `CCTV-1`），只保留实测清晰度最高的线路（见 `cctv_quality.json`，17 个台为 1080p，CCTV-15 为当前源最高 800x600）
 - 地方频道应用 `local_quality.json` 质量名单（已实测可用的线路）
+- 额外补充「龙华」系列：电影/经典/偶像/日韩/戏剧/洋片 6 个置顶到「电影频道」，龙华卡通置顶到「儿童频道」
 - 更新后自动 commit 回仓库，电视上的 FongMi 使用固定 raw 地址，打开/刷新即可拿到最新内容
 
 ## 手动更新
