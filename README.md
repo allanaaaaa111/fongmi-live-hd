@@ -18,6 +18,17 @@ https://raw.githubusercontent.com/allanaaaaa111/fongmi-live-hd/main/vod.json
 - `spider` 使用 qist 最新 jar，md5 已写入配置
 - `lives` 只保留乘风TV直播源
 
+## 影视仓 · 王二小点播镜像（自动同步）
+
+```
+https://raw.githubusercontent.com/allanaaaaa111/fongmi-live-hd/main/wang2xiao.json
+```
+
+- 每天北京时间 **05:10** 自动抓取王二小放牛娃配置，校验 JSON 有 `sites` 后再覆盖
+- 抓取或校验失败就保留上一份可用文件，不会把坏内容提交上去
+- 影视仓线路切换里填这个固定地址，线路名字可叫 `王二小-GitHub`
+- 电视启动影视仓或刷新线路时会自动拉取这份文件，不用再改电视地址
+
 ## 更新方式
 
 - GitHub Actions 每周日北京时间 **04:40** 自动运行
@@ -47,6 +58,8 @@ python3 build_cf_playlist.py --download --out live_hd.m3u --list-out 乘风TV频
 | `cctv_quality.json` | 央视频道实测最高清晰度线路（按台号去重） |
 | `乘风TV频道清单.txt` | 可读频道清单 |
 | `.github/workflows/daily-update.yml` | 每周日自动更新并提交 |
+| `wang2xiao.json` | 影视仓「王二小」点播配置镜像 |
+| `.github/workflows/sync-wang2xiao.yml` | 每天自动同步王二小配置并提交 |
 | `sc_mobile_proxy_test.py` | 四川移动代理/组播实测脚本（`SC_MOBILE_PROXY=http://ip:port` 可指定代理） |
 
 旧版 `update_playlist.py`、`lineup.json` 保留归档，不再由 Actions 调用。
