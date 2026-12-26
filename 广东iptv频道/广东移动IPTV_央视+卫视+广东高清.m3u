@@ -1,0 +1,261 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" group-title="央视频道",CCTV-1 超清
+http://192.168.1.1:9000/udp/239.10.0.48:1025
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" group-title="央视频道",CCTV-2 高清
+http://192.168.1.1:9000/udp/239.10.0.207:1025
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" group-title="央视频道",CCTV-3 高清
+http://192.168.1.1:9000/udp/239.10.0.101:1025
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" group-title="央视频道",CCTV-4 高清
+http://192.168.1.1:9000/udp/239.10.0.245:1025
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" group-title="央视频道",CCTV-5 高清
+http://192.168.1.1:9000/udp/239.10.0.102:1025
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="央视频道",CCTV-5+
+http://192.168.1.1:9000/udp/239.20.0.203:2204
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" group-title="央视频道",CCTV-6 高清
+http://192.168.1.1:9000/udp/239.10.0.103:1025
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" group-title="央视频道",CCTV-7 高清
+http://192.168.1.1:9000/udp/239.10.0.208:1025
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" group-title="央视频道",CCTV-8 高清
+http://192.168.1.1:9000/udp/239.10.0.104:1025
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" group-title="央视频道",CCTV-9 高清
+http://192.168.1.1:9000/udp/239.10.0.209:1025
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" group-title="央视频道",CCTV-10 高清
+http://192.168.1.1:9000/udp/239.10.0.210:1025
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" group-title="央视频道",CCTV-11 高清
+http://192.168.1.1:9000/udp/239.11.0.24:1025
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" group-title="央视频道",CCTV-12 高清
+http://192.168.1.1:9000/udp/239.10.0.211:1025
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" group-title="央视频道",CCTV-13 高清
+http://192.168.1.1:9000/udp/239.10.0.198:1025
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" group-title="央视频道",CCTV-14 高清
+http://192.168.1.1:9000/udp/239.10.0.212:1025
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="央视频道",CCTV-15 高清
+http://192.168.1.1:9000/udp/239.11.0.25:1025
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="央视频道",CCTV-16 高清
+http://192.168.1.1:9000/udp/239.11.0.126:1025
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="央视频道",CCTV-17 高清
+http://192.168.1.1:9000/udp/239.10.0.244:1025
+#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" group-title="央视频道",CGTN俄语
+http://192.168.1.1:9000/udp/239.11.0.108:1025
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" group-title="央视频道",CGTN法语
+http://192.168.1.1:9000/udp/239.11.0.106:1025
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" group-title="央视频道",CGTN纪录
+http://192.168.1.1:9000/udp/239.11.0.104:1025
+#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN英语" group-title="央视频道",CGTN英语
+http://192.168.1.1:9000/udp/239.11.0.103:1025
+#EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" group-title="央视频道",CGTN西班牙语
+http://192.168.1.1:9000/udp/239.11.0.105:1025
+#EXTINF:-1 tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" group-title="央视频道",CGTN阿拉伯语
+http://192.168.1.1:9000/udp/239.11.0.107:1025
+#EXTINF:-1 tvg-id="CCTV4欧洲" tvg-name="CCTV4欧洲" group-title="央视专业",CCTV-4 欧洲
+http://192.168.1.1:9000/udp/239.11.0.101:1025
+#EXTINF:-1 tvg-id="CCTV4美洲" tvg-name="CCTV4美洲" group-title="央视专业",CCTV-4 美洲
+http://192.168.1.1:9000/udp/239.11.0.102:1025
+#EXTINF:-1 tvg-id="CCTV世界地理" tvg-name="CCTV世界地理" group-title="央视专业",CCTV世界地理 高清
+http://192.168.1.1:9000/udp/239.11.0.63:1025
+#EXTINF:-1 tvg-id="CCTV兵器科技" tvg-name="CCTV兵器科技" group-title="央视专业",CCTV兵器科技 高清
+http://192.168.1.1:9000/udp/239.11.0.57:1025
+#EXTINF:-1 tvg-id="CCTV央视台球" tvg-name="CCTV央视台球" group-title="央视专业",CCTV央视台球 高清
+http://192.168.1.1:9000/udp/239.11.0.60:1025
+#EXTINF:-1 tvg-id="CCTV央视精品" tvg-name="CCTV央视精品" group-title="央视专业",CCTV央视精品 高清
+http://192.168.1.1:9000/udp/239.11.0.66:1025
+#EXTINF:-1 tvg-id="CCTV央视网球" tvg-name="CCTV央视网球" group-title="央视专业",CCTV央视网球
+http://192.168.1.1:9000/udp/239.21.0.72:3628
+#EXTINF:-1 tvg-id="CCTV女性时尚" tvg-name="CCTV女性时尚" group-title="央视专业",CCTV女性时尚 高清
+http://192.168.1.1:9000/udp/239.11.0.62:1025
+#EXTINF:-1 tvg-id="CCTV怀旧剧场" tvg-name="CCTV怀旧剧场" group-title="央视专业",CCTV怀旧剧场 高清
+http://192.168.1.1:9000/udp/239.11.0.64:1025
+#EXTINF:-1 tvg-id="CCTV电视指南" tvg-name="CCTV电视指南" group-title="央视专业",CCTV电视指南 高清
+http://192.168.1.1:9000/udp/239.11.0.58:1025
+#EXTINF:-1 tvg-id="CCTV第一剧场" tvg-name="CCTV第一剧场" group-title="央视专业",CCTV第一剧场 高清
+http://192.168.1.1:9000/udp/239.11.0.67:1025
+#EXTINF:-1 tvg-id="CCTV风云剧场" tvg-name="CCTV风云剧场" group-title="央视专业",CCTV风云剧场 高清
+http://192.168.1.1:9000/udp/239.11.0.65:1025
+#EXTINF:-1 tvg-id="CCTV风云足球" tvg-name="CCTV风云足球" group-title="央视专业",CCTV风云足球 高清
+http://192.168.1.1:9000/udp/239.11.0.59:1025
+#EXTINF:-1 tvg-id="CCTV风云音乐" tvg-name="CCTV风云音乐" group-title="央视专业",CCTV风云音乐 高清
+http://192.168.1.1:9000/udp/239.11.0.68:1025
+#EXTINF:-1 tvg-id="CCTV高尔夫网球" tvg-name="CCTV高尔夫网球" group-title="央视专业",CCTV高尔夫网球 高清
+http://192.168.1.1:9000/udp/239.11.0.61:1025
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="卫视频道",广东卫视 超清
+http://192.168.1.1:9000/udp/239.10.0.45:1025
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="卫视频道",深圳卫视 超清
+http://192.168.1.1:9000/udp/239.10.0.52:1025
+#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" group-title="卫视频道",大湾区卫视 高清
+http://192.168.1.1:9000/udp/239.11.0.78:1025
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视频道",湖南卫视 超清
+http://192.168.1.1:9000/udp/239.10.0.49:1025
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视 超清
+http://192.168.1.1:9000/udp/239.10.0.50:1025
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="卫视频道",江苏卫视 超清
+http://192.168.1.1:9000/udp/239.10.0.51:1025
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视频道",东方卫视 高清
+http://192.168.1.1:9000/udp/239.10.0.183:1025
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="卫视频道",北京卫视 高清
+http://192.168.1.1:9000/udp/239.10.0.131:1025
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" group-title="卫视频道",三沙卫视
+http://192.168.1.1:9000/udp/239.10.0.83:1025
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="卫视频道",东南卫视 高清
+http://192.168.1.1:9000/udp/239.10.0.77:1025
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="卫视频道",云南卫视 高清
+http://192.168.1.1:9000/udp/239.11.0.171:1025
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" group-title="卫视频道",兵团卫视
+http://192.168.1.1:9000/udp/239.10.0.170:1025
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视频道",内蒙古卫视
+http://192.168.1.1:9000/udp/239.10.0.163:1025
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" group-title="卫视频道",厦门卫视
+http://192.168.1.1:9000/udp/239.10.0.178:1025
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="卫视频道",吉林卫视 高清
+http://192.168.1.1:9000/udp/239.10.0.81:1025
+#EXTINF:-1 tvg-id="吉林延边卫视" tvg-name="吉林延边卫视" group-title="卫视频道",吉林延边卫视
+http://192.168.1.1:9000/udp/239.10.0.140:1025
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="卫视频道",四川卫视 FHD
+http://192.168.1.1:9000/udp/239.10.0.60:1025
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="卫视频道",天津卫视 FHD
+http://192.168.1.1:9000/udp/239.10.0.55:1025
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
+http://192.168.1.1:9000/udp/239.10.0.166:1025
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视 高清
+http://192.168.1.1:9000/udp/239.10.0.203:1025
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="卫视频道",山东卫视 FHD
+http://192.168.1.1:9000/udp/239.10.0.56:1025
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="卫视频道",山西卫视
+http://192.168.1.1:9000/udp/239.10.0.162:1025
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="卫视频道",广西卫视 高清
+http://192.168.1.1:9000/udp/239.10.0.246:1025
+#EXTINF:-1 tvg-id="教育卫视" tvg-name="教育卫视" group-title="卫视频道",教育卫视
+http://192.168.1.1:9000/udp/239.20.0.213:2224
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
+http://192.168.1.1:9000/udp/239.10.0.168:1025
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="卫视频道",江西卫视 高清
+http://192.168.1.1:9000/udp/239.10.0.80:1025
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="卫视频道",河北卫视 高清
+http://192.168.1.1:9000/udp/239.10.0.79:1025
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="卫视频道",河南卫视 高清
+http://192.168.1.1:9000/udp/239.11.0.94:1025
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="卫视频道",海南卫视 高清
+http://192.168.1.1:9000/udp/239.11.0.172:1025
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视 FHD
+http://192.168.1.1:9000/udp/239.10.0.54:1025
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视 高清
+http://192.168.1.1:9000/udp/239.11.0.175:1025
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
+http://192.168.1.1:9000/udp/239.10.0.167:1025
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="卫视频道",贵州卫视 高清
+http://192.168.1.1:9000/udp/239.10.0.222:1025
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视 FHD
+http://192.168.1.1:9000/udp/239.10.0.58:1025
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="卫视频道",重庆卫视 高清
+http://192.168.1.1:9000/udp/239.10.0.205:1025
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
+http://192.168.1.1:9000/udp/239.10.0.161:1025
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="卫视频道",青海卫视
+http://192.168.1.1:9000/udp/239.10.0.164:1025
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视 FHD
+http://192.168.1.1:9000/udp/239.10.0.53:1025
+#EXTINF:-1 tvg-id="东莞综合" tvg-name="东莞综合" group-title="广东本地",东莞综合
+http://192.168.1.1:9000/udp/239.21.0.137:3892
+#EXTINF:-1 tvg-id="东莞资讯" tvg-name="东莞资讯" group-title="广东本地",东莞资讯
+http://192.168.1.1:9000/udp/239.21.0.138:3896
+#EXTINF:-1 tvg-id="中山公共" tvg-name="中山公共" group-title="广东本地",中山公共 高清
+http://192.168.1.1:9000/udp/239.11.0.123:1025
+#EXTINF:-1 tvg-id="中山教育" tvg-name="中山教育" group-title="广东本地",中山教育 高清
+http://192.168.1.1:9000/udp/239.11.0.124:1025
+#EXTINF:-1 tvg-id="中山综合" tvg-name="中山综合" group-title="广东本地",中山综合 高清
+http://192.168.1.1:9000/udp/239.11.0.122:1025
+#EXTINF:-1 tvg-id="云浮文旅" tvg-name="云浮文旅" group-title="广东本地",云浮文旅 高清
+http://192.168.1.1:9000/udp/239.11.0.97:1025
+#EXTINF:-1 tvg-id="云浮综合" tvg-name="云浮综合" group-title="广东本地",云浮综合 高清
+http://192.168.1.1:9000/udp/239.11.0.96:1025
+#EXTINF:-1 tvg-id="佛山公共" tvg-name="佛山公共" group-title="广东本地",佛山公共 高清
+http://192.168.1.1:9000/udp/239.11.0.114:1025
+#EXTINF:-1 tvg-id="佛山影视" tvg-name="佛山影视" group-title="广东本地",佛山影视 高清
+http://192.168.1.1:9000/udp/239.11.0.117:1025
+#EXTINF:-1 tvg-id="佛山综合" tvg-name="佛山综合" group-title="广东本地",佛山综合 高清
+http://192.168.1.1:9000/udp/239.11.0.118:1025
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" group-title="广东本地",嘉佳卡通 高清
+http://192.168.1.1:9000/udp/239.10.0.200:1025
+#EXTINF:-1 tvg-id="岭南戏曲" tvg-name="岭南戏曲" group-title="广东本地",岭南戏曲
+http://192.168.1.1:9000/udp/239.10.0.125:1025
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" group-title="广东本地",广东体育 超清
+http://192.168.1.1:9000/udp/239.10.0.47:1025
+#EXTINF:-1 tvg-id="广东公共" tvg-name="广东公共" group-title="广东本地",广东公共 高清
+http://192.168.1.1:9000/udp/239.11.0.80:1025
+#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" group-title="广东本地",广东少儿 高清
+http://192.168.1.1:9000/udp/239.11.0.81:1025
+#EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" group-title="广东本地",广东影视 高清
+http://192.168.1.1:9000/udp/239.11.0.79:1025
+#EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" group-title="广东本地",广东新闻 高清
+http://192.168.1.1:9000/udp/239.10.0.199:1025
+#EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" group-title="广东本地",广东珠江 超清
+http://192.168.1.1:9000/udp/239.10.0.63:1025
+#EXTINF:-1 tvg-id="广东科教" tvg-name="广东科教" group-title="广东本地",广东科教 FHD
+http://192.168.1.1:9000/udp/239.20.0.98:3008
+#EXTINF:-1 tvg-id="广东经济科教" tvg-name="广东经济科教" group-title="广东本地",广东经济科教 超清
+http://192.168.1.1:9000/udp/239.10.0.46:1025
+#EXTINF:-1 tvg-id="广州云课堂" tvg-name="广州云课堂" group-title="广东本地",广州云课堂
+http://192.168.1.1:9000/udp/239.11.0.150:1025
+#EXTINF:-1 tvg-id="广州影视" tvg-name="广州影视" group-title="广东本地",广州影视 高清
+http://192.168.1.1:9000/udp/239.11.0.140:1025
+#EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" group-title="广东本地",广州新闻 高清
+http://192.168.1.1:9000/udp/239.11.0.139:1025
+#EXTINF:-1 tvg-id="广州法治" tvg-name="广州法治" group-title="广东本地",广州法治 高清
+http://192.168.1.1:9000/udp/239.11.0.141:1025
+#EXTINF:-1 tvg-id="广州竞赛" tvg-name="广州竞赛" group-title="广东本地",广州竞赛
+http://192.168.1.1:9000/udp/239.11.0.142:1025
+#EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" group-title="广东本地",广州综合 高清
+http://192.168.1.1:9000/udp/239.11.0.138:1025
+#EXTINF:-1 tvg-id="惠州公共" tvg-name="惠州公共" group-title="广东本地",惠州公共 高清
+http://192.168.1.1:9000/udp/239.21.0.28:3452
+#EXTINF:-1 tvg-id="惠州综合" tvg-name="惠州综合" group-title="广东本地",惠州综合 高清
+http://192.168.1.1:9000/udp/239.21.0.27:3448
+#EXTINF:-1 tvg-id="揭阳公共" tvg-name="揭阳公共" group-title="广东本地",揭阳公共 高清
+http://192.168.1.1:9000/udp/239.21.0.92:3708
+#EXTINF:-1 tvg-id="揭阳电视台公共频道" tvg-name="揭阳电视台公共频道" group-title="广东本地",揭阳电视台公共频道
+http://192.168.1.1:9000/udp/239.21.0.83:3672
+#EXTINF:-1 tvg-id="揭阳电视台综合频道" tvg-name="揭阳电视台综合频道" group-title="广东本地",揭阳电视台综合频道
+http://192.168.1.1:9000/udp/239.21.0.82:3668
+#EXTINF:-1 tvg-id="揭阳综合" tvg-name="揭阳综合" group-title="广东本地",揭阳综合 高清
+http://192.168.1.1:9000/udp/239.21.0.91:3704
+#EXTINF:-1 tvg-id="汕头文旅体育" tvg-name="汕头文旅体育" group-title="广东本地",汕头文旅体育 高清
+http://192.168.1.1:9000/udp/239.21.0.103:3752
+#EXTINF:-1 tvg-id="汕头新闻综合" tvg-name="汕头新闻综合" group-title="广东本地",汕头新闻综合 高清
+http://192.168.1.1:9000/udp/239.21.0.101:3744
+#EXTINF:-1 tvg-id="汕头经济生活" tvg-name="汕头经济生活" group-title="广东本地",汕头经济生活 高清
+http://192.168.1.1:9000/udp/239.21.0.102:3748
+#EXTINF:-1 tvg-id="汕尾公共" tvg-name="汕尾公共" group-title="广东本地",汕尾公共 高清
+http://192.168.1.1:9000/udp/239.21.0.90:3700
+#EXTINF:-1 tvg-id="汕尾综合" tvg-name="汕尾综合" group-title="广东本地",汕尾综合 高清
+http://192.168.1.1:9000/udp/239.21.0.89:3696
+#EXTINF:-1 tvg-id="江门公共" tvg-name="江门公共" group-title="广东本地",江门公共 高清
+http://192.168.1.1:9000/udp/239.10.0.139:1025
+#EXTINF:-1 tvg-id="江门教育" tvg-name="江门教育" group-title="广东本地",江门教育 高清
+http://192.168.1.1:9000/udp/239.10.0.152:1025
+#EXTINF:-1 tvg-id="江门综合" tvg-name="江门综合" group-title="广东本地",江门综合 高清
+http://192.168.1.1:9000/udp/239.10.0.219:1025
+#EXTINF:-1 tvg-id="河源公共" tvg-name="河源公共" group-title="广东本地",河源公共 高清
+http://192.168.1.1:9000/udp/239.21.0.49:3536
+#EXTINF:-1 tvg-id="河源新闻综合" tvg-name="河源新闻综合" group-title="广东本地",河源新闻综合 高清
+http://192.168.1.1:9000/udp/239.21.0.48:3532
+#EXTINF:-1 tvg-id="清远公共" tvg-name="清远公共" group-title="广东本地",清远公共 高清
+http://192.168.1.1:9000/udp/239.11.0.75:1025
+#EXTINF:-1 tvg-id="清远综合" tvg-name="清远综合" group-title="广东本地",清远综合 高清
+http://192.168.1.1:9000/udp/239.11.0.74:1025
+#EXTINF:-1 tvg-id="湛江公共" tvg-name="湛江公共" group-title="广东本地",湛江公共 高清
+http://192.168.1.1:9000/udp/239.10.0.254:1025
+#EXTINF:-1 tvg-id="湛江新闻" tvg-name="湛江新闻" group-title="广东本地",湛江新闻 高清
+http://192.168.1.1:9000/udp/239.10.0.253:1025
+#EXTINF:-1 tvg-id="珠海公共" tvg-name="珠海公共" group-title="广东本地",珠海公共 高清
+http://192.168.1.1:9000/udp/239.10.0.65:1025
+#EXTINF:-1 tvg-id="肇庆新闻" tvg-name="肇庆新闻" group-title="广东本地",肇庆新闻 高清
+http://192.168.1.1:9000/udp/239.11.0.53:1025
+#EXTINF:-1 tvg-id="肇庆生活" tvg-name="肇庆生活" group-title="广东本地",肇庆生活 高清
+http://192.168.1.1:9000/udp/239.11.0.54:1025
+#EXTINF:-1 tvg-id="茂名公共" tvg-name="茂名公共" group-title="广东本地",茂名公共 高清
+http://192.168.1.1:9000/udp/239.11.0.99:1025
+#EXTINF:-1 tvg-id="茂名综合" tvg-name="茂名综合" group-title="广东本地",茂名综合 高清
+http://192.168.1.1:9000/udp/239.10.0.238:1025
+#EXTINF:-1 tvg-id="韶关公共" tvg-name="韶关公共" group-title="广东本地",韶关公共 高清
+http://192.168.1.1:9000/udp/239.11.0.85:1025
+#EXTINF:-1 tvg-id="韶关综合" tvg-name="韶关综合" group-title="广东本地",韶关综合 高清
+http://192.168.1.1:9000/udp/239.11.0.84:1025
