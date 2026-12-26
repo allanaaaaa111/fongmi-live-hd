@@ -27,6 +27,12 @@ EXTRA_CHANNELS = [
     ('儿童频道', '龙华卡通', ['https://8.fast.hidns.vip/163189/lhkt']),
 ]
 
+GD_IPTV_GROUP = '广东iptv频道'
+GD_IPTV_FILES = (
+    '广东移动IPTV_央视+卫视+广东高清.m3u',
+    '广东移动IPTV_4K频道.m3u',
+)
+
 # 斗鱼代理 120.26.72.137 已全部返回 404，暂时不再输出斗鱼直播间
 ENABLE_DOUYU = False
 
@@ -235,6 +241,43 @@ def regroup(cats, urls, cctv_quality=None):
             groups[g] = buckets[g]
     return groups
 
+def load_gd_iptv_channels(dir_path):
+    """读取独立目录里的广东移动 IPTV M3U，统一合并到「广东iptv频道」分组。"""
+    channels = collections.OrderedDict()
+    if not dir_path or not os.path.isdir(dir_path):
+        return []
+    for filename in GD_IPTV_FILES:
+        path = os.path.join(dir_path, filename)
+        if not os.path.exists(path):
+            continue
+        current = None
+        urls = []
+
+        def flush():
+            nonlocal current, urls
+            if current and urls:
+                existing = channels.setdefault(current, [])
+                for u in urls:
+                    if u not in existing:
+                        existing.append(u)
+            current, urls = None, []
+
+        with open(path, encoding='utf-8', errors='ignore') as f:
+            for raw in f:
+                line = raw.strip()
+                if not line:
+                    continue
+                if line.startswith('#EXTINF'):
+                    flush()
+                    current = line.rsplit(',', 1)[-1].strip()
+                    if not current:
+                        current = (re.search(r'tvg-name="([^"]*)"', line) or [None, ''])[1].strip() or None
+                elif not line.startswith('#') and current:
+                    urls.append(line)
+        flush()
+    return [(name, us) for name, us in channels.items() if us]
+
+
 def write_m3u(groups, out_path):
     ch = ln = 0
     with open(out_path, 'w', encoding='utf-8') as f:
@@ -262,6 +305,7 @@ def main():
     ap.add_argument('--list-out', default='乘风TV频道清单_预览.txt')
     ap.add_argument('--quality', default=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'local_quality.json'))
     ap.add_argument('--cctv-quality', default=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cctv_quality.json'))
+    ap.add_argument('--gd-iptv-dir', default=os.path.join(os.path.dirname(os.path.abspath(__file__)), '广东iptv频道'))
     args = ap.parse_args()
     input_path = args.input
     if args.download:
@@ -280,6 +324,10 @@ def main():
                 dropped += 1
         groups['地方频道'] = kept
         print('地方频道质量过滤: 保留', len(kept), '删除打不开/过慢频道', dropped)
+    gd_items = load_gd_iptv_channels(args.gd_iptv_dir)
+    if gd_items:
+        groups[GD_IPTV_GROUP] = gd_items
+        print('广东iptv频道: 合并', len(gd_items), '个频道 /', sum(len(us) for _, us in gd_items), '条线路')
     ch, ln = write_m3u(groups, args.out)
     write_list(groups, args.list_out)
     print('删广告条目:', removed_ads, '跳过非HTTP条目:', skipped)
