@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" group-title="4K频道",CCTV-4K
+http://192.168.1.1:9000/udp/239.10.0.68:1025
+#EXTINF:-1 tvg-id="CCTV16-4K" tvg-name="CCTV16-4K" group-title="4K频道",CCTV-16 4K
+http://192.168.1.1:9000/udp/239.11.0.132:1025
+#EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" group-title="4K频道",广东综艺 4K
+http://192.168.1.1:9000/udp/239.10.0.64:1025
+#EXTINF:-1 tvg-id="广东综艺4K1" tvg-name="广东综艺4K1" group-title="4K频道",广东综艺 4K1
+http://192.168.1.1:9000/udp/239.20.0.59:3164
+#EXTINF:-1 tvg-id="广东综艺4K2" tvg-name="广东综艺4K2" group-title="4K频道",广东综艺 4K2
+http://192.168.1.1:9000/udp/239.20.0.60:3160
+#EXTINF:-1 tvg-id="广东综艺4K3" tvg-name="广东综艺4K3" group-title="4K频道",广东综艺 4K3
+http://192.168.1.1:9000/udp/239.20.0.61:3156
+#EXTINF:-1 tvg-id="广东综艺4K4" tvg-name="广东综艺4K4" group-title="4K频道",广东综艺 4K4
+http://192.168.1.1:9000/udp/239.20.0.62:3152
+#EXTINF:-1 tvg-id="南国都市4K" tvg-name="南国都市4K" group-title="4K频道",南国都市 4K
+http://192.168.1.1:9000/udp/239.11.0.170:1025
+#EXTINF:-1 tvg-id="移动咪咕五大联赛4K" tvg-name="移动咪咕五大联赛4K" group-title="4K频道",咪咕五大联赛 4K
+http://192.168.1.1:9000/udp/239.10.0.69:1025
